@@ -154,8 +154,8 @@ def build_ru_wotd():
                 <div class="dropdown">
                     <a href="#" class="nav-link">Инструменты ▾</a>
                     <div class="dropdown-content">
-                        <a href="prompts.html">Библиотека промптов</a>
-                        <a href="calculator.html">Крипто-калькуляторы</a>
+                        <a href="prompts.html"><img src="/images/icon-prompts.png" alt="Промпты" style="width:18px; height:18px; vertical-align:middle; margin-right:8px;">Библиотека промптов</a>
+                        <a href="calculator.html"><img src="/images/icon-calc.png" alt="Калькуляторы" style="width:18px; height:18px; vertical-align:middle; margin-right:8px;">Крипто-калькуляторы</a>
                     </div>
                 </div>
                 <a href="wotd.html" class="nav-link active">Ответы WOTD</a>
@@ -257,8 +257,8 @@ def build_en_wotd():
                 <div class="dropdown">
                     <a href="#" class="nav-link">Tools ▾</a>
                     <div class="dropdown-content">
-                        <a href="prompts.html">AI Prompt Library</a>
-                        <a href="calculator.html">Crypto Calculators</a>
+                        <a href="prompts.html"><img src="/images/icon-prompts.png" alt="Prompts" style="width:18px; height:18px; vertical-align:middle; margin-right:8px;">AI Prompt Library</a>
+                        <a href="calculator.html"><img src="/images/icon-calc.png" alt="Calculators" style="width:18px; height:18px; vertical-align:middle; margin-right:8px;">Crypto Calculators</a>
                     </div>
                 </div>
                 <a href="wotd.html" class="nav-link active">WOTD Answers</a>
