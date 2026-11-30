@@ -9,18 +9,18 @@ BINANCE_REF_URL = "https://www.binance.com/register?ref=SHARA10"
 # =========================================================================
 # ЕЖЕНЕДЕЛЬНЫЕ ДАННЫЕ BINANCE WOTD (МЕНЯЙТЕ КАЖДЫЙ ПОНЕДЕЛЬНИК)
 # =========================================================================
-WOTD_THEME = "TradFi Products on Binance"
-WOTD_DATES_RU = "23–29 ноября 2026"
-WOTD_DATES_EN = "November 23–29, 2026"
+WOTD_THEME = "Trust in Binance AI"
+WOTD_DATES_RU = "30 ноября – 6 декабря 2026"
+WOTD_DATES_EN = "November 30 – December 6, 2026"
 WOTD_POOL = "14 BNB"
 
 WOTD_WORDS = {
-    8: ["CONTRACT"],
-    7: ["CONNECT", "CONVERT", "TRADING"],
-    6: ["ACCESS", "EQUITY", "FUTURE", "MARGIN", "MARKET", "OPTION"],
-    5: ["ASSET", "HEDGE", "STOCK", "TOKEN", "TRADE"],
-    4: ["BOND", "RISK"],
-    3: ["ETF", "BUY"]
+    8: ["SECURITY"],
+    7: ["MONITOR", "PROTECT"],
+    6: ["DETECT", "PROMPT", "SECURE", "SHIELD", "VERIFY"],
+    5: ["ALERT", "BLOCK", "FRAUD", "GUARD", "MODEL", "TRUST"],
+    4: ["RISK"],
+    3: []
 }
 # =========================================================================
 
