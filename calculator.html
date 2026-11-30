@@ -234,9 +234,9 @@
 <h1>Интерактивные крипто-калькуляторы</h1>
 <p>Холодная математика вместо эмоций: рассчитайте пассивный доход со сложным процентом в Binance Earn и безопасный объём позиции для торговли.</p>
 </div>
-<div class="calc-grid">
+<div class="calc-grid" style="align-items: stretch;">
 <!-- КАЛЬКУЛЯТОР 1: BINANCE EARN -->
-<section class="calc-card" id="fear-greed-tool" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+<section class="calc-card" id="fear-greed-tool" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin: 0; box-shadow: 0 4px 20px rgba(0,0,0,0.25); display: flex; flex-direction: column; height: 100%; box-sizing: border-box;">
 <div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">📊 Настроения рынка (Live API)</div>
 <h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">1. Индекс страха и жадности + AI-стратегия DCA</h2>
 <p style="color: #b7bdc6; margin: 0 0 22px 0; font-size: 0.95rem; line-height: 1.6;">
@@ -272,7 +272,7 @@
 <span>100 • Экстремальная жадность</span>
 </div>
 </div>
-<div id="fng-ai-box" style="background: linear-gradient(135deg, rgba(0, 242, 254, 0.08), rgba(243, 186, 47, 0.06)); border-left: 4px solid #00f2fe; border-radius: 8px; padding: 18px 20px;">
+<div id="fng-ai-box" style="background: linear-gradient(135deg, rgba(0, 242, 254, 0.08), rgba(243, 186, 47, 0.06)); border-left: 4px solid #00f2fe; border-radius: 8px; padding: 18px 20px; margin-top: auto;">
 <div style="color: #00f2fe; font-weight: 700; font-size: 0.95rem; margin-bottom: 6px;">🤖 AI-рекомендация по стратегии DCA:</div>
 <p id="fng-ai-advice" style="color: #eaeaea; margin: 0 0 12px 0; font-size: 0.95rem; line-height: 1.6;">Анализируем текущую фазу рынка...</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 0.9rem;">
@@ -280,7 +280,7 @@
 <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="color: #f3ba2f; text-decoration: none; font-weight: 600;" target="_blank">⚡ Настроить Автоинвестирование на Binance →</a>
 </div>
 </div>
-</section><section class="calc-card">
+</section><section class="calc-card" style="display: flex; flex-direction: column; height: 100%; box-sizing: border-box; margin: 0;">
 <div>
 <span class="calc-badge">💰 Пассивный доход</span>
 <h2>2. Калькулятор Binance Earn</h2>
@@ -324,7 +324,7 @@
 </div>
 </section>
 <!-- КАЛЬКУЛЯТОР 2: РИСК-МЕНЕДЖМЕНТ -->
-<section class="calc-card">
+<section class="calc-card" style="display: flex; flex-direction: column; height: 100%; box-sizing: border-box; margin: 0;">
 <div>
 <span class="calc-badge">🛡️ Защита депозита</span>
 <h2>3. Калькулятор риск-менеджмента</h2>
@@ -378,7 +378,6 @@
 <p>Зарегистрируйтесь на Binance по нашей партнёрской ссылке (код <strong>SHARA10</strong>), чтобы получить постоянную скидку 10% на спотовые комиссии и доступ к продуктам Binance Earn.</p>
 <a class="cta-link" href="https://www.binance.com/register?ref=SHARA10" rel="nofollow noopener" target="_blank">Открыть счёт на Binance со скидкой 10%</a>
 </section>
-
 <script>
 document.addEventListener('DOMContentLoaded', async () => {
     const valEl = document.getElementById('fng-value');
