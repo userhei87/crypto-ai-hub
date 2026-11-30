@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Crypto Calculators: Binance Earn and Risk Management — Crypto AI Hub</title>
-<meta content="Free online calculators for crypto traders: calculate compound interest in Binance Earn staking and safe position size for risk management." name="description"/>
+<title>Crypto Calculators: Binance Earn, Risk Management &amp; Live Fear and Greed Index — Crypto AI Hub</title>
+<meta content="Free interactive crypto calculators: Binance Earn compound interest, position risk management, and Live Crypto Fear &amp; Greed Index with AI DCA strategy hints." name="description"/>
 <meta content="Crypto Calculators: Binance Earn and Risk Management — Crypto AI Hub" property="og:title"/>
 <meta content="Calculate staking yield with reinvestment and a safe trade size with Stop-Loss control." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -191,16 +191,16 @@
 <meta content="#1e2026" name="theme-color"/><link href="/images/favicon.png" rel="icon" sizes="144x144" type="image/png"/><link href="/images/favicon.png" rel="apple-touch-icon"/><link href="https://crypto-ai-hub.com/en/calculator.html" rel="canonical"/>
 <link href="https://crypto-ai-hub.com/en/calculator.html" hreflang="en" rel="alternate"/>
 <link href="https://crypto-ai-hub.com/calculator.html" hreflang="ru" rel="alternate"/>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
-    <script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+<script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-2Q1HZY6FQ5');
     </script>
-    <!-- Microsoft Clarity -->
-    <script type="text/javascript">
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
       (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -336,6 +336,93 @@
 <p>Register on Binance using our partner link (code <strong>SHARA10</strong>) to get a permanent 10% discount on spot trading fees and access to Binance Earn products.</p>
 <a class="cta-link" href="https://www.binance.com/register?ref=SHARA10" rel="nofollow noopener" target="_blank">Open an account on Binance with a 10% discount</a>
 </section>
+
+<section class="calc-card" id="fear-greed-tool" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-top: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+<div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">📊 Market Sentiment (Live API)</div>
+<h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">3. Live Crypto Fear &amp; Greed Index + AI DCA Strategy</h2>
+<p style="color: #b7bdc6; margin: 0 0 22px 0; font-size: 0.95rem; line-height: 1.6;">
+        Tracks real-time crypto market sentiment (0 = Extreme Fear to 100 = Extreme Greed) and provides an actionable Dollar-Cost Averaging (DCA) hint without FOMO or panic.
+    </p>
+<div style="background: #14161a; border: 1px solid #2b3139; border-radius: 10px; padding: 22px; margin-bottom: 20px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 16px;">
+<div>
+<div style="color: #848e9c; font-size: 0.85rem; margin-bottom: 4px;">Current Index Score:</div>
+<div style="display: flex; align-items: baseline; gap: 12px;">
+<span id="fng-value" style="font-size: 2.6rem; font-weight: 800; color: #f3ba2f;">--</span>
+<span id="fng-label" style="font-size: 1.15rem; font-weight: 700; color: #fff;">Loading live data...</span>
+</div>
+</div>
+<div style="display: flex; gap: 16px; background: #1e2026; padding: 12px 18px; border-radius: 8px; border: 1px solid #2b3139;">
+<div>
+<div style="color: #848e9c; font-size: 0.75rem;">Yesterday</div>
+<div id="fng-yesterday" style="color: #eaeaea; font-weight: 700; font-size: 1.05rem;">--</div>
+</div>
+<div style="width: 1px; background: #2b3139;"></div>
+<div>
+<div style="color: #848e9c; font-size: 0.75rem;">7 Days Ago</div>
+<div id="fng-week" style="color: #eaeaea; font-weight: 700; font-size: 1.05rem;">--</div>
+</div>
+</div>
+</div>
+<div style="width: 100%; height: 12px; background: linear-gradient(90deg, #ea3943 0%, #ea8c00 28%, #f3ba2f 50%, #93c47d 75%, #16c784 100%); border-radius: 6px; position: relative; margin: 14px 0 8px 0;">
+<div id="fng-pointer" style="position: absolute; top: -5px; left: 50%; width: 6px; height: 22px; background: #fff; border: 2px solid #0b0e11; border-radius: 3px; transform: translateX(-50%); transition: left 0.6s ease;"></div>
+</div>
+<div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #848e9c;">
+<span>0 • Extreme Fear</span>
+<span>50 • Neutral</span>
+<span>100 • Extreme Greed</span>
+</div>
+</div>
+<div id="fng-ai-box" style="background: linear-gradient(135deg, rgba(0, 242, 254, 0.08), rgba(243, 186, 47, 0.06)); border-left: 4px solid #00f2fe; border-radius: 8px; padding: 18px 20px;">
+<div style="color: #00f2fe; font-weight: 700; font-size: 0.95rem; margin-bottom: 6px;">🤖 AI DCA Strategy Suggestion:</div>
+<p id="fng-ai-advice" style="color: #eaeaea; margin: 0 0 12px 0; font-size: 0.95rem; line-height: 1.6;">Analyzing current market sentiment...</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 0.9rem;">
+<a href="guides/ai-dca-strategy.html" style="color: #00f2fe; text-decoration: none; font-weight: 600;">📖 Read AI DCA Strategy Guide →</a>
+<a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="color: #f3ba2f; text-decoration: none; font-weight: 600;" target="_blank">⚡ Automate DCA on Binance Auto-Invest →</a>
+</div>
+</div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+    const valEl = document.getElementById('fng-value');
+    const lblEl = document.getElementById('fng-label');
+    const yestEl = document.getElementById('fng-yesterday');
+    const weekEl = document.getElementById('fng-week');
+    const ptrEl = document.getElementById('fng-pointer');
+    const advEl = document.getElementById('fng-ai-advice');
+
+    const getStatus = (v) => {
+        if (v <= 24) return { text: 'Extreme Fear', color: '#ea3943', advice: 'Market is in panic territory. Historically, Extreme Fear offers strong asymmetric zones for scheduled DCA accumulation in BTC and ETH. Consider increasing your regular DCA tranche by 20–30% while keeping spare liquidity.' };
+        if (v <= 46) return { text: 'Fear', color: '#ea8c00', advice: 'Investors are cautious. Good environment for steady, disciplined DCA entries without chasing hype.' };
+        if (v <= 54) return { text: 'Neutral', color: '#f3ba2f', advice: 'Sentiment is balanced. Stick to your standard fixed-amount DCA schedule without trying to time short-term swings.' };
+        if (v <= 75) return { text: 'Greed', color: '#93c47d', advice: 'Optimism is rising. Stay disciplined: avoid increasing order sizes on green candles and consider routing idle assets into Binance Earn.' };
+        return { text: 'Extreme Greed', color: '#16c784', advice: 'High FOMO risk. Avoid large impulsive buys—consider scaling back your DCA tranche size or taking partial profits at preset targets.' };
+    };
+
+    try {
+        const res = await fetch('https://api.alternative.me/fng/?limit=7');
+        const json = await res.json();
+        if (json && json.data && json.data.length > 0) {
+            const today = parseInt(json.data[0].value, 10);
+            const yesterday = json.data[1] ? parseInt(json.data[1].value, 10) : today;
+            const weekAgo = json.data[6] ? parseInt(json.data[6].value, 10) : yesterday;
+            const info = getStatus(today);
+
+            valEl.textContent = today;
+            valEl.style.color = info.color;
+            lblEl.textContent = info.text;
+            lblEl.style.color = info.color;
+            yestEl.textContent = yesterday + ' / 100';
+            weekEl.textContent = weekAgo + ' / 100';
+            ptrEl.style.left = Math.min(100, Math.max(0, today)) + '%';
+            advEl.textContent = info.advice;
+        }
+    } catch (e) {
+        lblEl.textContent = 'Temporarily unavailable';
+        advEl.textContent = 'Unable to reach live API. Stick to your scheduled fixed-tranche DCA plan.';
+    }
+});
+</script>
 </main>
 <footer class="footer">
 <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
