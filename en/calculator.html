@@ -291,12 +291,12 @@
 <label for="earn-deposit">Initial Deposit (USDT)</label>
 <input id="earn-deposit" min="1" oninput="calcEarn()" step="any" type="number" value="500"/>
 </div>
-<div class="form-row">
-<div class="form-group">
+<div class="form-row" style="align-items: end; align-items: flex-end;">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="earn-apr">APR Rate (% per annum)</label>
 <input id="earn-apr" min="0.01" oninput="calcEarn()" step="0.1" type="number" value="8.5"/>
 </div>
-<div class="form-group">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="earn-months">Term (months)</label>
 <input id="earn-months" max="120" min="1" oninput="calcEarn()" step="1" type="number" value="12"/>
 </div>
@@ -331,12 +331,12 @@
 <span class="calc-badge">🛡️ Deposit Protection</span>
 <h2>3. Risk Management Calculator</h2>
 <p class="calc-desc">Calculates the exact entry volume for a trade so that a Stop-Loss trigger does not violate money management.</p>
-<div class="form-row">
-<div class="form-group">
+<div class="form-row" style="align-items: end; align-items: flex-end;">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="risk-deposit">Trading Deposit (USDT)</label>
 <input id="risk-deposit" min="1" oninput="calcRisk()" step="any" type="number" value="500"/>
 </div>
-<div class="form-group">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="risk-pct">Risk per 1 Trade (%)</label>
 <input id="risk-pct" max="100" min="0.1" oninput="calcRisk()" step="0.1" type="number" value="1.5"/>
 </div>
@@ -345,12 +345,12 @@
 <label for="risk-entry">Entry Price ($)</label>
 <input id="risk-entry" min="0.0000001" oninput="calcRisk()" step="any" type="number" value="100"/>
 </div>
-<div class="form-row">
-<div class="form-group">
+<div class="form-row" style="align-items: end; align-items: flex-end;">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="risk-sl">Stop-Loss Price ($)</label>
 <input id="risk-sl" min="0.0000001" oninput="calcRisk()" step="any" type="number" value="95"/>
 </div>
-<div class="form-group">
+<div class="form-group" style="display: flex; flex-direction: column; justify-content: flex-end; height: 100%;">
 <label for="risk-tp">Take-Profit Price ($)</label>
 <input id="risk-tp" min="0.0000001" oninput="calcRisk()" step="any" type="number" value="115"/>
 </div>
