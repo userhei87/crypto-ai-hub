@@ -13,11 +13,6 @@
 <script id="clean-url-script">
    if (window.location.pathname.endsWith('/index.html')) { window.history.replaceState(null, '', '/'); }
   </script>
-
-
-
-
-
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5">
 </script>
@@ -48,7 +43,6 @@
       </span>
       Hub
      </a>
-
 <a class="menu-toggle" href="/en/" style="text-decoration:none;"><strong>RU</strong> | EN</a></div>
 <div class="header-actions">
 <button aria-label="Открыть меню" class="menu-toggle">Меню</button>
@@ -389,6 +383,38 @@
                         </a>
 </div>
 </footer>
+<script id="mobile-menu-script">
+document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.querySelector('button.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    if (!toggle || !nav) return;
 
-<script id="mobile-menu-script">document.addEventListener('DOMContentLoaded', () => { const toggle = document.querySelector('button.menu-toggle'); const nav = document.querySelector('.nav-links'); if (toggle && nav) { toggle.addEventListener('click', () => { nav.classList.toggle('open'); toggle.textContent = nav.classList.contains('open') ? '✕ Меню' : 'Меню'; }); } });</script></body>
+    const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+    const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+    const labelClosed = isEn ? 'Menu' : 'Меню';
+
+    const closeMenu = () => {
+        if (nav.classList.contains('open')) {
+            nav.classList.remove('open');
+            toggle.textContent = labelClosed;
+        }
+    };
+
+    toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        nav.classList.toggle('open');
+        toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+    });
+});
+</script></body>
 </html>

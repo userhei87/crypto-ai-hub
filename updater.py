@@ -313,16 +313,38 @@ def build_article_html(file_name, topic, img_name, desc, article_content):
      </div>
     </footer>
     
-    <script id="mobile-menu-script">
+        <script id="mobile-menu-script">
         document.addEventListener('DOMContentLoaded', () => {{
             const toggle = document.querySelector('button.menu-toggle');
             const nav = document.querySelector('.nav-links');
-            if (toggle && nav) {{
-                toggle.addEventListener('click', () => {{
-                    nav.classList.toggle('open');
-                    toggle.textContent = nav.classList.contains('open') ? '✕ Меню' : 'Меню';
-                }});
-            }}
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {{
+                if (nav.classList.contains('open')) {{
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }}
+            }};
+
+            toggle.addEventListener('click', (e) => {{
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            }});
+
+            document.addEventListener('click', (e) => {{
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {{
+                    closeMenu();
+                }}
+            }});
+
+            document.addEventListener('keydown', (e) => {{
+                if (e.key === 'Escape') closeMenu();
+            }});
         }});
     </script>
 </body>
@@ -469,7 +491,30 @@ def sync_root_navbars():
                 if old_script:
                     old_script.decompose()
                 menu_script = soup.new_tag("script", id="mobile-menu-script")
-                menu_script.string = "document.addEventListener('DOMContentLoaded', () => { const toggle = document.querySelector('button.menu-toggle'); const nav = document.querySelector('.nav-links'); if (toggle && nav) { toggle.addEventListener('click', () => { nav.classList.toggle('open'); toggle.textContent = nav.classList.contains('open') ? '✕ Меню' : 'Меню'; }); } });"
+                menu_script.string = """
+                document.addEventListener('DOMContentLoaded', () => {
+                    const toggle = document.querySelector('button.menu-toggle');
+                    const nav = document.querySelector('.nav-links');
+                    if (!toggle || !nav) return;
+                    const closeMenu = () => {
+                        if (nav.classList.contains('open')) {
+                            nav.classList.remove('open');
+                            toggle.textContent = 'Меню';
+                        }
+                    };
+                    toggle.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        nav.classList.toggle('open');
+                        toggle.textContent = nav.classList.contains('open') ? '✕ Меню' : 'Меню';
+                    });
+                    document.addEventListener('click', (e) => {
+                        if (!nav.contains(e.target) && !toggle.contains(e.target)) closeMenu();
+                    });
+                    document.addEventListener('keydown', (e) => {
+                        if (e.key === 'Escape') closeMenu();
+                    });
+                });
+                """
                 body.append(menu_script)
 
             nav = soup.find("nav", class_="nav-links")

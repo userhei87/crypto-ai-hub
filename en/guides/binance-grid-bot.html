@@ -17,16 +17,16 @@
 <meta content="https://crypto-ai-hub.com/guides/binance-grid-bot.png" property="og:image"/>
 <link href="../../css/style.css" rel="stylesheet"/>
 <link href="/images/favicon.png" rel="icon" sizes="144x144" type="image/png"/>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
-    <script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+<script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-2Q1HZY6FQ5');
     </script>
-    <!-- Microsoft Clarity -->
-    <script type="text/javascript">
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
       (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -206,7 +206,6 @@ while True:
 </a>
 </div>
 </section>
-
 </div>
 </main>
 <footer class="footer">
@@ -225,16 +224,38 @@ while True:
 </div>
 </footer>
 <script id="mobile-menu-script">
-        document.addEventListener('DOMContentLoaded', () => {
-            const toggle = document.querySelector('button.menu-toggle');
-            const nav = document.querySelector('.nav-links');
-            if (toggle && nav) {
-                toggle.addEventListener('click', () => {
-                    nav.classList.toggle('open');
-                    toggle.textContent = nav.classList.contains('open') ? '✕ Menu' : 'Menu';
-                });
-            }
-        });
-    </script>
+document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.querySelector('button.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    if (!toggle || !nav) return;
+
+    const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+    const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+    const labelClosed = isEn ? 'Menu' : 'Меню';
+
+    const closeMenu = () => {
+        if (nav.classList.contains('open')) {
+            nav.classList.remove('open');
+            toggle.textContent = labelClosed;
+        }
+    };
+
+    toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        nav.classList.toggle('open');
+        toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+    });
+});
+</script>
 </body>
 </html>
