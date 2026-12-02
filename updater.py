@@ -259,7 +259,7 @@ def build_article_html(file_name, topic, img_name, desc, article_content):
             </div>
             <nav class="nav-links">
                 <a href="/" class="nav-link">Главная</a>
-                <a href="/#guides-section" class="nav-link">Гайды</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
                 <div class="dropdown">
                     <a href="#" class="nav-link">Инструменты ▾</a>
                     <div class="dropdown-content">
@@ -525,23 +525,29 @@ def sync_root_navbars():
 
             nav = soup.find("nav", class_="nav-links")
             if nav:
+                active_home = " active" if filename == "index.html" else ""
+                active_tools = " active" if filename in ("prompts.html", "calculator.html") else ""
+                active_prompts = " active" if filename == "prompts.html" else ""
+                active_calc = " active" if filename == "calculator.html" else ""
                 active_wotd = " active" if filename == "wotd.html" else ""
+                active_news = " active" if filename == "news.html" else ""
                 active_partners = " active" if filename == "partners.html" else ""
+                active_disc = " active" if filename == "disclaimer.html" else ""
                 nav.clear()
                 nav_html = f"""
-                    <a href="/" class="nav-link">Главная</a>
+                    <a href="/" class="nav-link{active_home}">Главная</a>
                     <a href="/#guides-section" class="nav-link">Гайды</a>
                     <div class="dropdown">
-                        <a href="#" class="nav-link">Инструменты ▾</a>
+                        <a href="#" class="nav-link{active_tools}">Инструменты ▾</a>
                         <div class="dropdown-content">
-                            <a href="prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
-                            <a href="calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                            <a href="prompts.html" class="{active_prompts.strip()}"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                            <a href="calculator.html" class="{active_calc.strip()}"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
                         </div>
                     </div>
                     <a href="wotd.html" class="nav-link{active_wotd}">Ответы WOTD</a>
-                    <a href="news.html" class="nav-link">Новости</a>
+                    <a href="news.html" class="nav-link{active_news}">Новости</a>
                     <a href="partners.html" class="nav-link{active_partners}">Заработок без вложений</a>
-                    <a href="disclaimer.html" class="nav-link">Дисклеймер</a>
+                    <a href="disclaimer.html" class="nav-link{active_disc}">Дисклеймер</a>
                 """
                 nav.append(BeautifulSoup(nav_html, "html.parser"))
                 
