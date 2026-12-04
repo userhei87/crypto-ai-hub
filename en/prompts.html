@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AI Prompt Library for Crypto Trading — Crypto AI Hub</title>
-<meta content="Ready-to-use, verified prompts for analyzing cryptocurrencies, memecoins, charts, and risk management in ChatGPT, Gemini, and local Ollama. One-click copy." name="description"/>
+<title>AI Prompt Builder &amp; Library for Crypto Trading — Crypto AI Hub</title>
+<meta content="Interactive AI Prompt Builder and ready-to-use system templates for ChatGPT, Gemini, and local Ollama (Qwen): technical analysis, DCA plans, whale tracking, and DYOR." name="description"/>
 <meta content="website" property="og:type"/>
 <meta content="Crypto AI Hub" property="og:site_name"/>
 <meta content="AI Prompt Library for Crypto Trading — Crypto AI Hub" property="og:title"/>
@@ -125,6 +125,140 @@
 <!-- ПРОМПТ 1 -->
 <article class="prompt-card">
 <div class="prompt-header">
+
+<section id="ai-prompt-builder" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-bottom: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+<div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">⚡ Interactive Tool (Live)</div>
+<h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.55rem;">AI Prompt Builder for Crypto Market Analysis</h2>
+<p style="color: #b7bdc6; margin: 0 0 22px 0; font-size: 0.95rem; line-height: 1.6;">
+        Select a coin, timeframe, and analysis goal—the builder instantly assembles a structured system prompt for ChatGPT, Gemini, or local Qwen (Ollama). Copy in 1 click and paste your Binance chart data.
+    </p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 18px;">
+<div>
+<label for="pb-coin" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">1. Coin / Ticker:</label>
+<input id="pb-coin" placeholder="e.g. SOL/USDT" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;" type="text" value="BTC/USDT"/>
+</div>
+<div>
+<label for="pb-tf" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">2. Chart Timeframe:</label>
+<select id="pb-tf" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option value="15m (intraday / scalping)">15m (Intraday)</option>
+<option value="1H (short-term trend)">1H (Short-term)</option>
+<option selected="" value="4H (swing trading)">4H (Swing Trading)</option>
+<option value="1D (mid-term / DCA)">1D (Daily Chart)</option>
+</select>
+</div>
+<div>
+<label for="pb-goal" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">3. AI Analysis Goal:</label>
+<select id="pb-goal" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option selected="" value="ta">Key Levels, Trend &amp; Entry Zones</option>
+<option value="dca">Safe Dollar-Cost Averaging (DCA) Plan</option>
+<option value="whales">Abnormal Volume &amp; Whale Activity Audit</option>
+<option value="dyor">Deep Fundamental Project Audit (DYOR)</option>
+</select>
+</div>
+<div>
+<label for="pb-risk" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">4. Risk Profile:</label>
+<select id="pb-risk" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option selected="" value="Conservative (Spot only, max 1% risk per trade)">Conservative (Spot, 1% Risk)</option>
+<option value="Balanced (Spot / low leverage up to 3x, max 2% risk)">Balanced (2% Risk)</option>
+<option value="Aggressive (momentum setups with strict Stop-Loss)">Aggressive (Momentum)</option>
+</select>
+</div>
+</div>
+<div style="background: #14161a; border: 1px solid #2b3139; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+<span style="color: #f3ba2f; font-size: 0.85rem; font-weight: 700;">Generated System Prompt:</span>
+<button id="pb-copy-btn" style="background: #00f2fe; color: #0b0e11; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; cursor: pointer;" type="button">📋 Copy Prompt</button>
+</div>
+<textarea id="pb-output" readonly="" rows="7" style="width: 100%; background: #0b0e11; border: 1px solid #2b3139; border-radius: 6px; color: #eaeaea; font-family: monospace; font-size: 0.9rem; line-height: 1.5; padding: 12px; resize: vertical; box-sizing: border-box;"></textarea>
+</div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const coinEl = document.getElementById('pb-coin');
+    const tfEl = document.getElementById('pb-tf');
+    const goalEl = document.getElementById('pb-goal');
+    const riskEl = document.getElementById('pb-risk');
+    const outEl = document.getElementById('pb-output');
+    const copyBtn = document.getElementById('pb-copy-btn');
+    if (!coinEl || !outEl || !copyBtn) return;
+
+    const templates = {
+        ta: (c, tf, r) => `Act as a senior crypto market analyst. Analyze the trading pair ${c} on the ${tf} timeframe.
+Risk Profile: ${r}.
+
+Tasks:
+1. Identify the primary trend, key support zones, and resistance levels.
+2. Evaluate whether volume confirms the move or if indicators show divergence.
+3. Propose 2 scenarios (primary and alternative) with clear entry zones, Stop-Loss, and Take-Profit targets.
+4. List key invalidation risks. Be concise and avoid generic fluff.
+
+My current Binance chart data:
+[Paste current price, key levels, or chart screenshot here]`,
+        dca: (c, tf, r) => `Act as a crypto portfolio risk manager. Build a step-by-step Dollar-Cost Averaging (DCA) accumulation plan for ${c} based on the ${tf} timeframe.
+Risk Profile: ${r}.
+
+Tasks:
+1. Split the allocated capital into 3–4 laddered limit orders near high-probability demand zones.
+2. Assign tranche weights (e.g., 20% / 30% / 50%) to optimize the average entry price.
+3. Define a clear invalidation level where further DCA buys should be paused.
+
+My inputs (total budget and current entry price):
+[Insert USDT budget and current price]`,
+        whales: (c, tf, r) => `Act as a market microstructure and volume specialist. Evaluate institutional and whale activity for ${c} on the ${tf} timeframe.
+Risk Profile: ${r}.
+
+Tasks:
+1. Determine whether recent volume spikes indicate stealth accumulation or distribution before a drop.
+2. Check for signs of liquidity sweeps or fakeouts above/below key levels.
+3. Give a clear verdict: wait for a retest or skip the setup.
+
+Binance volume and order book data:
+[Paste 24h volume metrics or order book snapshot]`,
+        dyor: (c, tf, r) => `Act as an independent Web3 security and fundamental auditor. Conduct a strict DYOR audit of the crypto project ${c} before purchase.
+Risk Profile: ${r}.
+
+Tasks:
+1. Evaluate tokenomics: team/VC allocation, upcoming vesting unlocks, and inflation pressure.
+2. Highlight the top 3 red flags and hidden risks.
+3. Compare real token utility against direct sector competitors.
+4. Provide an overall spot-portfolio suitability score.
+
+Project details:
+[Paste tokenomics summary or Whitepaper excerpt]`
+    };
+
+    const updatePrompt = () => {
+        const coin = (coinEl.value || 'BTC/USDT').trim().toUpperCase();
+        const tf = tfEl.value;
+        const goal = goalEl.value;
+        const risk = riskEl.value;
+        outEl.value = templates[goal](coin, tf, risk);
+    };
+
+    [coinEl, tfEl, goalEl, riskEl].forEach(el => {
+        el.addEventListener('input', updatePrompt);
+        el.addEventListener('change', updatePrompt);
+    });
+
+    copyBtn.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(outEl.value);
+        } catch (err) {
+            outEl.select();
+            document.execCommand('copy');
+        }
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = '✅ Copied!';
+        copyBtn.style.background = '#16c784';
+        setTimeout(() => {
+            copyBtn.textContent = orig;
+            copyBtn.style.background = '#00f2fe';
+        }, 1800);
+    });
+
+    updatePrompt();
+});
+</script>
 <div>
 <span class="prompt-badge">📊 Fundamental Analysis</span>
 <h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">1. In-depth Altcoin Audit Before Purchase</h2>

@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Библиотека ИИ-промптов для криптотрейдинга — Crypto AI Hub</title>
-<meta content="Готовые проверенные промпты для анализа криптовалют, мемкоинов, графиков и риск-менеджмента в ChatGPT, Gemini и локальной Ollama. Копирование в один клик." name="description"/>
+<title>Конструктор и Библиотека ИИ-промптов для криптотрейдинга — Crypto AI Hub</title>
+<meta content="Интерактивный конструктор и библиотека готовых системных промптов для ChatGPT, Gemini и локальной Ollama (Qwen): технический анализ, DCA, поиск китов и аудит альткоинов." name="description"/>
 <meta content="website" property="og:type"/>
 <meta content="Crypto AI Hub" property="og:site_name"/>
 <meta content="Библиотека ИИ-промптов для криптотрейдинга — Crypto AI Hub" property="og:title"/>
@@ -126,6 +126,140 @@
 <!-- ПРОМПТ 1 -->
 <article class="prompt-card">
 <div class="prompt-header">
+
+<section id="ai-prompt-builder" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-bottom: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+<div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">⚡ Интерактивный инструмент (Live)</div>
+<h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.55rem;">Конструктор AI-промптов для анализа крипторынка</h2>
+<p style="color: #b7bdc6; margin: 0 0 22px 0; font-size: 0.95rem; line-height: 1.6;">
+        Выберите монету, таймфрейм и задачу — конструктор соберёт структурированный промпт для ChatGPT, Gemini или локальной модели Qwen (Ollama). Скопируйте его в 1 клик и вставьте свои данные с графиков Binance.
+    </p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 18px;">
+<div>
+<label for="pb-coin" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">1. Монета / Тикер:</label>
+<input id="pb-coin" placeholder="Например: SOL/USDT" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;" type="text" value="BTC/USDT"/>
+</div>
+<div>
+<label for="pb-tf" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">2. Таймфрейм графика:</label>
+<select id="pb-tf" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option value="15m (скальпинг / внутри дня)">15m (внутри дня)</option>
+<option value="1H (краткосрочный тренд)">1H (краткосрочный)</option>
+<option selected="" value="4H (свинг-трейдинг)">4H (свинг-трейдинг)</option>
+<option value="1D (среднесрочный / DCA)">1D (дневной график)</option>
+</select>
+</div>
+<div>
+<label for="pb-goal" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">3. Задача для нейросети:</label>
+<select id="pb-goal" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option selected="" value="ta">Поиск уровней, тренда и точек входа</option>
+<option value="dca">План безопасного усреднения (DCA)</option>
+<option value="whales">Анализ аномальных объёмов и китов</option>
+<option value="dyor">Глубокий аудит проекта (DYOR)</option>
+</select>
+</div>
+<div>
+<label for="pb-risk" style="display: block; color: #848e9c; font-size: 0.8rem; margin-bottom: 6px;">4. Профиль риска:</label>
+<select id="pb-risk" style="width: 100%; padding: 10px 12px; background: #14161a; border: 1px solid #2b3139; border-radius: 6px; color: #fff; font-size: 0.95rem; box-sizing: border-box;">
+<option selected="" value="Консервативный (только спот, риск до 1% на сделку)">Консервативный (Спот, риск 1%)</option>
+<option value="Сбалансированный (спот / низкое плечо до 3x, риск до 2%)">Сбалансированный (риск 2%)</option>
+<option value="Агрессивный (поиск импульсов с жёстким Stop-Loss)">Агрессивный (импульсный)</option>
+</select>
+</div>
+</div>
+<div style="background: #14161a; border: 1px solid #2b3139; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+<span style="color: #f3ba2f; font-size: 0.85rem; font-weight: 700;">Готовый системный промпт:</span>
+<button id="pb-copy-btn" style="background: #00f2fe; color: #0b0e11; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; cursor: pointer;" type="button">📋 Скопировать промпт</button>
+</div>
+<textarea id="pb-output" readonly="" rows="7" style="width: 100%; background: #0b0e11; border: 1px solid #2b3139; border-radius: 6px; color: #eaeaea; font-family: monospace; font-size: 0.9rem; line-height: 1.5; padding: 12px; resize: vertical; box-sizing: border-box;"></textarea>
+</div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const coinEl = document.getElementById('pb-coin');
+    const tfEl = document.getElementById('pb-tf');
+    const goalEl = document.getElementById('pb-goal');
+    const riskEl = document.getElementById('pb-risk');
+    const outEl = document.getElementById('pb-output');
+    const copyBtn = document.getElementById('pb-copy-btn');
+    if (!coinEl || !outEl || !copyBtn) return;
+
+    const templates = {
+        ta: (c, tf, r) => `Выступи в роли старшего криптоаналитика. Проанализируй торговую пару ${c} на таймфрейме ${tf}.
+Профиль риска: ${r}.
+
+Задача:
+1. Определи текущий тренд, ключевые зоны поддержки и сопротивления.
+2. Оцени, есть ли подтверждение движения по объёмам или дивергенция индикаторов.
+3. Предложи 2 сценария (базовый и альтернативный) с конкретными уровнями входа, Stop-Loss и Take-Profit.
+4. Укажи главные риски отмены сценария. Без воды и общих фраз.
+
+Мои текущие данные с графика Binance:
+[Вставьте сюда текущую цену, уровни или скриншот графика]`,
+        dca: (c, tf, r) => `Выступи в роли риск-менеджера криптопортфеля. Составь пошаговый план усреднения позиции (DCA) для актива ${c} с опорой на таймфрейм ${tf}.
+Профиль риска: ${r}.
+
+Задача:
+1. Разбей выделенный депозит на 3–4 лимитных ордера лесенкой от сильных зон спроса.
+2. Рассчитай вес каждого шага (например, 20% / 30% / 50%) для снижения средней цены входа.
+3. Определи зону отмены идеи, где докупки нужно остановить.
+
+Мои вводные (сумма депозита и текущая цена входа):
+[Укажите бюджет в USDT и текущую цену]`,
+        whales: (c, tf, r) => `Выступи в роли специалиста по анализу рыночной микроструктуры и объёмов. Оцени активность крупных игроков по монете ${c} на таймфрейме ${tf}.
+Профиль риска: ${r}.
+
+Задача:
+1. Определи, указывают ли последние всплески объёма на скрытый набор позиции (аккумуляцию) или на распределение перед сливом.
+2. Проверь признаки ложного пробоя и выноса стопов за ключевыми уровнями.
+3. Дай чёткий вердикт: стоит ли ждать ретеста или пропускать движение.
+
+Данные по объёмам и стакану с Binance:
+[Вставьте данные об объёмах за 24ч или скриншот]`,
+        dyor: (c, tf, r) => `Выступи в роли независимого Web3-аудитора. Проведи жёсткий фундаментальный аудит (DYOR) криптопроекта ${c} перед покупкой.
+Профиль риска: ${r}.
+
+Задача:
+1. Оцени токеномику: долю команды и фондов, ближайшие разлоки (vesting) и инфляционное давление.
+2. Назови 3 главных «красных флага» и скрытых риска проекта.
+3. Сравни реальную полезность токена с конкурентами в секторе.
+4. Вынеси итоговую оценку привлекательности для спотового портфеля.
+
+Информация о проекте:
+[Вставьте описание токеномики или выжимку из Whitepaper]`
+    };
+
+    const updatePrompt = () => {
+        const coin = (coinEl.value || 'BTC/USDT').trim().toUpperCase();
+        const tf = tfEl.value;
+        const goal = goalEl.value;
+        const risk = riskEl.value;
+        outEl.value = templates[goal](coin, tf, risk);
+    };
+
+    [coinEl, tfEl, goalEl, riskEl].forEach(el => {
+        el.addEventListener('input', updatePrompt);
+        el.addEventListener('change', updatePrompt);
+    });
+
+    copyBtn.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(outEl.value);
+        } catch (err) {
+            outEl.select();
+            document.execCommand('copy');
+        }
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = '✅ Скопировано!';
+        copyBtn.style.background = '#16c784';
+        setTimeout(() => {
+            copyBtn.textContent = orig;
+            copyBtn.style.background = '#00f2fe';
+        }, 1800);
+    });
+
+    updatePrompt();
+});
+</script>
 <div>
 <span class="prompt-badge">📊 Фундаментальный анализ</span>
 <h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">1. Глубокий аудит альткоина перед покупкой</h2>
