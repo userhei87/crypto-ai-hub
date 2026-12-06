@@ -441,8 +441,7 @@ def rebuild_index_grid():
                 topic, img_name, badge, desc = data
 
                 article_tag = soup.new_tag("article", attrs={"class": "guide-card"})
-                img_tag = soup.new_tag("img", attrs={"src": f"guides/{img_name}", "alt": topic, "class": "card-thumb"})
-
+                img_tag = soup.new_tag("img", attrs={"src": f"guides/{img_name}", "alt": topic, "class": "card-thumb", "loading": "lazy", "decoding": "async"})
                 badge_div = soup.new_tag("div", attrs={"class": "card-badge"})
                 badge_div.string = badge
 

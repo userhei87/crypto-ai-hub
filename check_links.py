@@ -10,10 +10,15 @@ EXPECTED_BINANCE_URL = "https://www.binance.com/register?ref=SHARA10"
 EXPECTED_FIREFAUCET_URL = "https://firefaucet.win/ref/Faust2021"
 EXPECTED_VIEFAUCET_URL = "https://viefaucet.com?r=689a30c473bd65014088c45a"
 
+checked_urls = {}
+
 def check_url(url):
-    """Проверяет внешнюю ссылку на код ответа сервера."""
+    """Проверяет внешнюю ссылку один раз и сохраняет результат в кэш."""
     if url.startswith("#") or not url.startswith("http"):
         return True
+    if url in checked_urls:
+        return checked_urls[url]
+
     try:
         headers = {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
@@ -23,9 +28,13 @@ def check_url(url):
             response = requests.get(url, timeout=7, headers=headers, allow_redirects=True)
         # Код 403 часто отдаёт защита Cloudflare у криптокранов, для браузера ссылка рабочая
         if response.status_code == 403 and ("firefaucet" in url or "viefaucet" in url):
+            checked_urls[url] = True
             return True
-        return response.status_code < 400
+        is_ok = response.status_code < 400
+        checked_urls[url] = is_ok
+        return is_ok
     except Exception:
+        checked_urls[url] = False
         return False
 
 def check_file_links(file_path):
@@ -44,18 +53,26 @@ def check_file_links(file_path):
         href = a_tag["href"].strip()
         
         # 1. Проверка внутренних относительных ссылок хаба
-        if not href.startswith("http") and not href.startswith("#"):
-            clean_href = href.split("#")[0]
+        if not href.startswith("http") and not href.startswith("#") and not href.startswith("mailto:"):
+            clean_href = href.split("#")[0].split("?")[0]
             
-            if clean_href.startswith("guides/"):
-                target_path = os.path.join(ROOT_DIR, clean_href)
-            elif rel_path.startswith("guides") and not clean_href.startswith(".."):
-                target_path = os.path.join(GUIDES_DIR, clean_href)
+            if clean_href == "" or clean_href == "/":
+                target_path = os.path.join(ROOT_DIR, "index.html")
+            elif clean_href.startswith("/"):
+                rel_target = clean_href.lstrip("/")
+                if rel_target.endswith("/"):
+                    target_path = os.path.join(ROOT_DIR, rel_target, "index.html")
+                else:
+                    target_path = os.path.join(ROOT_DIR, rel_target)
             else:
-                target_path = os.path.join(ROOT_DIR, clean_href.replace("../", ""))
+                base_dir = os.path.dirname(file_path)
+                if clean_href.endswith("/"):
+                    target_path = os.path.join(base_dir, clean_href, "index.html")
+                else:
+                    target_path = os.path.join(base_dir, clean_href)
                 
             if not os.path.exists(target_path):
-                print(f"❌ Битая внутренняя ссылка: '{href}' (Файл не найден на диске)")
+                print(f"❌ Битая внутренняя ссылка: '{href}' (Файл не найден: {target_path})")
                 broken_count += 1
                 
         # 2. Проверка внешних ссылок и точного совпадения реферальных URL
@@ -79,21 +96,16 @@ def check_file_links(file_path):
 
 def main():
     print("=" * 65)
-    print("   CRYPTO-AI HUB — ПРОВЕРКА ССЫЛОК И РЕФЕРАЛЬНЫХ КОДОВ")
+    print("   CRYPTO-AI HUB — ПОЛНАЯ ПРОВЕРКА ССЫЛОК (RU + EN)")
     print("=" * 65)
     
-    # Проверяем все корневые страницы сайта
-    root_pages = ["index.html", "news.html", "prompts.html", "calculator.html", "partners.html", "disclaimer.html"]
-    for page in root_pages:
-        check_file_links(os.path.join(ROOT_DIR, page))
-    
-    # Проверяем все гайды в папке guides/
-    if os.path.exists(GUIDES_DIR):
-        for file in sorted(os.listdir(GUIDES_DIR)):
+    for root, dirs, files in os.walk(ROOT_DIR):
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        for file in sorted(files):
             if file.endswith(".html"):
-                check_file_links(os.path.join(GUIDES_DIR, file))
+                check_file_links(os.path.join(root, file))
                 
-    print("\n🏁 Проверка завершена.")
+    print("\n🏁 Полная проверка всех страниц завершена.")
 
 if __name__ == "__main__":
     main()
