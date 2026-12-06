@@ -373,52 +373,6 @@
 </div>
 </section>
 </div>
-<section class="cta-banner">
-<h3>Готовы применить расчёты на практике?</h3>
-<p>Зарегистрируйтесь на Binance по нашей партнёрской ссылке (код <strong>SHARA10</strong>), чтобы получить постоянную скидку 10% на спотовые комиссии и доступ к продуктам Binance Earn.</p>
-<a class="cta-link" href="https://www.binance.com/register?ref=SHARA10" rel="nofollow noopener" target="_blank">Открыть счёт на Binance со скидкой 10%</a>
-</section>
-<script>
-document.addEventListener('DOMContentLoaded', async () => {
-    const valEl = document.getElementById('fng-value');
-    const lblEl = document.getElementById('fng-label');
-    const yestEl = document.getElementById('fng-yesterday');
-    const weekEl = document.getElementById('fng-week');
-    const ptrEl = document.getElementById('fng-pointer');
-    const advEl = document.getElementById('fng-ai-advice');
-
-    const translateStatus = (v) => {
-        if (v <= 24) return { text: 'Экстремальный страх', color: '#ea3943', advice: 'Рынок в зоне паники. Исторически это лучшая фаза для планового накопления фундаментальных монет (BTC, ETH) по стратегии DCA. Можно увеличить стандартный шаг покупки на 20–30%, но не заходить на весь депозит сразу.' };
-        if (v <= 46) return { text: 'Страх', color: '#ea8c00', advice: 'Инвесторы настроены осторожно. Оптимальное время для спокойных регулярных покупок по расписанию (DCA) без эмоционального давления толпы.' };
-        if (v <= 54) return { text: 'Нейтрально', color: '#f3ba2f', advice: 'Баланс сил на рынке. Придерживайтесь базового плана DCA: покупайте фиксированную сумму строго по графику, не пытаясь угадать локальное движение.' };
-        if (v <= 75) return { text: 'Жадность', color: '#93c47d', advice: 'На рынке растёт оптимизм. Соблюдайте дисциплину: не увеличивайте объём покупок на зелёных свечах и рассмотрите перевод части прибыли в стейкинг Binance Earn.' };
-        return { text: 'Экстремальная жадность', color: '#16c784', advice: 'Высокий риск перегрева и FOMO. Постарайтесь не делать импульсивных крупных покупок — лучше сократить шаг DCA или зафиксировать часть прибыли по заранее заданным целям.' };
-    };
-
-    try {
-        const res = await fetch('https://api.alternative.me/fng/?limit=7');
-        const json = await res.json();
-        if (json && json.data && json.data.length > 0) {
-            const today = parseInt(json.data[0].value, 10);
-            const yesterday = json.data[1] ? parseInt(json.data[1].value, 10) : today;
-            const weekAgo = json.data[6] ? parseInt(json.data[6].value, 10) : yesterday;
-            const info = translateStatus(today);
-
-            valEl.textContent = today;
-            valEl.style.color = info.color;
-            lblEl.textContent = info.text;
-            lblEl.style.color = info.color;
-            yestEl.textContent = yesterday + ' / 100';
-            weekEl.textContent = weekAgo + ' / 100';
-            ptrEl.style.left = Math.min(100, Math.max(0, today)) + '%';
-            advEl.textContent = info.advice;
-        }
-    } catch (e) {
-        lblEl.textContent = 'Временно недоступно';
-        advEl.textContent = 'Не удалось загрузить данные API. Придерживайтесь плановой стратегии усреднения (DCA) с фиксированным шагом.';
-    }
-});
-</script>
 <section class="calc-card" id="dca-breakeven-tool" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-top: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
 <div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">🧮 Усреднение позиции (DCA)</div>
 <h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">4. Калькулятор усреднения цены (DCA) и точки безубыточности</h2>
@@ -478,8 +432,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 <div id="dca-total-coins" style="color: #16c784; font-size: 1.25rem; font-weight: 700;">0.000000</div>
 </div>
 </div>
-</section>
-<script>
+</section><script>
 document.addEventListener('DOMContentLoaded', () => {
     const container = document.getElementById('dca-rows-container');
     const addBtn = document.getElementById('dca-add-btn');
@@ -545,6 +498,51 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     feeSelect.addEventListener('change', recalcDCA);
     recalcDCA();
+});
+</script><section class="cta-banner" style="background: linear-gradient(135deg, #1e2026, #2b3139); border: 1px solid #f3ba2f; padding: 30px; border-radius: 12px; margin-top: 35px; text-align: center;">
+<h3>Готовы применить расчёты на практике?</h3>
+<p>Зарегистрируйтесь на Binance по нашей партнёрской ссылке (код <strong>SHARA10</strong>), чтобы получить постоянную скидку 10% на спотовые комиссии и доступ к продуктам Binance Earn.</p>
+<a class="cta-link" href="https://www.binance.com/register?ref=SHARA10" rel="nofollow noopener" target="_blank">Открыть счёт на Binance со скидкой 10%</a>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+    const valEl = document.getElementById('fng-value');
+    const lblEl = document.getElementById('fng-label');
+    const yestEl = document.getElementById('fng-yesterday');
+    const weekEl = document.getElementById('fng-week');
+    const ptrEl = document.getElementById('fng-pointer');
+    const advEl = document.getElementById('fng-ai-advice');
+
+    const translateStatus = (v) => {
+        if (v <= 24) return { text: 'Экстремальный страх', color: '#ea3943', advice: 'Рынок в зоне паники. Исторически это лучшая фаза для планового накопления фундаментальных монет (BTC, ETH) по стратегии DCA. Можно увеличить стандартный шаг покупки на 20–30%, но не заходить на весь депозит сразу.' };
+        if (v <= 46) return { text: 'Страх', color: '#ea8c00', advice: 'Инвесторы настроены осторожно. Оптимальное время для спокойных регулярных покупок по расписанию (DCA) без эмоционального давления толпы.' };
+        if (v <= 54) return { text: 'Нейтрально', color: '#f3ba2f', advice: 'Баланс сил на рынке. Придерживайтесь базового плана DCA: покупайте фиксированную сумму строго по графику, не пытаясь угадать локальное движение.' };
+        if (v <= 75) return { text: 'Жадность', color: '#93c47d', advice: 'На рынке растёт оптимизм. Соблюдайте дисциплину: не увеличивайте объём покупок на зелёных свечах и рассмотрите перевод части прибыли в стейкинг Binance Earn.' };
+        return { text: 'Экстремальная жадность', color: '#16c784', advice: 'Высокий риск перегрева и FOMO. Постарайтесь не делать импульсивных крупных покупок — лучше сократить шаг DCA или зафиксировать часть прибыли по заранее заданным целям.' };
+    };
+
+    try {
+        const res = await fetch('https://api.alternative.me/fng/?limit=7');
+        const json = await res.json();
+        if (json && json.data && json.data.length > 0) {
+            const today = parseInt(json.data[0].value, 10);
+            const yesterday = json.data[1] ? parseInt(json.data[1].value, 10) : today;
+            const weekAgo = json.data[6] ? parseInt(json.data[6].value, 10) : yesterday;
+            const info = translateStatus(today);
+
+            valEl.textContent = today;
+            valEl.style.color = info.color;
+            lblEl.textContent = info.text;
+            lblEl.style.color = info.color;
+            yestEl.textContent = yesterday + ' / 100';
+            weekEl.textContent = weekAgo + ' / 100';
+            ptrEl.style.left = Math.min(100, Math.max(0, today)) + '%';
+            advEl.textContent = info.advice;
+        }
+    } catch (e) {
+        lblEl.textContent = 'Временно недоступно';
+        advEl.textContent = 'Не удалось загрузить данные API. Придерживайтесь плановой стратегии усреднения (DCA) с фиксированным шагом.';
+    }
 });
 </script>
 </main>
