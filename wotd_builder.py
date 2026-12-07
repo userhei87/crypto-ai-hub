@@ -15,12 +15,12 @@ WOTD_DATES_EN = "December 7 – 13, 2026"
 WOTD_POOL = "14 BNB"
 
 WOTD_WORDS = {
-    8: ["CONTRACT"],
-    7: ["CONNECT", "CONVERT", "TRADING"],
-    6: ["ACCESS", "EQUITY", "FUTURE", "GROWTH", "MARGIN", "MARKET", "OPTION"],
-    5: ["ASSET", "HEDGE", "INDEX", "SHARE", "STOCK", "TOKEN", "TRADE"],
-    4: ["BOND", "RISK"],
-    3: []
+    8: ["DIVIDEND", "EXCHANGE"],
+    7: ["CAPITAL", "TRADING"],
+    6: ["INVEST", "GROWTH", "BROKER", "MARKET", "EQUITY", "GLOBAL"],
+    5: ["TRADE", "STOCK", "ASSET", "SHARE", "INDEX"],
+    4: ["BOND", "FUND", "RISK", "LOAN", "GOLD"],
+    3: ["BUY", "ETF", "IPO"]
 }
 # =========================================================================
 
