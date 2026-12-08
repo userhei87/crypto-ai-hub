@@ -4,3 +4,5 @@ translator.py
 translate_pages.py
 tg_poster.py
 news_images/
+*.bak
+__pycache__/

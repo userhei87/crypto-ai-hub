@@ -1,8 +1,10 @@
 import os
 import re
+import json
 import random
 import logging
 import shutil
+from datetime import datetime
 from html import escape
 from bs4 import BeautifulSoup
 
@@ -225,12 +227,35 @@ def get_related_guides_html(current_file):
     </section>
     """
 
-def build_article_html(file_name, topic, img_name, desc, article_content):
+def get_article_dates(file_path):
+    today = datetime.today().strftime("%Y-%m-%d")
+    date_published = today
+    date_modified = today
+    if os.path.exists(file_path):
+        mtime_str = datetime.fromtimestamp(os.path.getmtime(file_path)).strftime("%Y-%m-%d")
+        date_modified = mtime_str
+        date_published = mtime_str
+        try:
+            with open(file_path, "r", encoding="utf-8") as f:
+                soup = BeautifulSoup(f.read(), "html.parser")
+            ld = soup.find("script", type="application/ld+json")
+            if ld and ld.string:
+                data = json.loads(ld.string)
+                if isinstance(data, dict) and data.get("datePublished"):
+                    date_published = data["datePublished"]
+        except Exception:
+            pass
+    return date_published, date_modified
+
+def build_article_html(file_name, topic, img_name, desc, article_content, date_published=None, date_modified=None):
     safe_topic = escape(topic)
     safe_image = escape(img_name, quote=True)
     safe_desc = escape(desc, quote=True)
     clean_text = fix_article_links(article_content)
     related_block = get_related_guides_html(file_name)
+    today = datetime.today().strftime("%Y-%m-%d")
+    date_published = date_published or today
+    date_modified = date_modified or today
     page_url = f"https://crypto-ai-hub.com/guides/{file_name}"
     og_image_url = f"https://crypto-ai-hub.com/guides/{safe_image}"
 
@@ -275,6 +300,8 @@ def build_article_html(file_name, topic, img_name, desc, article_content):
           "url": "https://crypto-ai-hub.com/images/favicon.png"
         }}
       }},
+      "datePublished": "{date_published}",
+      "dateModified": "{date_modified}",
       "mainEntityOfPage": {{
         "@type": "WebPage",
         "@id": "{page_url}"
@@ -408,8 +435,9 @@ def update_all_guides():
             article_content = f"<h2>{topic}</h2><p>Инструкция находится в процессе автоматической генерации локальным ИИ. Пожалуйста, запустите writer.py для обновления контента.</p>"
 
         try:
+            date_pub, date_mod = get_article_dates(file_path)
             create_backup(file_path)
-            new_html = build_article_html(file_name, topic, img_name, desc, article_content)
+            new_html = build_article_html(file_name, topic, img_name, desc, article_content, date_pub, date_mod)
             with open(file_path, "w", encoding="utf-8") as f:
                 f.write(new_html)
             logging.info(f"✅ Статья обновлена: {file_name}")
