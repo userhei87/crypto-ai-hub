@@ -9,6 +9,8 @@ GUIDES_DIR = os.path.join(ROOT_DIR, "guides")
 EXPECTED_BINANCE_URL = "https://www.binance.com/register?ref=SHARA10"
 EXPECTED_FIREFAUCET_URL = "https://firefaucet.win/ref/Faust2021"
 EXPECTED_VIEFAUCET_URL = "https://viefaucet.com?r=689a30c473bd65014088c45a"
+EXPECTED_LEDGER_URL = "https://shop.ledger.com/?r=841ff5d56498"
+EXPECTED_BYBIT_URL = "https://www.bybit.com/invite?ref=0AQXDYA&medium=referral&utm_campaign=evergreen&share_to=link"
 
 checked_urls = {}
 
@@ -85,6 +87,12 @@ def check_file_links(file_path):
                 broken_count += 1
             elif "viefaucet.com" in href.lower() and href != EXPECTED_VIEFAUCET_URL:
                 print(f"⚠️ Неверная ссылка Vie Faucet: '{href}' (Ожидается: {EXPECTED_VIEFAUCET_URL})")
+                broken_count += 1
+            elif "shop.ledger.com" in href.lower() and href != EXPECTED_LEDGER_URL:
+                print(f"⚠️ Неверная ссылка Ledger: '{href}' (Ожидается: {EXPECTED_LEDGER_URL})")
+                broken_count += 1
+            elif "bybit.com" in href.lower() and href != EXPECTED_BYBIT_URL:
+                print(f"⚠️ Неверная ссылка Bybit: '{href}' (Ожидается: {EXPECTED_BYBIT_URL})")
                 broken_count += 1
 
             if not check_url(href):
