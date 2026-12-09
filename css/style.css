@@ -697,3 +697,15 @@ button.menu-toggle:hover,
     background: rgba(14, 203, 129, 0.2);
     color: #0ecb81;
 }
+
+.article-text a.btn-cta,
+.article-text a.btn-cta:visited {
+    background-color: #00f2fe !important;
+    color: #0b0e11 !important;
+    text-decoration: none !important;
+}
+
+.article-text a.btn-cta:hover {
+    background-color: #4facfe !important;
+    color: #0b0e11 !important;
+}
