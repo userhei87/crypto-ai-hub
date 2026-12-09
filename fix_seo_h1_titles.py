@@ -51,10 +51,12 @@ def is_title_heading(h_text, full_title):
 def fix_guides():
     h1_fixed = 0
     title_fixed = 0
-    for folder in ["guides", os.path.join("en", "guides")]:
+    for folder in [".", "en", "guides", os.path.join("en", "guides")]:
         if not os.path.isdir(folder):
             continue
         for path in sorted(glob.glob(os.path.join(folder, "*.html"))):
+            if os.path.basename(path).startswith("google"):
+                continue
             with open(path, "r", encoding="utf-8") as f:
                 raw = f.read()
             soup = BeautifulSoup(raw, "html.parser")
