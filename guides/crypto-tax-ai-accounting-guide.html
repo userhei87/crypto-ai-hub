@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться — Crypto AI Hub</title>
+    <meta name="description" content="Пошаговый разбор учёта криптосделок, методов расчёта прибыли (FIFO), экспорта CSV с Binance и автоматизации отчётов через локальный ИИ.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/crypto-tax-ai-accounting-guide.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться — Crypto AI Hub">
+    <meta property="og:description" content="Пошаговый разбор учёта криптосделок, методов расчёта прибыли (FIFO), экспорта CSV с Binance и автоматизации отчётов через локальный ИИ.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться",
+      "description": "Пошаговый разбор учёта криптосделок, методов расчёта прибыли (FIFO), экспорта CSV с Binance и автоматизации отчётов через локальный ИИ.",
+      "image": "https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "url": "https://crypto-ai-hub.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://crypto-ai-hub.com/images/favicon.png"
+        }
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://crypto-ai-hub.com/guides/crypto-tax-ai-accounting-guide.html"
+      }
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/crypto-tax-ai-accounting-guide.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="crypto-tax-ai-accounting-guide.png" alt="Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h2>Главное из гайда (Key Takeaways)</h2>
+<ul>
+<li>Криптовалютные налоги — это обязательная часть взаимодействия с Web3, которую нельзя игнорировать, даже если вы просто торгуете на децентрализованных площадках.</li>
+<li>Искусственный интеллект и локальные языковые модели значительно упрощают сбор истории транзакций, расчёт налогооблагаемой базы и формирование отчётов.</li>
+<li>Использование конфиденциальных локальных моделей, таких как семейство Qwen через Ollama, гарантирует защиту ваших приватных ключей и персональных данных от утечек в сеть.</li>
+<li>Правильный выбор метода учёта активов, например FIFO или средневзвешенной цены, помогает законно оптимизировать налоговые выплаты.</li>
+<li>Автоматизация рутинных задач через правильно составленные промпты для ИИ экономит десятки часов работы и сводит к минимуму человеческий фактор при расчётах.</li>
+</ul>
+<h2>Введение: почему учёт криптотранзакций стал головной болью для новичков</h2>
+<p>Мир Web3 манит своей децентрализацией, свободой транзакций и возможностью быстрого заработка на стейкинге, фарминге доходности и NFT. Однако с ростом популярности криптовалют налоговые органы по всему миру начинают уделять цифровым активам пристальное внимание. Если раньше блокчейн казался серой зоной, то сегодня регуляторы требуют от пользователей отчётов по каждому движению средств. Для новичка это становится настоящим испытанием: как учесть сотни транзакций на разных блокчейнах, рассчитать прибыль и не запутаться в комиссиях газовых сетей?</p>
+<p>К счастью, на помощь приходит искусственный интеллект. Современные нейросети способны анализировать огромные массивы блокчейн-данных, сопоставлять их с рыночными ценами в моменты совершения сделок и генерировать готовые отчёты для налоговых инспекций. Но использовать публичные облачные сервисы для анализа личных финансов небезопасно, ведь вы рискуете раскрыть свои кошельки и стратегии. Именно поэтому в этом подробном руководстве мы разберем, как использовать ИИ и локальные модели для безопасного, точного и комфортного расчёта налогов.</p>
+<h2>Шаг 1: Сбор всей истории транзакций по блокчейнам и биржам</h2>
+<p>Первый и самый трудоемкий этап подготовки любого налогового отчёта — это консолидация данных. Большинство пользователей Web3 не ограничиваются одной платформой. Вы можете покупать активы на централизованных биржах, переводить их на аппаратные кошельки, участвовать в пулах ликвидности на Ethereum, Solana или Arbitrum, а также торговать на децентрализованных биржах (DEX). Чтобы ИИ смог помочь вам с расчётами, ему нужно предоставить полную и достоверную историю.</p>
+<p>Начните с централизованных площадок. Например, если вы активно используете <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, вам необходимо зайти в личный кабинет, перейти в раздел истории транзакций и выгрузить детальные отчёты за весь налоговый период в формате CSV или Excel. Обязательно выгружайте не только историю спотовой торговли, но и данные о депозитах, выводе средств, реферальных бонусах, кэшбэке и вознаграждениях от стейкинга.</p>
+<p>Для децентрализованных кошельков задача выглядит иначе. Блокчейны публичны, поэтому вам не нужно запрашивать выписки у банка. Достаточно использовать публичные адреса ваших кошельков. Вы можете ввести их в специальные блокчейн-сканеры, такие как Etherscan или Solscan, и экспортировать транзакции в таблицы. <strong>Важно собрать все адреса</strong>, включая те, которые вы использовали всего один раз для минта NFT или тестирования нового протокола. Потеря даже небольшого кошелька может исказить расчёт остатков на балансе.</p>
+<h2>Шаг 2: Выбор метода оценки стоимости активов</h2>
+<p>Когда все данные собраны, перед вами встает фундаментальный вопрос бухгалтерского учёта: по какому методу списывать проданные или обменянные активы? Налоговое законодательство в большинстве юрисдикций предлагает несколько стандартных подходов, и от вашего выбора напрямую зависит сумма налога к уплате. Искусственный интеллект отлично понимает логику этих методов, но вам нужно четко указать ему, какой именно алгоритм применять.</p>
+<p>Первый метод — это <strong>FIFO</strong> (First In, First Out), что означает "первым пришел — первым ушел". Это самый популярный и часто требуемый регуляторами метод. Суть его в том, что при продаже криптовалюты налоговая считает, что вы продаете самые старые из имеющихся у вас монет. Если вы купили биткоин три года назад по 10 000 долларов, а сегодня продаете его по 60 000 долларов, то налогооблагаемая база будет рассчитываться как разница между текущей ценой и той самой старой ценой покупки.</p>
+<p>Второй метод — <strong>LIFO</strong> (Last In, First Out), то есть "последним пришел — первым ушел". Здесь первыми списываются те активы, которые были куплены последними. В условиях растущего рынка этот метод может существенно снизить налогооблагаемую базу за счет того, что последние покупки совершались по более высоким ценам.</p>
+<p>Третий метод — <strong>средневзвешенная стоимость</strong> (Weighted Average Cost). В этом случае стоимость каждой единицы актива рассчитывается как среднее арифметическое всех затрат на его приобретение с учетом количества. ИИ справляется с этой математикой за доли секунды, если вы правильно структурируете входные данные.</p>
+<h2>Шаг 3: Настройка безопасного ИИ-окружения с помощью локальных моделей</h2>
+<p>Главная ошибка новичков при использовании искусственного интеллекта для работы с финансами — это отправка конфиденциальных данных в открытые облачные чат-боты. Загружая файлы с историей ваших транзакций, адресами кошельков и суммами на счетах в сторонние коммерческие сервисы, вы нарушаете базовые принципы цифровой безопасности и конфиденциальности. Ваши финансовые потоки могут стать достоянием третьих лиц.</p>
+<p>Решением этой проблемы является использование <strong>локальных языковых моделей</strong>. Вы можете установить нейросеть прямо на свой персональный компьютер, и все расчеты будут происходить внутри вашего устройства без отправки данных в интернет. Отличным выбором для этих целей служат модели семейств Qwen или Llama, которые отлично понимают русский язык, обладают мощными математическими способностями и могут обрабатывать большие объемы текста и табличных данных.</p>
+<p>Для запуска такой модели вам понадобятся простая в установке программа Ollama и удобный графический интерфейс, например Open WebUI. Скачайте программу с официального сайта, установите её и загрузите актуальную версию языковой модели через терминал простой командой. После этого вы получите полноценного персонального крипто-бухгалтера, который работает автономно и гарантирует абсолютную приватность ваших данных.</p>
+<h2>Шаг 4: Разработка промптов для анализа и генерации отчётов</h2>
+<p>Когда локальная нейросеть установлена и готова к работе, наступает этап взаимодействия с ней через текстовые запросы, или промпты. Чтобы ИИ выдал точный и юридически корректный результат, ваш запрос должен быть предельно структурированным. Избегайте размытых формулировок и давайте модели четкие вводные данные и правила расчёта.</p>
+<p>Ниже приведен пример эффективного системного промпта, который вы можете скопировать и использовать в своей локальной нейросети для анализа выгруженных файлов.</p>
+<pre><code>Ты профессиональный крипто-бухгалтер и налоговый консультант. Твоя задача — проанализировать предоставленный файл с историей транзакций и сформировать детальный налоговый отчёт.
+Входные данные:
+1. Метод расчёта: FIFO (First In, First Out).
+2. Валюта отчёта: USD.
+3. Учитывай все комиссии сетей и бирж как уменьшение налогооблагаемой базы или расходы, если это разрешено правилами.
+4. Раздели все операции на категории: спотовая торговля, стейкинг-доход, обмен токенов на DEX, вывод на фиатные карты.
+Требования к отчёту:
+- Рассчитай общую сумму доходов от реализации криптоактивов.
+- Рассчитай общую сумму подтвержденных расходов на покупку этих активов.
+- Определи чистую налогооблагаемую прибыль.
+- Выведи список всех транзакций, вызвавших налогооблагаемое событие, в виде аккуратной таблицы с указанием даты, типа операции, актива, суммы в исходной валюте и эквивалента в USD на момент совершения сделки.
+Действуй строго по шагам и выдай результат в формате чистого текста без лишних вводных слов.
+</code></pre>
+<p>Вы можете скорректировать этот промпт под требования налогового законодательства вашей конкретной страны, добавив специфические правила учета аирдропов или NFT-транзакций.</p>
+<h2>Сценарии расчёта и практические примеры</h2>
+<p>Чтобы понять, как ИИ обрабатывает данные на практике, рассмотрим несколько типичных сценариев, с которыми сталкивается каждый активный пользователь Web3.</p>
+<p><strong>Сценарий 1: Спотовая торговля и фиксация прибыли.</strong> Вы купили 1 ETH на бирже <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a> за 2000 долларов в январе, а через полгода продали его за 3500 долларов. ИИ фиксирует налогооблагаемое событие. Доход составляет 3500 USD, расходы — 2000 USD, налогооблагаемая база — 1500 USD.</p>
+<p><strong>Сценарий 2: Стейкинг и пассивный доход.</strong> Вы получали вознаграждения в токенах ADA за стейкинг. В момент получения каждого вознаграждения ИИ должен зафиксировать рыночную стоимость токена в фиате и записать её как ваш доход. Когда вы решите продать эти монеты через год по другой цене, ИИ рассчитает прирост капитала уже от новой базовой стоимости.</p>
+<p><strong>Сценарий 3: Сложные DeFi-свопы.</strong> Вы обменяли USDC на редкий альткоин в пуле Uniswap. Для налоговой это считается продажей USDC (даже стейблкоина) и покупкой нового актива. ИИ сопоставляет курс обмена, рассчитывает курсовую разницу и фиксирует транзакцию в общем отчёте.</p>
+<p><strong>Таблица типов транзакций и их налоговый статус:</strong></p>
+<ul>
+<li>Покупка крипты за фиат: Не является налогооблагаемым событием, формирует базу расходов.</li>
+<li>Продажа крипты за фиат: Налогооблагаемое событие, фиксация прибыли или убытка.</li>
+<li>Крипто-крипто обмен (Своп): Налогооблагаемое событие, эквивалентное продаже одного актива и покупке другого.</li>
+<li>Получение стейкинга/аирдропа: Доход в момент получения по рыночной стоимости.</li>
+<li>Перевод между своими кошельками: Не является налогооблагаемым событием, учитывается только комиссия сети.</li>
+</ul>
+<h2>Частые ошибки новичков при подготовке крипто-отчётов</h2>
+<p>Даже с использованием искусственного избыточного интеллекта неопытные пользователи часто совершают типичные ошибки, которые могут привести к штрафам от налоговых органов. Первая и самая распространенная ошибка — <strong>игнорирование мелких транзакций и комиссий</strong>. Новички часто считают, что если они потратили на газ всего один доллар при переводе в сети Ethereum, то его не нужно учитывать. Однако в масштабах сотен транзакций такие расходы складываются в значительные суммы, которые уменьшают вашу налогооблагаемую прибыль.</p>
+<p>Вторая ошибка — <strong>путаница с часовыми поясами</strong>. Биржи и блокчейны записывают транзакции по всемирному координированному времени (UTC). Если вы живете в другом часовом поясе, дата сделки на стыке года может сместиться на первое января следующего года. Это критически важно, так как относится к разным налоговым периодам. Обязательно указывайте ИИ ваш местный часовой пояс при загрузке данных.</p>
+<p>Третья ошибка — <strong>отсутствие учета форков, аирдропов и NFT</strong>. Многие считают цифровое искусство или бесплатные токены за проектные активности чем-то несущественным. Налоговые органы большинства развитых стран трактуют получение любых бесплатных токенов как получение дохода по рыночной стоимости в момент зачисления на кошелек. ИИ легко находит такие операции, если вы не забыли выгрузить историю по всем смарт-контрактам, с которыми взаимодействовали.</p>
+<h2>Заключение: будущее налогового учёта в Web3</h2>
+<p>Подготовка налоговой отчётности по криптовалютным операциям больше не должна вызывать панику или требовать найма дорогостоящих специализированных бухгалтеров. Благодаря развитию искусственного интеллекта и доступности локальных языковых моделей каждый пользователь блокчейна может самостоятельно навести порядок в своих финансах за считанные минуты.</p>
+<p>Главное правило успешного крипто-учёта — это дисциплина. Регулярно выгружайте историю транзакций с бирж вроде <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, сохраняйте адреса всех своих кошельков и используйте изолированные локальные нейросети для анализа данных. Такой подход не только защитит ваши персональные данные от утечек, но и позволит абсолютно законно оптимизировать налоговые выплаты, используя прозрачные и проверенные методы расчёта.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+            
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="crypto-trading-psychology.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="crypto-trading-psychology.png" alt="Психология криптотрейдинга и ИИ: Как победить себя с помощью алгоритмов" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Психология и ИИ</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Психология криптотрейдинга и ИИ: Как победить себя с помощью алгоритмов</h4>
+            </div>
+        </a>
+        
+        <a href="crypto-wallet-safety.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="crypto-wallet-safety.png" alt="Безопасность криптокошельков: Как защитить свои цифровые активы" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Безопасность криптокошельков: Как защитить свои цифровые активы</h4>
+            </div>
+        </a>
+        
+        <a href="ai-phishing-protection.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-phishing-protection.png" alt="Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность Web3</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+             <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
+             <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+             Наш Telegram-канал
+         </a>
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.querySelector('button.menu-toggle');
+            const nav = document.querySelector('.nav-links');
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }
+            };
+
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeMenu();
+            });
+        });
+    </script>
+</body>
+</html>
