@@ -180,6 +180,18 @@ def create_backup(file_path):
             shutil.copy2(file_path, backup_path)
             logging.info(f"Создана резервная копия: {backup_path}")
 
+def make_seo_title(topic, max_len=65):
+    full = f"{topic} — Crypto AI Hub"
+    if len(full) <= max_len:
+        return full
+    if len(topic) <= max_len:
+        return topic
+    if ":" in topic:
+        part = topic.split(":", 1)[0].strip()
+        if 22 <= len(part) <= max_len:
+            return part
+    return topic[:max_len - 1].rsplit(" ", 1)[0].rstrip(",;:-—") + "…"
+
 def fix_article_links(html_content):
     soup = BeautifulSoup(html_content, "html.parser")
     for link in soup.find_all("a", href=True):
@@ -264,6 +276,8 @@ def build_article_html(file_name, topic, img_name, desc, article_content, date_p
     safe_image = escape(img_name, quote=True)
     safe_desc = escape(desc, quote=True)
     clean_text = fix_article_links(article_content)
+    if '<h1' not in clean_text.lower():
+        clean_text = f'<h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">{safe_topic}</h1>\n' + clean_text
     related_block = get_related_guides_html(file_name)
     today = datetime.today().strftime("%Y-%m-%d")
     date_published = date_published or today
@@ -276,7 +290,7 @@ def build_article_html(file_name, topic, img_name, desc, article_content, date_p
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{safe_topic} — Crypto AI Hub</title>
+    <title>{make_seo_title(safe_topic)}</title>
     <meta name="description" content="{safe_desc}">
     <link rel="canonical" href="{page_url}">
     <link rel="alternate" hreflang="ru" href="{page_url}">
