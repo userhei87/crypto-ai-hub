@@ -11,6 +11,7 @@ EXPECTED_FIREFAUCET_URL = "https://firefaucet.win/ref/Faust2021"
 EXPECTED_VIEFAUCET_URL = "https://viefaucet.com?r=689a30c473bd65014088c45a"
 EXPECTED_LEDGER_URL = "https://shop.ledger.com/?r=841ff5d56498"
 EXPECTED_BYBIT_URL = "https://www.bybit.com/invite?ref=0AQXDYA&medium=referral&utm_campaign=evergreen&share_to=link"
+EXPECTED_COINTRACKING_URL = "https://cointracking.info?ref=F556072"
 
 checked_urls = {}
 
@@ -94,6 +95,9 @@ def check_file_links(file_path):
             elif "bybit.com" in href.lower() and href != EXPECTED_BYBIT_URL:
                 print(f"⚠️ Неверная ссылка Bybit: '{href}' (Ожидается: {EXPECTED_BYBIT_URL})")
                 broken_count += 1
+            elif "cointracking.info" in href.lower() and href != EXPECTED_COINTRACKING_URL:
+                print(f"⚠️ Неверная ссылка CoinTracking: '{href}' (Ожидается: {EXPECTED_COINTRACKING_URL})")
+                broken_count += 1    
 
             if not check_url(href):
                 print(f"❌ Битая внешняя ссылка: '{href}' (Сервер недоступен или вернул ошибку)")
