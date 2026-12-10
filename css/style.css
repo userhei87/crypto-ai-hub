@@ -698,14 +698,19 @@ button.menu-toggle:hover,
     color: #0ecb81;
 }
 
+a.btn-cta,
+a.btn-cta:visited,
 .article-text a.btn-cta,
 .article-text a.btn-cta:visited {
     background-color: #00f2fe !important;
     color: #0b0e11 !important;
     text-decoration: none !important;
+    transition: background-color 0.2s, transform 0.2s;
 }
 
+a.btn-cta:hover,
 .article-text a.btn-cta:hover {
     background-color: #4facfe !important;
     color: #0b0e11 !important;
+    transform: translateY(-1px);
 }
