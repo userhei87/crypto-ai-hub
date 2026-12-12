@@ -708,13 +708,6 @@ a.btn-cta:visited,
     transition: background-color 0.2s, transform 0.2s;
 }
 
-a.btn-cta:hover,
-.article-text a.btn-cta:hover {
-    background-color: #4facfe !important;
-    color: #0b0e11 !important;
-    transform: translateY(-1px);
-}
-
 /* Единый стиль для нативных партнёрских кнопок (Ledger, Bybit, CoinTracking) */
 a.btn-cta,
 a.btn-cta:visited {
