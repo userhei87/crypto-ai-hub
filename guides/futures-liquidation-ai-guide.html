@@ -1,31 +1,29 @@
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Как рассчитать ликвидацию и безопасное плечо на фьючерсах…</title>
-<meta content="Практический разбор расчёта цены ликвидации, маржи и безопасного кредитного плеча на Binance Futures с готовым промптом для локального ИИ." name="description"/>
-<link href="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html" rel="canonical"/>
-<link href="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html" hreflang="ru" rel="alternate"/>
-<link href="https://crypto-ai-hub.com/en/guides/futures-liquidation-ai-guide.html" hreflang="en" rel="alternate"/>
-<meta content="article" property="og:type"/>
-<meta content="Crypto AI Hub" property="og:site_name"/>
-<meta content="Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году — Crypto AI Hub" property="og:title"/>
-<meta content="Практический разбор расчёта цены ликвидации, маржи и безопасного кредитного плеча на Binance Futures с готовым промптом для локального ИИ." property="og:description"/>
-<meta content="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html" property="og:url"/>
-<meta content="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.png" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<link href="../css/style.css" rel="stylesheet"/>
-<link href="/images/favicon.png" rel="icon" sizes="144x144" type="image/png"/>
-<link href="/images/favicon.png" rel="apple-touch-icon"/>
-<meta content="#1e2026" name="theme-color"/>
-<script type="application/ld+json">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как рассчитать ликвидацию и безопасное плечо на фьючерсах…</title>
+    <meta name="description" content="Практический гайд по расчёту цены ликвидации, маржинальных требований и безопасного кредитного плеча на фьючерсах с помощью локальных нейросетей (Ollama, Qwen) и готовых системных промптов.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/futures-liquidation-ai-guide.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году — Crypto AI Hub">
+    <meta property="og:description" content="Практический гайд по расчёту цены ликвидации, маржинальных требований и безопасного кредитного плеча на фьючерсах с помощью локальных нейросетей (Ollama, Qwen) и готовых системных промптов.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году",
-      "description": "Практический разбор расчёта цены ликвидации, маржи и безопасного кредитного плеча на Binance Futures с готовым промптом для локального ИИ.",
+      "description": "Практический гайд по расчёту цены ликвидации, маржинальных требований и безопасного кредитного плеча на фьючерсах с помощью локальных нейросетей (Ollama, Qwen) и готовых системных промптов.",
       "image": "https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.png",
       "author": {
         "@type": "Organization",
@@ -40,150 +38,180 @@
           "url": "https://crypto-ai-hub.com/images/favicon.png"
         }
       },
-      "datePublished": "2026-12-08",
-      "dateModified": "2026-12-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://crypto-ai-hub.com/guides/futures-liquidation-ai-guide.html"
       }
     }
     </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
-<script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-2Q1HZY6FQ5');
-    </script>
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "zkt9547qee");
-    </script>
 </head>
 <body>
-<header class="navbar">
-<div class="container">
-<div class="header-brand">
-<a class="logo" href="/">Crypto <span>AI</span> Hub</a>
-<a class="menu-toggle" href="/en/guides/futures-liquidation-ai-guide.html" style="text-decoration:none;"><strong>RU</strong> | EN</a>
-</div>
-<div class="header-actions">
-<button aria-label="Открыть меню" class="menu-toggle">Меню</button>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Регистрация на Binance</a>
-</div>
-<nav class="nav-links">
-<a class="nav-link" href="/">Главная</a>
-<a class="nav-link active" href="/#guides-section">Гайды</a>
-<div class="dropdown">
-<a class="nav-link" href="#">Инструменты ▾</a>
-<div class="dropdown-content">
-<a href="../prompts.html"><svg class="cyber-icon cyan" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" width="16" x="4" y="4"></rect><path d="M9 9h6"></path><path d="M9 13l2 2-2 2"></path><path d="M13 17h3"></path><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"></path></svg>Библиотека промптов</a>
-<a href="../calculator.html"><svg class="cyber-icon gold" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="2" width="16" x="4" y="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="8" x2="8.01" y1="11" y2="11"></line><line x1="12" x2="12.01" y1="11" y2="11"></line><line x1="16" x2="16.01" y1="11" y2="11"></line><line x1="8" x2="8.01" y1="15" y2="15"></line><line x1="12" x2="12.01" y1="15" y2="15"></line><path d="M16 15v4"></path></svg>Крипто-калькуляторы</a>
-</div>
-</div>
-<a class="nav-link" href="../wotd.html">Ответы WOTD</a>
-<a class="nav-link" href="../news.html">Новости</a>
-<a class="nav-link" href="../partners.html">Заработок без вложений</a>
-<a class="nav-link" href="../disclaimer.html">Дисклеймер</a>
-</nav>
-</div>
-</header>
-<main class="guides-section">
-<div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
-<div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-<img alt="Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году" src="futures-liquidation-ai-guide.png" style="width: 100%; max-height: 450px; object-fit: cover; display: block;"/>
-</div>
-<div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
-<h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
-<p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
-<a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;" target="_blank">Получить скидку 10% на Binance →</a>
-</div>
-<div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
-<h1>Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году</h1>
-<p>Торговля деривативами на бирже <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a> открывает огромные возможности, но несет в себе высокие риски. Главный враг любого новичка — это ликвидация, то есть принудительное закрытие позиции биржей из-за нехватки маржи. В 2026 году полагаться только на интуицию или калькуляторы на сайтах опасно. Лучшее решение для трейдера — использовать локальный искусственный интеллект, который обрабатывает данные прямо на вашем компьютере, гарантируя конфиденциальность и скорость.</p>
-<h2>Почему локальный ИИ лучше облачных аналогов для расчетов</h2>
-<p>Многие трейдеры используют облачные нейросети, но отправка торговых стратегий и размеров депозита на сторонние серверы небезопасна. К тому же облачные сервисы часто имеют лимиты и задержки. Именно поэтому в 2026 году стандарт индустрии безопасности — это запуск языковых моделей локально. Вы устанавливаете софт на свой ПК, и он работает автономно без интернета.</p>
-<p>Для этих целей отлично подходит семейство моделей Qwen, запущенное через удобную программу Ollama. Локальный Qwen мгновенно анализирует волатильность выбранной монеты на <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>, рассчитывает безопасное плечо и цену ликвидации без риска утечки ваших финансовых данных.</p>
-<h2>Пошаговое руководство по настройке и расчету</h2>
-<h3>Шаг 1. Установка локального ИИ</h3>
-<p>Скачайте и установите на свой компьютер приложение Ollama с официального сайта. После установки откройте терминал вашей операционной системы и загрузите актуальную модель Qwen, введя простую команду для скачивания нужной версии. Убедитесь, что процесс завершен и модель готова к работе в автономном режиме.</p>
-<h3>Шаг 2. Подготовка системного промпта для ИИ</h3>
-<p>Чтобы искусственный интеллект давал четкие математические расчеты без лишней воды, ему нужно задать правильную роль. Скопируйте готовый промпт из блока ниже и отправьте его вашему локальному Qwen:</p>
-<pre><code>Ты профессиональный риск-менеджер и математик криптовалютных рынков. Твоя задача — рассчитывать безопасное кредитное плечо и цену ликвидации для фьючерсов на Binance. Всегда отвечай структурировано, используя формулы, и предупреждай о рисках.</code></pre>
-<h3>Шаг 3. Передача торговых данных модели</h3>
-<p>Теперь вам нужно предоставить ИИ вводные данные по вашей будущей сделке на <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>. Напишите локальной модели сообщение следующего содержания:</p>
-<pre><code>Мой депозит на фьючерсах Binance составляет 1000 долларов. Я хочу открыть сделку по биткоину с текущей ценой 60000 долларов. Планирую использовать изолированную маржу. Рассчитай цену ликвидации при плечах 10x, 20x и 50x, а также порекомендуй безопасное плечо, чтобы не потерять больше 5 процентов депозита при движении цены против меня на 3 процента.</code></pre>
-<h3>Шаг 4. Анализ результатов и запуск сделки</h3>
-<p>Локальный ИИ мгновенно выдаст вам детальный расчет. Внимательно изучите полученные цифры. Обратите внимание на следующие ключевые моменты:</p>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/futures-liquidation-ai-guide.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="futures-liquidation-ai-guide.png" alt="Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году</h1>
+                <h2>Главное из гайда (Key Takeaways)</h2>
 <ul>
-<li><strong>Цена ликвидации:</strong> уровень, при котором ваш баланс обнулится.</li>
-<li><strong>Безопасное плечо:</strong> коэффициент риска, рекомендованный искусственным интеллектом.</li>
-<li><strong>Размер позиции:</strong> объем средств, который безопасно задействовать в сделке.</li>
+<li>Локальные нейросети семейства Qwen, запущенные через Ollama, обеспечивают полную конфиденциальность торговых данных и объективный математический расчет без эмоционального давления.</li>
+<li>Цена ликвидации на фьючерсах наступает раньше, чем позиция теряет сто процентов маржи, из-за наличия ставки поддерживающей маржи и торговых комиссий биржи.</li>
+<li>Плечо выше 5x–10x статистически многократно повышает вероятность полной потери депозита при среднестатистической дневной волатильности крипторынка.</li>
+<li>Использование изолированной маржи и строгого риск-менеджмента с риском не более одного-двух процентов на сделку является фундаментом стабильной торговли на бирже <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a>.</li>
+<li>Локальный искусственный интеллект можно настроить как персонального риск-офицера, который мгновенно рассчитывает безопасный размер позиции под конкретную точку входа и уровень стоп-лосса.</li>
 </ul>
-<p>После получения расчетов перейдите на интерфейс <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>, выберите изолированный режим маржи (Isolated), установите рекомендованное плечо и обязательно выставьте защитный стоп-лосс.</p>
-<h2>Главные правила риск-менеджмента в 2026 году</h2>
-<p>Даже самый умный локальный ИИ не защитит вас от грубых нарушений торговой дисциплины. Всегда помните о базовых правилах безопасности на крипторынке:</p>
+<h2>Введение: Зачем трейдеру локальный ИИ в 2026 году</h2>
+<p>Торговля деривативами на криптовалютном рынке всегда была сопряжена с высокими рисками, но к 2026 году скорость движения ликвидности и влияние алгоритмических систем возросли многократно. Для успешной работы с криптодеривативами на платформе <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a> классических индикаторов уже недостаточно. Трейдеру требуется холодный математический расчет рисков, полностью свободный от человеческого фактора, азарта и страха упущенной выгоды.</p>
+<p>Многие начинающие трейдеры пытаются использовать популярные облачные чат-боты для анализа своих сделок. Однако публичные облачные сервисы имеют ряд существенных недостатков: задержки ответов при высокой нагрузке на сервера, риск передачи персональных финансовых данных третьим лицам и периодические логические сбои при строгих математических вычислениях. Решением этой проблемы стало использование локальных языковых моделей, развернутых прямо на компьютере трейдера. Открытые архитектуры, в особенности оптимизированные модели линейки Qwen, демонстрируют безупречные навыки в решении строгих математических уравнений, связанных с расчетом маржинальных требований, ликвидаций и плеч.</p>
+<p>В этом подробном руководстве мы разберем механику ликвидации фьючерсных контрактов на <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a>, научимся вручную понимать формулы биржи и настроим бесплатного персонального риск-менеджера на базе локального искусственного интеллекта.</p>
+<h2>Анатомия фьючерсной позиции: ключевые термины и механика</h2>
+<p>Прежде чем приступать к формулам и настройке программного обеспечения, необходимо четко понимать внутреннюю логику биржи <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a> при открытии деривативных сделок.</p>
+<h3>Кредитное плечо (Leverage)</h3>
+<p>Кредитное плечо — это финансовый инструмент, позволяющий открывать позицию на сумму, многократно превышающую размер собственного залога. Например, имея залог в 1 000 USDT и выбрав кредитное плечо 5x, трейдер открывает сделку номинальным объемом 5 000 USDT. Важно осознавать, что плечо увеличивает не только потенциальную прибыль, но и скорость сокращения депозита при движении цены против позиции.</p>
+<h3>Начальная и поддерживающая маржа (Initial and Maintenance Margin)</h3>
+<p><strong>Начальная маржа</strong> — это сумма собственных средств, заблокированная для обеспечения входа в позицию. При плече 10x начальная маржа составляет ровно десять процентов от общего номинального объема позиции.</p>
+<p><strong>Поддерживающая маржа (Maintenance Margin)</strong> — критически важная концепция, о которой часто забывают новички. Это минимальный объем обеспечения, который обязан постоянно находиться на балансе позиции для поддержания ее открытой. Для каждого контракта и уровня номинальной стоимости биржа устанавливает определенную шкалу коэффициента поддерживающей маржи (обычно от 0.4% до 0.5% для основных пар типа BTC/USDT). Если остаточный капитал вашей позиции опускается ниже величины поддерживающей маржи, запускается принудительная ликвидация.</p>
+<h3>Изолированная и кросс-маржа</h3>
+<p>При выборе <strong>изолированной маржи (Isolated Margin)</strong> риск ограничен исключительно той суммой, которая выделена на конкретную сделку. Если позиция ликвидируется, остальной баланс на кошельке трейдера остается нетронутым.</p>
+<p>При использовании <strong>кросс-маржи (Cross Margin)</strong> обеспечением выступает весь свободный баланс фьючерсного аккаунта. Это снижает риск мгновенной ликвидации при резком шипе цены, но создает катастрофическую угрозу: в случае затяжного безоткатного движения можно потерять абсолютно все средства на балансе.</p>
+<h2>Математика ликвидации: формулы и ручные расчеты</h2>
+<p>Распространенным заблуждением новичков является мнение, будто ликвидация при плече 10x наступает ровно при падении цены на 10%, а при плече 5x — при падении на 20%. В реальности позиция будет ликвидирована раньше из-за требования поддерживающей маржи и списания комиссий.</p>
+<h3>Базовые формулы цены ликвидации для изолированной маржи (USDT-M)</h3>
+<p>Для длинной позиции (Long):</p>
+<p>Цена ликвидации = Цена входа умножить на (1 минус (1 разделить на Кредитное плечо) плюс Коэффициент поддерживающей маржи).</p>
+<p>Для короткой позиции (Short):</p>
+<p>Цена ликвидации = Цена входа умножить на (1 плюс (1 разделить на Кредитное плечо) минус Коэффициент поддерживающей маржи).</p>
+<h3>Практический пример: расчет для разных плеч</h3>
+<p>Представим, что трейдер открывает позицию по биткоину (BTC/USDT) на бирже <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Бинанс</a>. Текущая цена входа составляет ровно 100 000 USDT. Сумма собственного залога — 10 000 USDT. Предположим, что базовый коэффициент поддерживающей маржи составляет 0.4% (или 0.004 в долях).</p>
+<h3>Сценарий 1: Плечо 3x (Консервативный подход)</h3>
+<p>Номинальный объем позиции: 30 000 USDT (0.3 BTC).</p>
+<p>Для Long-позиции: 100 000 * (1 - (1 / 3) + 0.004) = 100 000 * (1 - 0.3333 + 0.004) = 100 000 * 0.6707 = 67 070 USDT. Чтобы наступила ликвидация, биткоин должен обвалиться почти на 33% от точки входа.</p>
+<p>Для Short-позиции: 100 000 * (1 + (1 / 3) - 0.004) = 100 000 * (1 + 0.3333 - 0.004) = 100 000 * 1.3293 = 132 930 USDT. Ликвидация наступит только при росте актива на 32.9%.</p>
+<h3>Сценарий 2: Плечо 5x (Умеренный риск)</h3>
+<p>Номинальный объем позиции: 50 000 USDT (0.5 BTC).</p>
+<p>Для Long-позиции: 100 000 * (1 - (1 / 5) + 0.004) = 100 000 * (1 - 0.20 + 0.004) = 100 000 * 0.804 = 80 400 USDT. Ликвидация происходит при просадке на 19.6%.</p>
+<p>Для Short-позиции: 100 000 * (1 + (1 / 5) - 0.004) = 100 000 * (1 + 0.20 - 0.004) = 100 000 * 1.196 = 119 600 USDT. Ликвидация произойдет при росте цены на 19.6%.</p>
+<h3>Сценарий 3: Плечо 10x (Высокий риск)</h3>
+<p>Номинальный объем позиции: 100 000 USDT (1.0 BTC).</p>
+<p>Для Long-позиции: 100 000 * (1 - (1 / 10) + 0.004) = 100 000 * (1 - 0.10 + 0.004) = 100 000 * 0.904 = 90 400 USDT. Ликвидация наступает всего лишь при 9.6% падения котировок.</p>
+<p>Для Short-позиции: 100 000 * (1 + (1 / 10) - 0.004) = 100 000 * (1 + 0.10 - 0.004) = 100 000 * 1.096 = 109 600 USDT. Рост рынка на 9.6% полностью уничтожит выделенный депозит.</p>
+<p><strong>Важное предостережение:</strong> В реальных условиях торговая комиссия за закрытие позиции (комиссия мейкера или тейкера) и накопленная ставка финансирования (Funding Rate) списываются непосредственно из маржинального баланса, что приближает точку ликвидации еще ближе к цене входа.</p>
+<h2>Развертывание локального ИИ: Инструкция для трейдера</h2>
+<p>Чтобы не считать эти показатели на калькуляторе перед каждой сделкой и не загружать данные в общедоступные облака, мы используем локальную нейросеть. Одним из лучших решений для локальной аналитики в 2026 году является семейство открытых моделей Qwen (в частности, модели размером 7B, 14B или 32B параметров), запущенные через легковесный движок Ollama.</p>
+<h3>Шаг 1: Установка среды запуска Ollama</h3>
+<p>Ollama позволяет запускать квантованные нейросети на обычном персональном компьютере или ноутбуке с поддержкой аппаратного ускорения видеокарты или процессора. Для установки достаточно скачать установщик с платформы ollama.com для Windows, macOS или Linux и запустить его в системе.</p>
+<h3>Шаг 2: Загрузка модели Qwen</h3>
+<p>После установки откройте командную строку или терминал и выполните команду для скачивания и запуска актуальной версии компактной математической модели:</p>
+<pre><code>ollama run qwen2.5:7b</code></pre>
+<p>Если параметры вашего компьютера располагают видеокартой с объемом видеопамяти 16 гигабайт и выше, рекомендуется использовать более точную версию:</p>
+<pre><code>ollama run qwen2.5:14b</code></pre>
+<h3>Шаг 3: Преимущества такого подхода</h3>
+<p>Локальный запуск гарантирует, что ни биржа, ни интернет-провайдер, ни сторонние аналитические компании не узнают параметры ваших позиций, торговый объем и баланс депозита. Вы получаете абсолютно автономный терминал, способный генерировать структурированные математические решения мгновенно.</p>
+<h2>Готовые системные промпты для расчета ликвидации и безопасного плеча</h2>
+<p>Чтобы модель давала строгие численные результаты без лишних рассуждений и ложных советов, ей необходимо задать жесткую роль риск-менеджера. Для этого используйте приведенные ниже шаблоны.</p>
+<h3>Системная инструкция (System Prompt)</h3>
+<p>Вставьте этот текст в настройки модели или отправьте в самом начале нового диалога:</p>
+<pre><code>Ты ведущий эксперт по математическому риск-менеджменту и деривативам на бирже Binance. Твоя задача — строго, точно и консервативно рассчитывать параметры торговых позиций.
+Всегда следуй правилам:
+1. Рассчитывай точную цену ликвидации для изолированной маржи с учетом поддерживающей маржи (MMR) и комиссии тейкера 0.05%.
+2. Оценивай безопасное плечо на основе стоп-лосса трейдера так, чтобы потеря при срабатывании стопа не превышала указанный процент от баланса (по умолчанию 1-2%).
+3. Цена ликвидации никогда не должна находиться между ценой входа и ценой стоп-лосса. Ликвидация всегда должна быть значительно дальше стоп-приказа.
+4. Выдавай расчет в виде четкой структуры: Цена ликвидации, Расстояние до ликвидации в процентах, Риск в долларах при срабатывании стопа, Рекомендованный объем позиции, Оценка безопасности выбранного плеча.</code></pre>
+<h3>Шаблон запроса на расчет сделки (User Prompt)</h3>
+<p>Когда вы планируете новую сделку на платформе <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a>, отправьте локальному ассистенту следующий запрос, подставив свои цифры:</p>
+<pre><code>Рассчитай параметры позиции:
+- Торговая пара: ETH/USDT
+- Направление: Long
+- Общий баланс депозита: 5000 USDT
+- Допустимый риск на сделку: 1% от баланса
+- Точка входа: 3200 USDT
+- Уровень стоп-лосса: 3080 USDT
+- Базовый коэффициент поддерживающей маржи (MMR): 0.5%
+Определи:
+1. Максимально безопасный размер позиции в ETH и USDT.
+2. Безопасное кредитное плечо для изолированной маржи.
+3. Точную цену ликвидации и ее расстояние от стоп-лосса.</code></pre>
+<p>В ответ локальная модель выдаст четкий расчет, указав точную сумму ордера и безопасное плечо (обычно от 3x до 5x в данном примере), исключая вероятность ликвидации позиции до того, как сработает запланированный стоп-ордер.</p>
+<h2>Понятие «безопасного плеча» и волатильность рынка</h2>
+<p>Трейдеры часто путают управление кредитным плечом с управлением размером позиции. Плечо на бирже — это исключительно инструмент гибкости капитала, а не способ многократно завысить риски.</p>
+<p>Что делает плечо по-настоящему безопасным? Прежде всего — расстояние до цены ликвидации относительно текущей рыночной волатильности (показатель Average True Range, или ATR). Если дневной диапазон движения актива составляет 5–7%, использование плеча 10x не может считаться безопасным ни при каких обстоятельствах, так как случайный импульс цены ликвидирует позицию в пределах суток.</p>
+<p>Практическое правило безопасного трейдинга на <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Бинанс</a> формулируется следующим образом: <strong>кредитное плечо считается безопасным только тогда, когда цена ликвидации находится как минимум в два раза дальше вашего системного стоп-лосса</strong>. Если технический стоп-лосс на графике расположен на расстоянии 4% от точки входа, то цена ликвидации должна отстоять минимум на 8–10%. Это соответствует плечу не выше 8x, а с поправкой на проскальзывание и комиссии — не выше 5x.</p>
+<h2>Типичные ошибки новичков при торговле фьючерсами</h2>
+<p>Даже с использованием искусственного интеллекта трейдеры совершают поведенческие ошибки. Рассмотрим наиболее разрушительные из них:</p>
 <ul>
-<li>Никогда не используйте кросс-маржу (Cross) для высокорисковых сделок, так как под удар попадает весь ваш баланс на <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>.</li>
-<li>Не торгуйте на последние деньги или заемные средства.</li>
-<li>Регулярно обновляйте данные в локальной модели Qwen, так как волатильность рынка постоянно меняется.</li>
+<li><strong>Использование плеча для компенсации маленького депозита.</strong> Попытка быстро удвоить счет со 100 долларами при помощи плеча 20x или 50x гарантированно приводит к ликвидации из-за математического перевеса отрицательного ожидания.</li>
+<li><strong>Усреднение убыточной позиции без стоп-лосса.</strong> Добавление средств в убыточную сделку с кросс-маржей приближает весь совокупный баланс аккаунта к точке полной ликвидации при продолжении тренда.</li>
+<li><strong>Игнорирование ставки финансирования (Funding Rate).</strong> На долго удерживаемых позициях с высоким плечом регулярные выплаты ставки финансирования каждые 8 часов способны сжечь существенную долю маржи, сделав ликвидацию неожиданной.</li>
+<li><strong>Торговля с высоким плечом в период публикации макроэкономических новостей.</strong> Резкие всплески спреда и временное расширение волатильности на платформе <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a> во время публикации инфляционных данных могут выбить позицию по ликвидации за доли секунды.</li>
 </ul>
-<p>Использование локального ИИ в связке с надежной биржей дает вам технологическое преимущество и железобетонный контроль над рисками. Торгуйте с умом, защищайте свой капитал и пусть ваши позиции всегда закрываются в профит!</p>
-</div>
-<div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
-<h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
-<p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;" target="_blank">Зарегистрироваться на Binance со скидкой 10%</a>
-</div>
-<section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
-<h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-<a class="related-card" href="p2p-card-safety-2026.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Безопасная P2P-торговля без блокировок банковских карт в 2026 году: правила защиты и AI-проверка мерчантов" src="p2p-card-safety-2026.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность P2P</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Безопасная P2P-торговля без блокировок банковских карт в 2026 году: правила защиты и AI-проверка мерчантов</h4>
-</div>
-</a>
-<a class="related-card" href="binance-earn-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Как получать пассивный доход с помощью Binance Earn: Полное руководство по стейкингу" src="binance-earn-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Пассивный доход</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как получать пассивный доход с помощью Binance Earn: Полное руководство по стейкингу</h4>
-</div>
-</a>
-<a class="related-card" href="p2p-trading-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли" src="p2p-trading-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">P2P-Торговля</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли</h4>
-</div>
-</a>
-</div>
-</section>
-</div>
-</main>
-<footer class="footer">
-<div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-<p>© 2026 Crypto AI Hub. Все права защищены.</p>
-<p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
-<p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
-<a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+<h2>Заключение: дисциплина и современные технологии</h2>
+<p>Фьючерсный рынок не прощает легкомысленного отношения к риску. Успех на длинной дистанции определяет не умение угадывать направление движения цены, а строгое соблюдение математических пропорций капитала. Кредитные плечи от 3x до 5x позволяют максимизировать эффективность использования свободных средств при сохранении высокого порога выживаемости позиции в периоды рыночных штормов.</p>
+<p>Интеграция локального искусственного интеллекта на базе моделей Qwen в ваш ежедневный аналитический процесс создает надежный барьер против импульсивных решений. Используйте холодный математический расчет локального ассистента перед входом в каждую сделку, выставляйте изолированную маржу на <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a> и всегда держите риск на одну сделку в пределах комфортных одного-двух процентов от вашего депозита.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
              <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
              <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
-</p>
-<a class="footer-tg-btn" href="https://t.me/crypto_ai_hub" rel="noopener noreferrer" target="_blank">
-<svg fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
              Наш Telegram-канал
          </a>
-</div>
-</footer>
-<script id="mobile-menu-script">
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
         document.addEventListener('DOMContentLoaded', () => {
             const toggle = document.querySelector('button.menu-toggle');
             const nav = document.querySelector('.nav-links');

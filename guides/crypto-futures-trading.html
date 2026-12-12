@@ -1,31 +1,29 @@
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Введение во фьючерсную торговлю</title>
-<meta content="Что такое кредитное плечо, маржинальные требования, Stop-Loss и Take-Profit." name="description"/>
-<link href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html" rel="canonical"/>
-<link href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html" hreflang="ru" rel="alternate"/>
-<link href="https://crypto-ai-hub.com/en/guides/crypto-futures-trading.html" hreflang="en" rel="alternate"/>
-<meta content="article" property="og:type"/>
-<meta content="Crypto AI Hub" property="og:site_name"/>
-<meta content="Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс — Crypto AI Hub" property="og:title"/>
-<meta content="Что такое кредитное плечо, маржинальные требования, Stop-Loss и Take-Profit." property="og:description"/>
-<meta content="https://crypto-ai-hub.com/guides/crypto-futures-trading.html" property="og:url"/>
-<meta content="https://crypto-ai-hub.com/guides/crypto-futures-trading.png" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<link href="../css/style.css" rel="stylesheet"/>
-<link href="/images/favicon.png" rel="icon" sizes="144x144" type="image/png"/>
-<link href="/images/favicon.png" rel="apple-touch-icon"/>
-<meta content="#1e2026" name="theme-color"/>
-<script type="application/ld+json">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Введение во фьючерсную торговлю</title>
+    <meta name="description" content="Подробное руководство по крипто-фьючерсам для новичков: изолированная и кросс-маржа, выбор безопасного плеча, ставки финансирования (Funding Rate), стоп-лоссы и правила защиты депозита.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/crypto-futures-trading.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс — Crypto AI Hub">
+    <meta property="og:description" content="Подробное руководство по крипто-фьючерсам для новичков: изолированная и кросс-маржа, выбор безопасного плеча, ставки финансирования (Funding Rate), стоп-лоссы и правила защиты депозита.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/crypto-futures-trading.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/crypto-futures-trading.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс",
-      "description": "Что такое кредитное плечо, маржинальные требования, Stop-Loss и Take-Profit.",
+      "description": "Подробное руководство по крипто-фьючерсам для новичков: изолированная и кросс-маржа, выбор безопасного плеча, ставки финансирования (Funding Rate), стоп-лоссы и правила защиты депозита.",
       "image": "https://crypto-ai-hub.com/guides/crypto-futures-trading.png",
       "author": {
         "@type": "Organization",
@@ -40,144 +38,185 @@
           "url": "https://crypto-ai-hub.com/images/favicon.png"
         }
       },
-      "datePublished": "2026-12-08",
-      "dateModified": "2026-12-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://crypto-ai-hub.com/guides/crypto-futures-trading.html"
       }
     }
     </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
-<script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-2Q1HZY6FQ5');
-    </script>
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "zkt9547qee");
-    </script>
 </head>
 <body>
-<header class="navbar">
-<div class="container">
-<div class="header-brand">
-<a class="logo" href="/">Crypto <span>AI</span> Hub</a>
-<a class="menu-toggle" href="/en/guides/crypto-futures-trading.html" style="text-decoration:none;"><strong>RU</strong> | EN</a>
-</div>
-<div class="header-actions">
-<button aria-label="Открыть меню" class="menu-toggle">Меню</button>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Регистрация на Binance</a>
-</div>
-<nav class="nav-links">
-<a class="nav-link" href="/">Главная</a>
-<a class="nav-link active" href="/#guides-section">Гайды</a>
-<div class="dropdown">
-<a class="nav-link" href="#">Инструменты ▾</a>
-<div class="dropdown-content">
-<a href="../prompts.html"><svg class="cyber-icon cyan" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" width="16" x="4" y="4"></rect><path d="M9 9h6"></path><path d="M9 13l2 2-2 2"></path><path d="M13 17h3"></path><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"></path></svg>Библиотека промптов</a>
-<a href="../calculator.html"><svg class="cyber-icon gold" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="2" width="16" x="4" y="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="8" x2="8.01" y1="11" y2="11"></line><line x1="12" x2="12.01" y1="11" y2="11"></line><line x1="16" x2="16.01" y1="11" y2="11"></line><line x1="8" x2="8.01" y1="15" y2="15"></line><line x1="12" x2="12.01" y1="15" y2="15"></line><path d="M16 15v4"></path></svg>Крипто-калькуляторы</a>
-</div>
-</div>
-<a class="nav-link" href="../wotd.html">Ответы WOTD</a>
-<a class="nav-link" href="../news.html">Новости</a>
-<a class="nav-link" href="../partners.html">Заработок без вложений</a>
-<a class="nav-link" href="../disclaimer.html">Дисклеймер</a>
-</nav>
-</div>
-</header>
-<main class="guides-section">
-<div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
-<div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-<img alt="Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс" src="crypto-futures-trading.png" style="width: 100%; max-height: 450px; object-fit: cover; display: block;"/>
-</div>
-<div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
-<h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
-<p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
-<a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;" target="_blank">Получить скидку 10% на Binance →</a>
-</div>
-<div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
-<h1>Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс</h1>
-<p>Фьючерсная торговля является мощным инструментом для инвесторов, но она также требует внимательности и опыта. В этой статье мы познакомим вас с основами фьючерсной торговли, объясним, как минимизировать риски и как правильно управлять вашим балансом. Мы также упомянем важность использования локальных моделей для анализа рынка, таких как семейство Qwen через Ollama.</p>
-<h2>Что такое фьючерсная торговля?</h2>
-<p>Фьючерсная торговля - это способ инвестировать в будущий курс определенной валюты, товара или инструмента. Когда вы заключаете контракт на фьючерс, вы обещаете купить или продать определенное количество определенного инструмента по заранее установленной цене, которая называется фьючерсной ценой. Если фьючерсная цена по завершении контракта отличается от фьючерсной цены при заключении, вы либо приобретаете, либо продаете инструмент по разнице.</p>
-<h2>Почему важно понимать фьючерсную торговлю?</h2>
-<p>Фьючерсная торговля может быть очень доходной, но также очень рискованной. Умное управление рисками и балансом - ключ к успешной торговле. Благодаря использованию локальных моделей анализа рынка, таких как семейство Qwen через Ollama, вы сможете лучше понимать текущее состояние рынка и предсказывать его будущее движение.</p>
-<h2>Основные шаги в фьючерсной торговле</h2>
-<h3>1. Изучение рынка</h3>
-<p>Для успешной торговли необходимо глубоко изучить рынок, который вы собираетесь торговать. Используйте локальные модели анализа для оценки текущей ситуации и прогнозирования будущих трендов. Это поможет вам понять, когда и на что следует торговать.</p>
-<h3>2. Определение стратегии</h3>
-<p>Определите свою торговую стратегию. Выберите инструменты, на которых будете торговать, и установите параметры для вашей стратегии, такие как размер контракта, стоп-лосс и тейк-профит. Важно помнить, что стратегия должна быть гибкой и адаптивной к изменениям на рынке.</p>
-<h3>3. Открытие позиции</h3>
-<p>После того как вы определились с вашей стратегией, откройте позицию. Это означает, что вы либо покупаете, либо продаете фьючерс. Важно помнить, что открытая позиция создает риск, поэтому необходимо устанавливать стоп-лосс, чтобы ограничить потенциальные убытки.</p>
-<h3>4. Мониторинг и управление рисками</h3>
-<p>После открытия позиции необходимо периодически проверять ее состояние. Используйте локальные модели анализа для оценки текущей ситуации на рынке и принятия решений о закрытии или изменении позиции. Важно следить за вашим балансом и не позволять его уйти в минус. Если ваш баланс начинает ухудшаться, возможно, стоит пересмотреть вашу стратегию или даже закрыть позиции.</p>
-<h2>Как минимизировать риски и не ликвидировать баланс</h2>
-<h3>1. Использование стоп-лосса</h3>
-<p>Стоп-лосс - это механизм, который автоматически закрывает вашу позицию при достижении определенной цены. Это помогает вам не допустить значительных убытков, если рынок движется против вашего предположения.</p>
-<h3>2. Управление размером контракта</h3>
-<p>Размер контракта должен быть выбран в зависимости от вашей суммы инвестиций и вашего рискового поглощения. Большой размер контракта может привести к большим убыткам, если рынок движется против вашего предположения. Поэтому важно начинать с небольшого размера контракта и постепенно увеличивать его, наблюдая за результатами.</p>
-<h3>3. Периодическая оценка и пересмотр стратегии</h3>
-<p>Периодически оцените свою стратегию и пересматривайте ее. Не забывайте, что условия рынка постоянно меняются, поэтому ваша стратегия также должна быть гибкой и адаптивной. Используйте локальные модели анализа для анализа текущей ситуации и принятия решений.</p>
-<h2>Заключение</h2>
-<p>Фьючерсная торговля может быть сложной, но с правильным подходом и использованием локальных моделей анализа рынка, таких как семейство Qwen через Ollama, можно ее освоить и успешно применять в своей торговле. Помните, что риск всегда присутствует в любой форме торговли, поэтому важно уметь минимизировать его и не ликвидировать баланс.</p>
-</div>
-<div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
-<h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
-<p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;" target="_blank">Зарегистрироваться на Binance со скидкой 10%</a>
-</div>
-<section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
-<h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-<a class="related-card" href="fed-macro-ai-crypto-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Как анализировать макроэкономику и решения ФРС для крипторынка с помощью ИИ в 2026 году" src="fed-macro-ai-crypto-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Макроэкономика и ИИ</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как анализировать макроэкономику и решения ФРС для крипторынка с помощью ИИ в 2026 году</h4>
-</div>
-</a>
-<a class="related-card" href="crypto-wallet-safety.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Безопасность криптокошельков: Как защитить свои цифровые активы" src="crypto-wallet-safety.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Безопасность криптокошельков: Как защитить свои цифровые активы</h4>
-</div>
-</a>
-<a class="related-card" href="crypto-tax-ai-accounting-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться" src="crypto-tax-ai-accounting-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Налоги и Учёт</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться</h4>
-</div>
-</a>
-</div>
-</section>
-</div>
-</main>
-<footer class="footer">
-<div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-<p>© 2026 Crypto AI Hub. Все права защищены.</p>
-<p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
-<p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
-<a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/crypto-futures-trading.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="crypto-futures-trading.png" alt="Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс</h1>
+                <h2>Главное из гайда (Key Takeaways)</h2>
+<ul>
+<li><strong>Фьючерсы — это инструмент управления риском, а не лотерея:</strong> Главная цель новичка состоит не в мгновенном обогащении с плечом 100x, а в сохранении торгового депозита на длинной дистанции.</li>
+<li><strong>Изолированная маржа спасает баланс:</strong> Использование изолированной маржи защищает основной капитал, ограничивая возможный убыток лишь суммой, выделенной на конкретную сделку, в отличие от опасной кросс-маржи.</li>
+<li><strong>Золотое правило риска — не более 1–2% на сделку:</strong> Размер позиции всегда рассчитывается строго от цены стоп-лосса, а не подбирается наугад. Стоп-лосс должен выставляться непосредственно в момент открытия ордера.</li>
+<li><strong>Ставка финансирования (Funding Rate) имеет значение:</strong> Регулярные выплаты за удержание позиций могут незаметно истощить депозит при затяжном боковике или торговле против тренда.</li>
+<li><strong>Нейросети помогают исключить эмоции:</strong> Локальные языковые модели, такие как семейство Qwen через Ollama, позволяют проводить холодный, математически выверенный предторговый аудит без риска утечки торговых данных.</li>
+</ul>
+<h2>Что такое криптовалютные фьючерсы простыми словами</h2>
+<p>В отличие от классического спотового рынка, где трейдер покупает физическую криптовалюту и становится ее полноправным владельцем, на фьючерсном рынке объектом торговли выступают контракты на разницу цен (деривативы). Покупая бессрочный фьючерс на биткоин, вы не приобретаете саму монету, а заключаете соглашение с биржей или другим участником торгов об изменении ее курсовой стоимости.</p>
+<p>Это дает трейдеру два принципиальных преимущества:</p>
+<ul>
+<li><strong>Торговля в обе стороны:</strong> Вы можете зарабатывать как на росте актива, открывая длинную позицию (Long), так и на падении котировок, открывая короткую позицию (Short).</li>
+<li><strong>Кредитное плечо (Leverage):</strong> Биржа предоставляет заемные средства под залог части вашего капитала, что дает возможность оперировать объемом, многократно превышающим ваш собственный баланс.</li>
+</ul>
+<p>Однако кредитное плечо является обоюдоострым мечом. Если цена идет против вашей позиции с плечом 10x, достаточно движения актива всего на 10%, чтобы баланс сделки полностью обнулился. Это событие называется <strong>ликвидацией</strong> — принудительным закрытием ордера биржей по причине нехватки маржинального обеспечения.</p>
+<h2>Режимы маржи: Изолированная против Кросс-маржи</h2>
+<p>Правильный выбор типа обеспечения — первый рубеж обороны трейдера. Большинство потерь среди начинающих происходит из-за непонимания механики работы маржинальных режимов.</p>
+<h3>Изолированная маржа (Isolated Margin)</h3>
+<p>В режиме изолированной маржи под каждую сделку резервируется строго определенный объем средств. Если на вашем общем балансе лежит 1000 долларов, а для сделки с плечом выделено 50 долларов, то при худшем сценарии и наступлении ликвидации вы потеряете исключительно эти 50 долларов. Оставшиеся 950 долларов останутся в полной безопасности на счете. Этот режим является обязательным стандартом для каждого новичка.</p>
+<h3>Кросс-маржа (Cross Margin)</h3>
+<p>В режиме кросс-маржи (или перекрестной маржи) залогом для позиции выступает абсолютно весь баланс фьючерсного аккаунта. Если убыток по открытой сделке превышает выделенную маржу, биржа начинает автоматически задействовать свободные доллары со счета, чтобы отодвинуть цену ликвидации дальше. В условиях мощного безоткатного тренда кросс-маржа способна списать депозит в ноль за считанные минуты. Опытные участники используют кросс-маржу для хеджирования сложных портфелей, но для новичков данный режим представляет смертельную опасность.</p>
+<h2>Ставка финансирования (Funding Rate): Невидимый фактор доходности</h2>
+<p>Поскольку бессрочные фьючерсы не имеют даты экспирации (окончания срока действия), их котировки могут существенно отрываться от спотовой цены базового актива. Для балансировки цен биржи используют механизм ставки финансирования — <strong>Funding Rate</strong>.</p>
+<p>Это регулярные микроплатежи, которые трейдеры переводят друг другу каждые 8 или 4 часа в зависимости от регламента площадки:</p>
+<ul>
+<li><strong>Положительный фандинг:</strong> Большинство трейдеров стоит в Long (рынок настроен по-бычьи). В этом случае покупатели платят процент продавцам (Short).</li>
+<li><strong>Отрицательный фандинг:</strong> Доминируют шортисты (рынок настроен по-медвежьи). В этой ситуации продавцы платят процент покупателям.</li>
+</ul>
+<p>Если вы удерживаете сделку в течение нескольких дней или недель на перегретом рынке, накопленные выплаты по ставке финансирования могут забрать значительную долю вашей прибыли или превратить нулевую сделку в глубоко убыточную. Всегда проверяйте текущую ставку перед входом в среднесрочный контракт.</p>
+<h2>Математика выживания: Мани-менеджмент и правило 1–2%</h2>
+<p>Главный секрет прибыльных трейдеров кроется не в поиске идеальной точки входа, а в строгой математической дисциплине. Фундаментальный закон профессионального трейдинга гласит: <strong>риск на одну сделку никогда не должен превышать 1–2% от общего капитала</strong>.</p>
+<p>Это означает, что при срабатывании стоп-лосса вы должны потерять не более установленного процента от общего депозита. Размер позиции и уровень плеча рассчитываются строго от допустимого убытка, а не выбираются наугад.</p>
+<h3>Формула расчета объема позиции</h3>
+<p>Для определения рабочего объема контракта используется базовая математическая формула:</p>
+<p><strong>Объем позиции = (Депозит × Процент риска) / Расстояние до Стоп-лосса в процентах</strong></p>
+<h3>Практический пример расчета</h3>
+<p>Разберем конкретный сценарий:</p>
+<ul>
+<li>Ваш общий фьючерсный депозит: <strong>1000 долларов</strong>.</li>
+<li>Допустимый риск на сделку: <strong>2% (то есть 20 долларов)</strong>.</li>
+<li>Актив: Биткоин (BTC).</li>
+<li>Текущая цена входа: <strong>60 000 долларов</strong>.</li>
+<li>Технический уровень отмены сценария (стоп-лосс): <strong>58 500 долларов</strong>.</li>
+</ul>
+<p>Считаем расстояние до стоп-лосса: от 60 000 до 58 500 падение составляет 1500 долларов, что эквивалентно 2.5% изменения цены.</p>
+<p>Рассчитываем итоговый объем позиции: 20 долларов / 0.025 = <strong>800 долларов</strong>.</p>
+<p>Это означает, что совокупный размер вашей позиции должен составлять ровно 800 долларов. Вы можете войти в нее собственными 800 долларами без плеча (1x), либо выделить маржу в 160 долларов с плечом 5x, либо взять 80 долларов маржи с плечом 10x. В любом из этих вариантов при срабатывании стоп-лосса ваш фактический убыток составит ровно 20 долларов (2% от счета). Плечо влияет лишь на объем заблокированной маржи, но не на расчетный риск.</p>
+<h2>Защитные механизмы: Стоп-лосс и лимитные заявки</h2>
+<p>Торговля без стоп-лосса на крипторынке аналогична езде на автомобиле без тормозов. Рано или поздно произойдет резкий сквиз — импульсное движение на ликвидациях других участников, которое уничтожит незащищенную позицию.</p>
+<p>Для надежного управления ордерами используются следующие инструменты:</p>
+<ul>
+<li><strong>Stop-Market:</strong> При достижении триггерной цены ордер мгновенно закрывает позицию по текущему рыночному стакану. Гарантирует закрытие, но на тонком рынке может дать небольшое проскальзывание.</li>
+<li><strong>Stop-Limit:</strong> При достижении триггерной цены выставляет лимитную заявку. Исключает проскальзывание, но несет критический риск: при стремительном обвале ордер может остаться неисполненным, а позиция продолжит падать в сторону ликвидации. Для защиты капитала всегда рекомендуется Stop-Market.</li>
+<li><strong>Цена маркировки (Mark Price) vs Последняя цена (Last Price):</strong> При настройке стоп-лосса выставляйте срабатывание по цене маркировки. Это глобальная индексная цена спотовых площадок, которая защищает от локальных ценовых манипуляций и фитилей на конкретной бирже.</li>
+</ul>
+<h2>Использование локальных нейросетей (Qwen и Ollama) для беспристрастного анализа</h2>
+<p>Главный враг новичка — эмоции: страх упущенной выгоды (FOMO), жадность и желание отыграться. Для устранения психологического фактора и аудита своих торговых планов трейдеры все чаще используют локальные языковые модели, развернутые через открытую платформу Ollama. Отличным выбором выступает семейство открытых моделей <strong>Qwen</strong> (например, Qwen 2.5), которые обладают сильными аналитическими и математическими способностями.</p>
+<p>Локальная модель работает прямо на вашем компьютере: она бесплатна, не передает чувствительные данные на сторонние серверы и оценивает сетап с холодной математической логикой.</p>
+<h3>Пример системного промпта для аудита сделки</h3>
+<p>Скопируйте данный промпт и используйте его при проверке любого торгового сетапа перед нажатием кнопки входа:</p>
+<pre><code>Ты — жесткий риск-менеджер торгового фонда. Твоя задача — объективно оценить торговую идею трейдера и выявить слабые места. 
+Правила анализа:
+1. Проверь соотношение риска к прибыли (Risk to Reward, R:R). Оно должно быть не менее 1 к 2.5.
+2. Проверь логику постановки стоп-лосса: он должен стоять за сильным локальным экстремумом, а не на случайном круглом числе.
+3. Проверь расчет объема: риск на сделку не должен превышать 2% от заявленного депозита.
+4. Проанализируй контртрендовость: если сделка открывается против старшего таймфрейма (4H/1D), укажи на повышенный риск.
+5. Задай 3 критических вопроса, почему эта сделка может провалиться прямо сейчас.
+Дай вердикт в формате:
+- Статус: Одобрено / Требует корректировки / Запрещено
+- Математический риск: (в долларах и процентах)
+- Факторы риска: (краткий список)
+- Рекомендации по оптимизации ордера</code></pre>
+<h2>Топ-5 смертельных ошибок новичков на фьючерсах</h2>
+<p>Чтобы преуспеть, достаточно систематически избегать действий, ведущих к гарантированному разорению:</p>
+<ul>
+<li><strong>Усреднение убыточной позиции (метод Мартингейла):</strong> Попытка долить маржу в падающий лонг в надежде на отскок быстро превращает мелкий контролируемый убыток в катастрофическую ликвидацию.</li>
+<li><strong>Тильт и эмоциональный реванш-трейдинг:</strong> Получив серию стоп-лоссов, трейдер повышает плечо до максимума, чтобы отбить потери за одну сделку, окончательно теряя контроль над рисками.</li>
+<li><strong>Иллюзия низкого депозита:</strong> Заблуждение о том, что с депозитом в 50 долларов нужно брать только 50x плечо. Учиться правильному риск-менеджменту необходимо на малых суммах, соблюдая те же правила 1–2%.</li>
+<li><strong>Игнорирование макроэкономического календаря:</strong> Вход в позицию за пару минут до публикации ключевых экономических отчетов США (CPI, ставки ФРС) превращает торговлю в рулетку с разлетом котировок во все стороны.</li>
+<li><strong>Перенос позиций через выходные дни на низколиквидных альтах:</strong> Тонкий рынок субботы и воскресенья подвержен сильным искусственным движениям, способным выбить любые уровни.</li>
+</ul>
+<h2>Пошаговый чек-лист перед открытием сделки</h2>
+<p>Перед тем как разместить ордер на торговой платформе <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a> или любой другой площадке, последовательно пройдите следующие пять шагов:</p>
+<h3>Шаг 1: Определение глобального тренда</h3>
+<p>Откройте дневной (1D) и четырехчасовой (4H) графики. Определите направление доминирующего тренда и ключевые горизонтальные уровни поддержки и сопротивления. Открывать лонги под сильным сопротивлением или шортить на уровне глобальной поддержки статистически убыточно.</p>
+<h3>Шаг 2: Выбор режима маржи</h3>
+<p>Проверьте настройки торгового терминала на бирже <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer">Binance</a>. Убедитесь, что переключатель маржи переведен в положение <strong>Isolated (Изолированная)</strong>, а плечо выставлено в разумном диапазоне от 2x до 5x.</p>
+<h3>Шаг 3: Технический поиск стоп-лосса</h3>
+<p>Найдите на графике уровень, при пробое которого ваша торговая идея потеряет всякий смысл (например, локальный минимум предыдущего импульса). Зафиксируйте эту цену в качестве триггера для Stop-Market ордера.</p>
+<h3>Шаг 4: Математический расчет размера лота</h3>
+<p>Используйте формулу расчета объема позиции исходя из риска не более 1–2% от вашего баланса. Подгоните объем контракта в окне терминала так, чтобы возможный убыток был строго равен запланированной величине.</p>
+<h3>Шаг 5: Выставление тейк-профитов и сопровождение</h3>
+<p>Заранее определите цели фиксации прибыли (Take Profit). Соотношение потенциальной прибыли к риску должно составлять как минимум 2 к 1, а в идеале — 3 к 1. После того как цена проходит половину пути до первой цели, переводите уровень стоп-лосса в безубыток (на уровень входа), тем самым полностью ликвидируя торговый риск по текущей сделке.</p>
+            </div>
+
+			<div style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 22px 25px; border-radius: 8px; margin: 30px 0 10px 0; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+				<h3 style="color: #f3ba2f; margin: 0 0 10px 0; font-size: 1.2rem;">⚡ Альтернативная площадка для фьючерсов: Bybit</h3>
+				<p style="color: #eaeaea; margin: 0 0 16px 0; font-size: 0.98rem; line-height: 1.6;">Если вы диверсифицируете торговые счета между биржами и торгуете деривативами с изолированной маржой, обратите внимание на Bybit — глубокая ликвидность, удобный калькулятор риска и бонусы для новых аккаунтов.</p>
+				<a href="https://www.bybit.com/invite?ref=0AQXDYA&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="noopener noreferrer" class="btn-cta">Открыть счёт на Bybit &rarr;</a>
+			</div>
+			
+			<div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
              <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
              <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
-</p>
-<a class="footer-tg-btn" href="https://t.me/crypto_ai_hub" rel="noopener noreferrer" target="_blank">
-<svg fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
              Наш Telegram-канал
          </a>
-</div>
-</footer>
-<script id="mobile-menu-script">
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
         document.addEventListener('DOMContentLoaded', () => {
             const toggle = document.querySelector('button.menu-toggle');
             const nav = document.querySelector('.nav-links');
