@@ -714,3 +714,23 @@ a.btn-cta:hover,
     color: #0b0e11 !important;
     transform: translateY(-1px);
 }
+
+/* Единый стиль для нативных партнёрских кнопок (Ledger, Bybit, CoinTracking) */
+a.btn-cta,
+a.btn-cta:visited {
+    display: inline-block;
+    background-color: #00f2fe;
+    color: #0b0e11 !important;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none !important;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+a.btn-cta:hover {
+    background-color: #4facfe !important;
+    color: #0b0e11 !important;
+    transform: translateY(-1px);
+}
