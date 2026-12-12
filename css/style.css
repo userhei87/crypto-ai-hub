@@ -711,7 +711,9 @@ a.btn-cta:visited,
 /* Единый стиль для нативных партнёрских кнопок (Ledger, Bybit, CoinTracking) */
 a.btn-cta,
 a.btn-cta:visited {
-    display: inline-block;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
     background-color: #00f2fe;
     color: #0b0e11 !important;
     padding: 12px 24px;
