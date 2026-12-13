@@ -729,3 +729,8 @@ a.btn-cta:hover {
     color: #0b0e11 !important;
     transform: translateY(-1px);
 }
+
+/* Выравнивание текста по центру во всех нативных партнёрских блоках */
+div:has(> a.btn-cta) {
+    text-align: center;
+}
