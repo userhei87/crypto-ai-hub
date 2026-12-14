@@ -17,11 +17,11 @@ WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Quant
 WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Quantum-Security"
 
 WOTD_WORDS = {
-    8: ["ELLIPTIC", "SECURITY"],
-    7: ["BITCOIN", "ENCRYPT", "QUANTUM", "PRIVACY", "PROTECT"],
-    6: ["CRYPTO", "WALLET", "VERIFY", "SECURE", "SHIELD"],
-    5: ["CURVE", "TRUST", "BLOCK", "PROOF"],
-    4: ["NIST", "SAFE", "RISK", "SEED"],
+    8: ["PROTOCOL", "ELLIPTIC", "SECURITY"],
+    7: ["UPGRADE", "BITCOIN", "ENCRYPT", "QUANTUM", "PRIVACY", "PROTECT"],
+    6: ["VERIFY", "CIPHER", "CRYPTO", "WALLET", "SECURE", "SHIELD"],
+    5: ["AUDIT", "CURVE", "TRUST", "BLOCK", "PROOF"],
+    4: ["HASH", "NIST", "SAFE", "RISK", "SEED"],
     3: ["BTC", "KEY"]
 }
 # =========================================================================
