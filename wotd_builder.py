@@ -13,6 +13,8 @@ WOTD_THEME = "Quantum Security"
 WOTD_DATES_RU = "14 – 20 декабря 2026"
 WOTD_DATES_EN = "December 14 – 20, 2026"
 WOTD_POOL = "14 BNB"
+WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Quantum-Security"
+WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Quantum-Security"
 
 WOTD_WORDS = {
     8: ["ELLIPTIC", "SECURITY"],
@@ -239,6 +241,12 @@ def build_ru_wotd():
                 Актуальная тема недели: <strong style="color: #f3ba2f;">«{WOTD_THEME}»</strong>. Общий призовой фонд раунда составляет <strong style="color: #fff;">{WOTD_POOL}</strong>. Нажмите на любое подходящее по количеству букв слово в таблице ниже, чтобы мгновенно скопировать его для игры на <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
             </p>
 
+            <div style="margin-bottom: 24px;">
+                <a href="{WOTD_GAME_URL_RU}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(243, 186, 47, 0.12); border: 1px solid #f3ba2f; color: #f3ba2f; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.98rem;">
+                    🎮 Открыть игру Binance WOTD &rarr;
+                </a>
+            </div>
+
             <table class="wotd-table">
                 <thead>
                     <tr>
@@ -342,6 +350,12 @@ def build_en_wotd():
             <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px;">
                 This week's official theme is <strong style="color: #f3ba2f;">"{WOTD_THEME}"</strong> with a total reward pool of <strong style="color: #fff;">{WOTD_POOL}</strong>. Click any word matching your grid length below to copy it to your clipboard for <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
             </p>
+
+            <div style="margin-bottom: 24px;">
+                <a href="{WOTD_GAME_URL_EN}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(243, 186, 47, 0.12); border: 1px solid #f3ba2f; color: #f3ba2f; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.98rem;">
+                    🎮 Open Binance WOTD Game &rarr;
+                </a>
+            </div>
 
             <table class="wotd-table">
                 <thead>
