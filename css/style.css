@@ -731,7 +731,8 @@ a.btn-cta:hover {
 }
 
 /* Выравнивание текста по центру во всех нативных партнёрских блоках */
-div:has(> a.btn-cta) {
+div:has(> a.btn-cta),
+div:has(> div > a.btn-cta) {
     text-align: center;
 }
 
