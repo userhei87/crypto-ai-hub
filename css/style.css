@@ -734,3 +734,27 @@ a.btn-cta:hover {
 div:has(> a.btn-cta) {
     text-align: center;
 }
+
+/* Выравнивание текста статей и новостей по ширине на десктопе + центр для h1 */
+@media (min-width: 768px) {
+    .guides-section h1 {
+        text-align: center;
+    }
+
+    .article-text p,
+    .article-text li,
+    .news-body-content p,
+    .news-body-content li {
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
+    }
+
+    .article-text .promo-banner-inline p,
+    .news-body-content .promo-banner-inline p,
+    .article-text div:has(> a.btn-cta) p {
+        text-align: center;
+        hyphens: none;
+    }
+}
