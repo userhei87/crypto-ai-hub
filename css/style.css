@@ -736,6 +736,13 @@ div:has(> a.btn-cta) {
 }
 
 /* Выравнивание текста статей и новостей по ширине на десктопе + центр для h1 */
+.article-text h2,
+.article-text h3,
+.news-body-content h2,
+.news-body-content h3 {
+    text-align: center;
+}
+
 @media (min-width: 768px) {
     .guides-section h1 {
         text-align: center;
