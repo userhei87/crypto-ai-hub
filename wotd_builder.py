@@ -9,21 +9,39 @@ BINANCE_REF_URL = "https://www.binance.com/register?ref=SHARA10"
 # =========================================================================
 # ЕЖЕНЕДЕЛЬНЫЕ ДАННЫЕ BINANCE WOTD (МЕНЯЙТЕ КАЖДЫЙ ПОНЕДЕЛЬНИК)
 # =========================================================================
-WOTD_THEME = "Hong Kong Stocks on Binance"
-WOTD_DATES_RU = "7 – 13 декабря 2026"
-WOTD_DATES_EN = "December 7 – 13, 2026"
+WOTD_THEME = "Quantum Security"
+WOTD_DATES_RU = "14 – 20 декабря 2026"
+WOTD_DATES_EN = "December 14 – 20, 2026"
 WOTD_POOL = "14 BNB"
 
 WOTD_WORDS = {
-    8: ["DIVIDEND", "EXCHANGE"],
-    7: ["CAPITAL", "TRADING"],
-    6: ["INVEST", "GROWTH", "BROKER", "MARKET", "EQUITY", "GLOBAL"],
-    5: ["TRADE", "STOCK", "ASSET", "SHARE", "INDEX"],
-    4: ["BOND", "FUND", "RISK", "LOAN", "GOLD"],
-    3: ["BUY", "ETF", "IPO"]
+    8: ["ELLIPTIC", "SECURITY"],
+    7: ["BITCOIN", "ENCRYPT", "QUANTUM", "PRIVACY", "PROTECT"],
+    6: ["CRYPTO", "WALLET", "VERIFY", "SECURE", "SHIELD"],
+    5: ["CURVE", "TRUST", "BLOCK", "PROOF"],
+    4: ["NIST", "SAFE", "RISK", "SEED"],
+    3: ["BTC", "KEY"]
 }
 # =========================================================================
 
+TRACKING_HEAD = """    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>"""
 
 def render_table_rows(lang="ru"):
     rows = ""
@@ -180,6 +198,7 @@ def build_ru_wotd():
     <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/wotd.html">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+{TRACKING_HEAD}
 </head>
 <body>
     <header class="navbar">
@@ -283,6 +302,7 @@ def build_en_wotd():
     <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/wotd.html">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+{TRACKING_HEAD}
 </head>
 <body>
     <header class="navbar">
