@@ -80,7 +80,7 @@ def check_file_links(file_path):
                 
         # 2. Проверка внешних ссылок и точного совпадения реферальных URL
         elif href.startswith("http"):
-            if "binance.com" in href.lower() and href != EXPECTED_BINANCE_URL:
+            if "binance.com" in href.lower() and "/activity/word-of-the-day/" not in href.lower() and href != EXPECTED_BINANCE_URL:
                 print(f"⚠️ Неверная ссылка Binance: '{href}' (Ожидается: {EXPECTED_BINANCE_URL})")
                 broken_count += 1
             elif "firefaucet.win" in href.lower() and href != EXPECTED_FIREFAUCET_URL:
