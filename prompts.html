@@ -125,9 +125,7 @@
 <p style="color: #b7bdc6; margin-bottom: 35px; font-size: 1.05rem; line-height: 1.6;">
                 Готовые системные шаблоны для <strong>Ollama (Qwen)</strong>, <strong>Google Gemini</strong> и <strong>ChatGPT</strong>. Нажмите кнопку «Скопировать промпт», вставьте свои данные в квадратные скобки и получите холодный, структурированный анализ без эмоций.
             </p>
-<!-- ПРОМПТ 1 -->
-<article class="prompt-card">
-<div class="prompt-header">
+
 <section id="ai-prompt-builder" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-bottom: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
 <div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">⚡ Интерактивный инструмент (Live)</div>
 <h2 style="color: #fff; margin: 0 0 10px 0; font-size: 1.55rem;">Конструктор AI-промптов для анализа крипторынка</h2>
@@ -261,6 +259,9 @@ document.addEventListener('DOMContentLoaded', () => {
     updatePrompt();
 });
 </script>
+<!-- ПРОМПТ 1 -->
+<article class="prompt-card">
+<div class="prompt-header">
 <div>
 <span class="prompt-badge">📊 Фундаментальный анализ</span>
 <h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">1. Глубокий аудит альткоина перед покупкой</h2>
@@ -354,6 +355,55 @@ document.addEventListener('DOMContentLoaded', () => {
 
 Текст для анализа: [ВСТАВЬТЕ ТЕКСТ НОВОСТИ]</pre>
 </article>
+
+<!-- ПРОМПТ 6 -->
+<article class="prompt-card">
+<div class="prompt-header">
+<div>
+<span class="prompt-badge">😰 Психология и фаза рынка</span>
+<h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">6. План действий в зоне «экстремального страха»</h2>
+</div>
+<button class="copy-btn" onclick="copyPrompt('prompt-6', this)">📋 Скопировать промпт</button>
+</div>
+<p style="color: #b7bdc6; font-size: 0.95rem; margin-bottom: 15px;">Помогает убрать панику, когда индекс страха падает ниже 15, и составить хладнокровный план покупок или защиты.</p>
+<pre class="prompt-box" id="prompt-6">Выступи в роли опытного крипто-риск-менеджера. Рынок находится в зоне экстремального страха.
+
+Мои вводные:
+- Актив: [НАЗВАНИЕ МОНЕТЫ, НАПРИМЕР BTC]
+- Текущая цена и падение от локального максимума: [ЦЕНА / -%]
+- Индекс страха и жадности: [ЧИСЛО]
+- Свободный бюджет в стейблкоинах: $[СУММА]
+- Моя текущая средняя цена входа (если уже в позиции): $[ЦЕНА ИЛИ «НЕТ»]
+
+Составь план без эмоций:
+1. Какие 3 признака подтвердят, что это капитуляция и дно рядом, а не начало затяжного падения.
+2. Как распределить свободный бюджет (поэтапные лимитные ордера / DCA), чтобы оставить резерв на случай пролива ещё на 15–20%.
+3. Чего категорически НЕЛЬЗЯ делать прямо сейчас (плечи, усреднение альткоинов без ликвидности и т.д.).
+Отвечай кратко и по делу, без финансовых гарантий.</pre>
+</article>
+<!-- ПРОМПТ 7 -->
+<article class="prompt-card">
+<div class="prompt-header">
+<div>
+<span class="prompt-badge">🏦 Макро и ETF</span>
+<h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">7. Разбор влияния ставок центробанков и потоков ETF</h2>
+</div>
+<button class="copy-btn" onclick="copyPrompt('prompt-7', this)">📋 Скопировать промпт</button>
+</div>
+<p style="color: #b7bdc6; font-size: 0.95rem; margin-bottom: 15px;">Переводит макроэкономические решения (ФРС, ЕЦБ, BoE, BoJ) и отчёты по спотовым ETF в понятные сценарии для крипты.</p>
+<pre class="prompt-box" id="prompt-7">Ты макроаналитик, специализирующийся на взаимосвязи традиционных финансов и криптовалют. Оцени влияние свежих макроданных на [BTC / ETH / ВЕСЬ КРИПТОРЫНОК].
+
+Вводные данные:
+- Ключевое событие / решение центробанка: [НАПРИМЕР: ставка ЕЦБ 2.75%, прогноз BoJ 1.50%]
+- Динамика спотовых ETF за последние дни: [НАПРИМЕР: 5 дней оттоков, -$281 млн]
+- Фон (индекс доллара DXY / доходности облигаций / фондовый рынок): [ВСТАВЬТЕ ДАННЫЕ, ЕСЛИ ЕСТЬ]
+
+Разбери в 3 блоках:
+1. Как это событие влияет на глобальную ликвидность и аппетит к риску (бычий, медвежий или нейтральный фактор).
+2. Риск волатильности в ближайшие 24–72 часа (где возможен вынос стопов или ложный пробой).
+3. Какой сигнал в данных покажет разворот настроений институционалов.</pre>
+</article>
+
 <!-- БЛОК ПРИЗЫВА К ДЕЙСТВИЮ (BINANCE) -->
 <section class="cta-banner" style="background: #1e2329; border: 1px solid #f0b90b; border-radius: 12px; padding: 25px; text-align: center; margin-top: 40px;">
 <h3 style="color: #fff; margin-top: 0; font-size: 1.3rem;">Применяйте ИИ-аналитику с минимальными комиссиями</h3>

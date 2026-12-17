@@ -124,9 +124,6 @@
 <p style="color: #b7bdc6; margin-bottom: 35px; font-size: 1.05rem; line-height: 1.6;">
                 Ready-to-use system templates for <strong>Ollama (Qwen)</strong>, <strong>Google Gemini</strong>, and <strong>ChatGPT</strong>. Click the 'Copy Prompt' button, insert your data in square brackets, and get a cold, structured analysis without emotions.
             </p>
-<!-- ПРОМПТ 1 -->
-<article class="prompt-card">
-<div class="prompt-header">
 
 <section id="ai-prompt-builder" style="background: #1e2026; border: 1px solid #2b3139; border-radius: 12px; padding: 28px; margin-bottom: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
 <div style="color: #00f2fe; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">⚡ Interactive Tool (Live)</div>
@@ -261,6 +258,9 @@ Project details:
     updatePrompt();
 });
 </script>
+<!-- ПРОМПТ 1 -->
+<article class="prompt-card">
+<div class="prompt-header">
 <div>
 <span class="prompt-badge">📊 Fundamental Analysis</span>
 <h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">1. In-depth Altcoin Audit Before Purchase</h2>
@@ -354,6 +354,55 @@ Provide 5 strong arguments why buying right now will likely lead to a loss or ge
 
 Text for analysis: [INSERT NEWS TEXT]</pre>
 </article>
+
+<!-- PROMPT 6 -->
+<article class="prompt-card">
+<div class="prompt-header">
+<div>
+<span class="prompt-badge">😰 Market Sentiment</span>
+<h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">6. Extreme Fear Action Plan (Fear &amp; Greed &lt; 15)</h2>
+</div>
+<button class="copy-btn" onclick="copyPrompt('prompt-6', this)">📋 Copy Prompt</button>
+</div>
+<p style="color: #b7bdc6; font-size: 0.95rem; margin-bottom: 15px;">Cuts through panic when market sentiment crashes and builds a disciplined accumulation or capital-protection plan.</p>
+<pre class="prompt-box" id="prompt-6">Act as an experienced crypto risk manager. The market is currently in Extreme Fear.
+
+My inputs:
+- Asset: [COIN, E.G., BTC]
+- Current price and drawdown from local high: [PRICE / -%]
+- Fear &amp; Greed Index: [VALUE]
+- Available stablecoin budget: $[AMOUNT]
+- My current average entry (if holding): $[PRICE OR "NONE"]
+
+Build an emotion-free plan:
+1. 3 signs confirming capitulation near a local bottom vs. the start of a deeper leg down.
+2. How to split the stablecoin budget into staggered limit orders (DCA) while keeping reserves for another 15–20% drop.
+3. What I must strictly avoid right now (high leverage, averaging into illiquid altcoins, panic-selling spot).
+Keep it concise and structured, with no financial guarantees.</pre>
+</article>
+<!-- PROMPT 7 -->
+<article class="prompt-card">
+<div class="prompt-header">
+<div>
+<span class="prompt-badge">🏦 Macro &amp; ETF Flows</span>
+<h2 style="color: #fff; margin: 10px 0 0 0; font-size: 1.4rem;">7. Central Bank Rate Decisions &amp; Spot ETF Impact</h2>
+</div>
+<button class="copy-btn" onclick="copyPrompt('prompt-7', this)">📋 Copy Prompt</button>
+</div>
+<p style="color: #b7bdc6; font-size: 0.95rem; margin-bottom: 15px;">Translates central bank decisions (Fed, ECB, BoE, BoJ) and spot ETF flows into clear crypto market scenarios.</p>
+<pre class="prompt-box" id="prompt-7">You are a macro analyst focused on the link between traditional finance and crypto. Assess how the latest macro events may affect [BTC / ETH / CRYPTO MARKET].
+
+Inputs:
+- Key event / central bank decision: [E.G., ECB rate 2.75%, BoJ expected 1.50%]
+- Recent spot ETF flows: [E.G., 5 consecutive outflow days, -$281M]
+- Backdrop (DXY / bond yields / equities): [INSERT IF AVAILABLE]
+
+Break your answer into 3 short sections:
+1. Impact on global liquidity and risk appetite (bullish, bearish, or neutral).
+2. Volatility risks over the next 24–72 hours (potential stop hunts or fakeouts).
+3. The key data signal that would confirm institutional sentiment is flipping.</pre>
+</article>
+
 <!-- БЛОК ПРИЗЫВА К ДЕЙСТВИЮ (BINANCE) -->
 <section class="cta-banner" style="background: #1e2329; border: 1px solid #f0b90b; border-radius: 12px; padding: 25px; text-align: center; margin-top: 40px;">
 <h3 style="color: #fff; margin-top: 0; font-size: 1.3rem;">Apply AI Analytics with Minimal Fees</h3>
