@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Dusting Attacks Explained: What They Are &amp; How to Stay Safe — Crypto AI Hub</title>
+    <meta name="description" content="Learn how crypto dusting attacks work across Bitcoin, Ethereum, and TRON, why tiny unsolicited transfers are dangerous, and step-by-step ways to protect your wallet.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Crypto Dusting Attacks Explained: What They Are &amp; How to Stay Safe — Crypto AI Hub">
+    <meta property="og:description" content="Learn how crypto dusting attacks work across Bitcoin, Ethereum, and TRON, why tiny unsolicited transfers are dangerous, and step-by-step ways to protect your wallet.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/crypto-dusting-attack.png">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Crypto Dusting Attacks Explained: What They Are & How to Stay Safe",
+      "description": "Learn how crypto dusting attacks work across Bitcoin, Ethereum, and TRON, why tiny unsolicited transfers are dangerous, and step-by-step ways to protect your wallet.",
+      "image": "https://crypto-ai-hub.com/guides/crypto-dusting-attack.png",
+      "author": {
+            "@type": "Organization",
+            "name": "Crypto AI Hub",
+            "url": "https://crypto-ai-hub.com/en/"
+      },
+      "publisher": {
+            "@type": "Organization",
+            "name": "Crypto AI Hub",
+            "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://crypto-ai-hub.com/images/favicon.png"
+            }
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html"
+      }
+}
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/en/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/guides/crypto-dusting-attack.html" class="menu-toggle" style="text-decoration:none;">RU | <strong>EN</strong></a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Open menu">Menu</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Register on Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/en/" class="nav-link">Home</a>
+                <a href="/en/#guides-section" class="nav-link active">Guides</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Tools ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>AI Prompt Library</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Crypto Calculators</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">WOTD Answers</a>
+                <a href="../news.html" class="nav-link">News</a>
+                <a href="../partners.html" class="nav-link">Free Crypto</a>
+                <a href="../disclaimer.html" class="nav-link">Disclaimer</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden;">
+                <img src="../../guides/crypto-dusting-attack.png" alt="Crypto Dusting Attacks Explained: What They Are &amp; How to Stay Safe" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem;">🔥 Crypto AI Hub Reader Bonus</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem;">Sign up on Binance using our partner link (code <strong>SHARA10</strong>) to get a lifetime 10% discount on spot trading fees plus up to $100 in welcome rewards.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold;">Claim 10% Binance Fee Discount &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Dusting Attacks in Crypto: What They Are, Why They Are Dangerous, and How to Protect Your Wallet</h1>
+<h2>Key Takeaways</h2>
+<ul>
+<li><strong>A Dusting Attack</strong> involves the mass distribution of microscopic amounts of cryptocurrency to public addresses in order to de-anonymize wallet owners or lure them into fraudulent schemes.</li>
+<li><strong>The main danger in Bitcoin networks</strong> is linking your anonymous addresses into a single cluster by combining Unspent Transaction Outputs (UTXO), which destroys financial privacy.</li>
+<li><strong>In smart contract networks (Ethereum, TRON, BNB Chain),</strong> dust most commonly appears as scam tokens or address spoofing (Address Poisoning) designed to trick users into making a fatal copy-paste error.</li>
+<li><strong>The golden rule of security</strong> is never to interact with unknown coins: do not transfer them, do not try to sell them on decentralized exchanges, and under no circumstances click links embedded in token names.</li>
+<li><strong>For comprehensive protection,</strong> you must use the Coin Control feature, double-check every character of a recipient's address, regularly revoke permissions via Revoke.cash, and store your capital on a secure hardware wallet like <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>.</li>
+</ul>
+<h2>What Is a Dusting Attack in Simple Terms</h2>
+<p>In the cryptocurrency world, the term <strong>dust</strong> refers to a negligible amount of coins or tokens whose value is often less than the transaction fee required to move them. For example, in the Bitcoin network, amounts of a few hundred satoshis (hundredths of a cent) are considered dust, while in the Ethereum network, it amounts to fractions of a gwei.</p>
+<p>Dust itself is a natural occurrence: it regularly accumulates in wallet balances after swaps and trades as an unavoidable remainder. However, malicious actors have learned to weaponize these micro-amounts as a tool for tracking and social engineering. This process is known as a <strong>dusting attack</strong>.</p>
+<p>The core of the attack is simple: an attacker selects thousands of active public addresses on the blockchain and distributes tiny amounts to them. The goals of such actions vary significantly depending on the specific network's architecture, ranging from breaking anonymity to outright stealing all assets via malicious smart contracts.</p>
+<h2>How Dusting Attacks Work Across Different Blockchains</h2>
+<p>The mechanics of an attack depend directly on how a blockchain is structured. It is vital for users to understand the fundamental difference between UTXO-based networks and account-based smart contract networks.</p>
+<h3>1. The UTXO Model: Bitcoin, Litecoin, Dogecoin</h3>
+<p>Bitcoin operates on a UTXO (Unspent Transaction Output) model. A Bitcoin wallet's balance is not derived from a single account balance, but rather consists of a collection of separate digital "bills" (outputs) remaining from previous incoming transfers.</p>
+<p>When a scammer sends dust to your wallet (e.g., 0.00000546 BTC), this micro-amount sits in your wallet as a separate output. Later, when you decide to send bitcoins to someone, your software wallet will, by default, try to bundle the required amount from all available outputs, including that very piece of dust.</p>
+<p>At the moment of the transaction, the malicious dust is combined with your main funds. Because the blockchain is open and transparent, the attacker uses specialized analytics algorithms to spot this consolidation. As a result, the hacker links all your disparate addresses into a single cluster. If even one of these addresses has ever interacted with a KYC-compliant service, such as the <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a> exchange, the attacker can fully deanonymize the wallet owner and uncover the balances of all their linked accounts.</p>
+<h3>2. The Account Model: Ethereum, BNB Chain, Polygon, Arbitrum</h3>
+<p>In networks utilizing an account model, the balance is tied directly to the address, much like a traditional bank account. Here, classic de-anonymization via input clustering does not work. Therefore, in smart contract-enabled networks, dusting attacks have evolved into direct phishing traps.</p>
+<p>A user suddenly discovers a new token in their wallet with an enticing name, such as Claim-500-USDT.net or PancakeRewards. The balance of such a token in the wallet's interface may be displayed as hundreds or thousands of dollars. Attempting to sell this token on a decentralized exchange results in an error, while the transaction description or token name contains a link to a phishing website. If the user visits the link and confirms a transaction (approve), the malicious contract gains unlimited access to the real funds in the wallet and instantly drains them.</p>
+<h3>3. TRON Network (TRC-20) and USDT Transfer Spam</h3>
+<p>On the TRON network, attackers frequently exploit ultra-low fees to generate zero-value transactions or fractional transfers (0.0001 USDT). Attackers have learned to embed text messages directly into transfer parameters (Memo or transaction logs). Victims receive notifications like: "Your transaction has been delayed, visit tron-support-update.com to confirm." This is pure social engineering designed to trick users into revealing their seed phrase.</p>
+<h2>Threat Classification: Classic Dust, Phishing Tokens, and Address Poisoning</h2>
+<p>For effective defense, it is crucial to distinguish between three fundamentally different types of threats that beginners often mistakenly lump together under one term.</p>
+<ul>
+<li><strong>Classic De-anonymizing Dust</strong>. Goal: tracking fund movements, finding connections between wallets, and subsequent targeted extortion or phishing. These coins are harmless by themselves until you include them in an outgoing transaction.</li>
+<li><strong>Phishing Tokens and Scam NFTs</strong>. Goal: tricking the victim into visiting a malicious website and signing a malicious smart contract function call (e.g., SetApprovalForAll or Permit2). Damage occurs only upon approving the request inside the wallet.</li>
+<li><strong>Address Poisoning</strong>. The most insidious modern threat. An attacker generates a vanity address (a lookalike address) where the first 4–6 and last 4–6 characters precisely match an address you frequently send money to. The attacker then sends a zero-value transaction or dust from this address to your wallet. The scheme relies on the possibility that during your next transfer, you will copy the address from your recent transaction history without verifying the middle characters, thereby voluntarily sending funds to the hacker.</li>
+</ul>
+<h2>Step-by-Step Guide: How to Protect Your Wallet</h2>
+<p>Protecting against dusting attacks does not require specialized technical knowledge; rather, it demands strict adherence to digital hygiene and the use of correct tools.</p>
+<h3>Step 1. Enabling Coin Control and Freezing Suspicious UTXOs</h3>
+<p>If you use Bitcoin, avoid wallets that conceal the internal distribution of your coins. Use professional clients: Electrum, Sparrow Wallet, or hardware wallet interfaces.</p>
+<ul>
+<li>Open the coin management tab (Coins or UTXO) in your wallet.</li>
+<li>Locate the transaction with a suspiciously small incoming amount of unknown origin.</li>
+<li>Right-click this output and select <strong>Freeze Coin / Freeze UTXO</strong>.</li>
+<li>Once frozen, the wallet software will exclude this output from any future transactions. You can freely spend the rest of your balance without risking your privacy.</li>
+</ul>
+<h3>Step 2. Completely Stop Copying Addresses from Transaction History</h3>
+<p>This is a key countermeasure against Address Poisoning and must become an absolute habit:</p>
+<ul>
+<li>Never copy destination addresses from your wallet's activity list or transfer history.</li>
+<li>Always copy the address directly from its primary source: the deposit page on <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a> or a trusted recipient's direct message.</li>
+<li>Use your wallet's built-in Address Book or Whitelist, saving trusted addresses with unique labels.</li>
+<li>When sending large sums, verify the entire address character by character, not just the first and last few digits.</li>
+</ul>
+<h3>Step 3. Checking and Revoking Permissions via Revoke.cash</h3>
+<p>If you accidentally interacted with an unknown token on EVM networks (Ethereum, Arbitrum, BNB Chain), you must promptly check what permissions were granted to smart contracts:</p>
+<ul>
+<li>Go to the official permission audit service <a href="https://revoke.cash/" rel="noreferrer noopener" target="_blank">Revoke.cash</a>.</li>
+<li>Connect your Web3 wallet in read-only mode.</li>
+<li>Review the list of active allowances. If you find suspicious tokens with unlimited access (Unlimited), click the <strong>Revoke</strong> button and confirm the revocation transaction in your wallet.</li>
+</ul>
+<h3>Step 4. Asset Isolation and Hardware Storage</h3>
+<p>Segment your crypto assets by risk tiers. Never keep all your capital in a single address used for daily transactions, airdrop participation, or NFT minting.</p>
+<p>The bulk of your savings should reside in cold storage. Using a reliable physical device such as the <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a> hardware wallet ensures that even if your computer is compromised by malware or you accidentally visit a phishing site, no transaction can reach the blockchain without physical confirmation via buttons on the device itself.</p>
+<h2>Securely Analyzing Suspicious Tokens via Local AI</h2>
+<p>Beginners often make the mistake of copying a link from a strange token's metadata and opening it in a browser, or uploading a contract address to unverified online tools, risking the exposure of their IP address and system data. It is much safer to perform a cold audit of suspicious data locally on your computer.</p>
+<p>A combination of the <strong>Ollama</strong> framework and open local models from the <strong>Qwen</strong> family (such as Qwen2.5-Coder or Qwen2.5-7B) works exceptionally well for this task. A local neural network operates autonomously, sends no queries to third parties, and allows you to deeply analyze raw contract code or suspicious call structures.</p>
+<p>To run a local model, execute the following command in your terminal:</p>
+<pre><code>ollama run qwen2.5:7b</code></pre>
+<p>Once the model is running, provide it with the following system prompt along with the suspicious data (error text, contract code, or raw transaction string):</p>
+<pre><code>You are a Web3 cybersecurity and smart contract analysis expert.
+Your task: audit a suspicious token or transaction for dusting attacks, phishing, or backdoors.
+Analysis guidelines:
+1. Assess the risk of de-anonymization or asset theft based on the provided data.
+2. Check for typical scam patterns: hidden sell fees (honeypot), blacklisting functions, malicious approve/permit calls.
+3. Explain in simple terms without heavy technical jargon what risks interacting with this object entails.
+4. Provide a clear verdict: SAFE, DANGEROUS, or SUSPICIOUS, and outline specific recommended actions.
+Here is the data for analysis:
+[Insert contract ABI, error text, or token metadata here]</code></pre>
+<p>Local AI analysis allows you to instantly understand the mechanics of a scam scheme without exposing your workstation and wallet to browser exploit risks.</p>
+<h2>Top 5 Critical Beginner Mistakes When Receiving Dust</h2>
+<ul>
+<li><strong>Attempting to sell or swap the token on a decentralized exchange</strong>. This is precisely what the scammer is waiting for. The overwhelming majority of scam tokens are programmed so that any interaction with them via Uniswap or PancakeSwap results either in lost gas fees or signing an approval allowing the theft of other coins from your wallet.</li>
+<li><strong>Clicking links found in token names or comments</strong>. Domain names embedded in token names lead to cloned replicas of popular services where users are prompted to connect their wallets to claim non-existent prizes or airdrops.</li>
+<li><strong>Trying to return the dust to the sender</strong>. By sending the dust back, you manually confirm that your address is active and link it to an on-chain transaction, helping the attacker's analytics cluster your accounts.</li>
+<li><strong>Copying addresses from transaction history</strong>. Blindly trusting your wallet's activity history makes you 100% vulnerable to Address Poisoning attacks.</li>
+<li><strong>Panicking and frantically transferring all assets</strong>. The mere presence of dust at an address does not mean the wallet has been compromised. Dust is simply an incoming transfer. If you do not interact with it and do not sign suspicious permissions, your funds remain completely safe.</li>
+</ul>
+<h2>Conclusion: A Web3 Digital Hygiene Checklist</h2>
+<p>Blockchains are transparent by nature, and hiding the existence of an address is impossible. Dusting attacks have become an inherent part of the crypto ecosystem, yet they pose no threat to users who follow basic safety rules.</p>
+<p>Remember the main principles: ignore unknown incoming tokens, hide them in your wallet settings, use Coin Control for Bitcoin, verify recipient addresses character by character, and trust your core capital storage to robust solutions like <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>. Mindfulness and avoiding haste are your best defense against any Web3 threat.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Ready to Put Knowledge into Action?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0;">Open your Binance account today, lock in reduced trading fees, and start building your AI-assisted crypto portfolio.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Register on Binance with 10% Off</a>
+            </div>
+
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Related Guides</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="crypto-futures-trading.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/crypto-futures-trading.png" alt="Introduction to Crypto Futures: How to Minimize Risk and Avoid Liquidation" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Futures</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Introduction to Crypto Futures: How to Minimize Risk and Avoid Liquidation</h4>
+            </div>
+        </a>
+        
+        <a href="hardware-vs-software-wallet.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/hardware-vs-software-wallet.png" alt="Hardware Wallet vs Software Wallet: Which One Do You Really Need in 2026?" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Crypto Security</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Hardware Wallet vs Software Wallet: Which One Do You Really Need in 2026?</h4>
+            </div>
+        </a>
+        
+        <a href="binance-square-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/binance-square-guide.png" alt="How to Use Binance Square to Spot Strong Crypto Trends and Insights" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Traffic &amp; Blogs</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">How to Use Binance Square to Spot Strong Crypto Trends and Insights</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+            <p>&copy; 2026 Crypto AI Hub. All rights reserved.</p>
+            <p class="footer-note">Content is for informational purposes only and does not constitute financial advice.</p>
+            <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+                <a href="/en/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">About Us</a> |
+                <a href="/en/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Privacy Policy</a> |
+                <a href="/en/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Disclaimer</a>
+            </p>
+            <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Join our Telegram Channel
+            </a>
+        </div>
+    </footer>
+    
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.querySelector('button.menu-toggle');
+            const nav = document.querySelector('.nav-links');
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }
+            };
+
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeMenu();
+            });
+        });
+    </script>
+</body>
+</html>

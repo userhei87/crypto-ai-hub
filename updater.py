@@ -169,6 +169,12 @@ GUIDES_DATA = {
         "best-ai-crypto-tools-guide.png",
         "AI-Инструменты",
         "Сравнение облачных ИИ (ChatGPT, Gemini), локальных моделей Ollama + Qwen и ончейн-сервисов для поиска точек входа, DYOR и анализа новостей."
+    ),
+    "crypto-dusting-attack.html": (
+        "Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк",
+        "crypto-dusting-attack.png",
+        "Безопасность Web3",
+        "Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы."
     )
  
 }
