@@ -6,3 +6,5 @@ tg_poster.py
 news_images/
 *.bak
 __pycache__/
+tg_radar.py
+*.session
