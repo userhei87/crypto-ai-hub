@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как отзывать разрешения смарт-контрактов (Revoke)</title>
+    <meta name="description" content="Пошаговая инструкция, как проверить и отозвать опасные разрешения (approve и Permit) смарт-контрактов через Revoke.cash, Etherscan и BscScan, чтобы защитить активы.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров — Crypto AI Hub">
+    <meta property="og:description" content="Пошаговая инструкция, как проверить и отозвать опасные разрешения (approve и Permit) смарт-контрактов через Revoke.cash, Etherscan и BscScan, чтобы защитить активы.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров",
+      "description": "Пошаговая инструкция, как проверить и отозвать опасные разрешения (approve и Permit) смарт-контрактов через Revoke.cash, Etherscan и BscScan, чтобы защитить активы.",
+      "image": "https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "url": "https://crypto-ai-hub.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://crypto-ai-hub.com/images/favicon.png"
+        }
+      },
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html"
+      }
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/revoke-smart-contract-approvals.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="revoke-smart-contract-approvals.png" alt="Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров</h1>
+<h2>Главные из гайда (Key Takeaways)</h2>
+<ul>
+<li>Регулярный отзыв разрешений (Revoke) защищает ваш криптовалютный кошелек от опустошения вредоносными смарт-контрактами и дрейнерами.</li>
+<li>Кнопка Approve дает стороннему приложению право тратить ваши токены. Безлимитные разрешения создают критическую угрозу безопасности при взломе протоколов.</li>
+<li>Для проверки и отзыва одобрений используются проверенные инструменты: Revoke.cash, а также встроенные панели обозревателей блоков вроде Etherscan.</li>
+<li>Аппаратные кошельки, такие как <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, добавляют физический уровень защиты, требуя подтверждения каждой транзакции кнопкой на устройстве.</li>
+<li>Локальный искусственный интеллект через Ollama помогает безопасно анализировать подозрительный код и тексты подписей без риска для средств.</li>
+</ul>
+<h2>Введение: почему ваш кошелек может оказаться пустым в любой момент</h2>
+<p>Мир децентрализованных финансов (DeFi) открывает огромные возможности для заработка, торговли и инвестиций. Но вместе с финансовой свободой пользователи сталкиваются с серьезными рисками кибербезопасности. Каждый день новички теряют миллионы долларов не из-за взлома блокчейна, а из-за собственной невнимательности при взаимодействии со смарт-контрактами. Вы можете хранить мотивы в полной безопасности, но потерять их все за одну секунду, если ранее дали вредоносному сайту неограниченный доступ к своим активам.</p>
+<p>В этой подробной инструкции мы разберем, что такое разрешения смарт-контрактов, почему функция <strong>approve</strong> является главным инструментом криптомошенников и как с помощью простых шагов полностью обезопасить свои сбережения.</p>
+<h2>Что такое Token Approval и почему «безлимитные» разрешения опасны</h2>
+<p>Когда вы хотите обменять токены на децентрализованной бирже, добавить ликвидность в пул или купить NFT, блокчейн-приложение (DApp) запрашивает у вас разрешение на взаимодействие с вашими монетами. Это действие называется <strong>token approval</strong> (или просто <i>approve</i>).</p>
+<p>По своей сути, одобрение — это цифровая доверенность. Вы говорите смарт-контракту биржи: «Разрешаю тебе брать мои USDT или ETH для совершения сделок». Технически вы можете указать точное количество монет, например, ровно 100 USDT. Однако большинство популярных интерфейсов по умолчанию просят пользователя одобрить максимальное или бесконечное количество токенов (например, миллионы монет), чтобы вам не приходилось платить комиссию сети за повторное подтверждение при каждой новой сделке.</p>
+<p>Это удобно для повседневного использования, но несет колоссальную скрытую угрозу. Если проект, которому вы выдали безлимитное разрешение, будет взломан хакерами, или если вы случайно подключите кошелек к фишинговому сайту и подпишете вредоносный запрос, злоумышленники смогут в ту же секунду забрать все ваши одобренные токены со счета. Смарт-контракт просто вызовет функцию списания, и блокчейн исполнит ее, так как у мошенников уже есть ваша предварительная «доверенность».</p>
+<p>Особую опасность представляют старые DeFi-протоколы, код которых со временем устаревает или теряет актуальность для разработчиков, но выданные им когда-то разрешения продолжают действовать годами.</p>
+<h2>В чем отличие обычного Approve от подписей Permit и Permit2</h2>
+<p>С развитием экосистемы Ethereum и других сетей стандарты взаимодействия с кошельками совершенствовались. Понимание разницы между классическим одобрением и современными методами подписи помогает избежать распространенных ловушек.</p>
+<p>Обычный <strong>Approve</strong> — это полноценная транзакция в блокчейне. Чтобы выдать такое разрешение, вы должны отправить транзакцию в сеть и заплатить комиссию газа (gas fee) в нативных монетах сети (например, ETH или BNB). Отзыв такого разрешения также требует отправки транзакции и оплаты комиссии.</p>
+<p>Современные стандарты, такие как <strong>Permit</strong> (стандарт EIP-2612) и <strong>Permit2</strong> (разработанный командой Uniswap), позволяют подписывать разрешения off-chain (вне блокчейна). Пользователь просто подписывает криптографическое сообщение с помощью своего кошелька (например, MetaMask). Эта подпись не требует отправки транзакции и списания газа в момент создания, но дает смарт-контракту право забрать токены. Мошенники часто используют поддельные запросы Permit под видом «получения бесплатного аирдропа» или «верификации аккаунта». Подписав такое сообщение, вы мгновенно даете доступ к своим средствам без необходимости одобрять классический Approve.</p>
+<h2>Инструменты для проверки и отзыва разрешений: Revoke.cash и обозреватели блоков</h2>
+<p>Чтобы защитить свои активы, необходимо регулярно проводить аудит кошелька и отзывать неиспользуемые или подозрительные разрешения. Для этого существуют специальные безопасные сервисы.</p>
+<p>Самый популярный и надежный инструмент для этих целей — <strong>Revoke.cash</strong>. Он поддерживает десятки блокчейн-сетей, включая Ethereum, BNB Chain, Polygon, Arbitrum, Optimism и многие другие. Сервис позволяет увидеть список всех приложений, которым вы когда-либо давали доступ к своим токенам, и отменить эти разрешения в пару кликов.</p>
+<p>Кроме того, аналогичные функции встроенного аудита безопасности предлагают официальные обозреватели блоков, например, <strong>BscScan Token Approval Checker</strong> для сети BNB Chain или соответствующий раздел <strong>Token Approvals</strong> на <strong>Etherscan</strong> для сети Ethereum. Использование официальных эксплореров гарантирует, что вы не перейдете на фишинговую копию стороннего сайта.</p>
+<h2>Пошаговая инструкция: как безопасно проверить и отозвать разрешения</h2>
+<p>Процедура очистки кошелька от опасных «доверенностей» занимает всего несколько минут. Выполните следующие шаги:</p>
+<h3>Шаг 1: Подготовка к аудиту</h3>
+<p>Зайдите на официальный сайт <a href="https://revoke.cash" rel="noreferrer noopener" target="_blank">Revoke.cash</a> или откройте вкладку Token Approvals в обозревателе блоков вашей сети (например, Etherscan). Убедитесь, что используете правильную адресную строку браузера и не перешли по рекламной ссылке из поисковых систем.</p>
+<h3>Шаг 2: Подключение кошелька</h3>
+<p>Нажмите кнопку подключения кошелька (Connect Wallet) на сайте. Выберите ваш кошелек (например, MetaMask, Rabby или WalletConnect). <strong>Важное правило безопасности:</strong> сервис для отзыва разрешений должен только читать данные вашего адреса. Он никогда не попросит у вас ввести секретную сид-фразу или приватный ключ. Если какой-то сайт требует сид-фразу для «проверки безопасности» — это стопроцентные мошенники.</p>
+<h3>Шаг 3: Анализ выданных разрешений</h3>
+<p>После подключения интерфейс отобразит список всех смарт-контрактов, с которыми взаимодействовал ваш кошелек. Внимательно изучите список. Обратите внимание на следующие параметры:</p>
+<ul>
+<li>Название токена (USDT, USDC, DAI, ETH и т.д.).</li>
+<li>Название или адрес контракта (часто там указаны названия популярных бирж, но могут быть и подозрительные буквенно-цифровые комбинации).</li>
+<li>Лимит разрешения (указано конкретное число или стоит пометка «Unlimited» / безлимитно).</li>
+</ul>
+<h3>Шаг 4: Отзыв опасных доступов</h3>
+<p>Найдите неизвестные проекты, заброшенные стартапы или контракты с бесконечными лимитами, которые вам больше не нужны. Нажмите кнопку <strong>Revoke</strong> (Отзвать) напротив каждого такого пункта.</p>
+<h3>Шаг 5: Подтверждение транзакции в кошельке</h3>
+<p>Браузер или ваш кошелек откроет окно подтверждения транзакции отмены. Убедитесь, что у вас есть небольшое количество нативных монет сети (например, немного ETH в сети Ethereum или BNB в сети BNB Chain) для оплаты комиссии газа. Без этого блокчейн не сможет исполнить транзакцию отзыва. Подтвердите транзакцию и дождитесь ее успешного завершения в блокчейне.</p>
+<h2>Аппаратные кошельки: максимальный уровень физической защиты</h2>
+<p>Даже самый внимательный пользователь может совершить ошибку, случайно кликнув по фишинговой ссылке. Чтобы защитить свои основные сбережения от кражи в случае компромиссной ситуации с программным кошельком, криптоэксперты настоятельно рекомендуют использовать аппаратные устройства.</p>
+<p>Аппаратный кошелек, такой как <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, хранит ваши приватные ключи в изолированном чипе безопасности, к которому у вредоносных программ на компьютере или смартфоне нет доступа. Даже если мошенники получат полный контроль над вашим браузерным интерфейсом (например, через расширение MetaMask), они не смогут украсть средства без физического подтверждения транзакции кнопкой на самом устройстве Ledger.</p>
+<p>При работе с DeFi и подписании разрешений аппаратный кошелек выводит всю информацию о транзакции на свой собственный небольшой экран. Это позволяет в реальном времени увидеть, какому именно контракту вы даете разрешение и на какие суммы, сводя риск случайной потери средств к минимуму.</p>
+<h2>Безопасный анализ текста подписей с помощью локального ИИ (Ollama и Qwen)</h2>
+<p>Современные технологии искусственного интеллекта могут стать отличными помощниками в сфере кибербезопасности. Если вы столкнулись с необычным запросом на подпись сообщения, смарт-контрактом с непонятным кодом или подозрительным текстом транзакции, их можно проанализировать перед подтверждением.</p>
+<p>Однако отправка конфиденциальных данных о вашем кошельке или исходного кода сомнительных смарт-контрактов в облачные коммерческие нейросети несет риски утечки информации. Идеальным решением для холодного анализа рынка и проверки текстов является использование локальных языковых моделей.</p>
+<p>Вы можете установить на свой компьютер инструмент <strong>Ollama</strong> и запустить мощные открытые модели семейства <strong>Qwen</strong> (например, Qwen2.5) локально, полностью без подключения к интернету. Такой подход гарантирует абсолютную конфиденциальность: ваши данные никогда не покидают устройство.</p>
+<p>Для проверки подозрительных данных вы можете использовать следующий системный промпт, скопировав его в локальный чат с моделью:</p>
+<pre><code>Ты эксперт по безопасности в сфере Web3 и смарт-контрактов. Твоя задача — проанализировать предоставленный текст подписи, код функции или описание транзакции на предмет скрытых угроз, фишинга, вредоносных функций approve, permit или попыток кражи средств. Укажи на потенциальные риски простым языком и дай рекомендацию, стоит ли одобрять это действие. Не запрашивай сид-фразу, приватные ключи или персональные данные.</code></pre>
+<p>После отправки этого промпта в локальную модель через Ollama вы можете скопировать подозрительный текст сообщения от DApp и получить независимый экспертный анализ безопасности прямо на своем компьютере, не рискуя криптовалютой.</p>
+<h2>Частые ошибки новичков при отзыве разрешений</h2>
+<p>Даже пытаясь защитить свои активы, начинающие пользователи часто совершают типичные ошибки, которые могут стоить им денег:</p>
+<ul>
+<li><strong>Игнорирование комиссий сети:</strong> Новички часто удивляются, почему кнопка Revoke не работает. Для отзыва разрешения в блокчейнах Ethereum, Arbitrum или Polygon требуется оплатить сетевой газ в нативных монетах. Если на балансе совсем нет монет для комиссии, транзакция зависнет или не отправится. Всегда оставляйте небольшой резерв нативного токена на оплату будущих комиссий.</li>
+<li><strong>Использование поддельных сайтов Revoke:</strong> В поисковых системах часто встречаются рекламные фишинговые объявления, маскирующиеся под популярные сервисы отзыва разрешений. Всегда проверяйте URL-адрес сайта, сохраняйте официальные ссылки в закладки браузера и никогда не переходите по спонсорским ссылкам из поисковиков.</li>
+<li><strong>Паника и ложные ожидания:</strong> Отзыв разрешения не возвращает уже украденные средства. Функция Revoke лишь запрещает смарт-контракту тратить ваши токены в будущем. Если средства с вашего кошелька уже были выведены злоумышленниками, вернуть их технически невозможно.</li>
+<li><strong>Хранение всех средств на одном горячем кошельке:</strong> Использование единственного горячего кошелька для повседневного фарма, подключения к новым сомнительным проектам и хранения долгосрочных накоплений — грубейшая ошибка. Разделяйте активы: держите основные сбережения на холодном устройстве типа <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, а для рискованных экспериментов в DeFi заведите отдельный кошелек с минимальным балансом.</li>
+</ul>
+<h2>Заключение</h2>
+<p>Безопасность в мире Web3 начинается с базовой цифровой гигиены. Регулярная проверка и своевременный отзыв разрешений смарт-контрактов через проверенные сервисы вроде Revoke.cash — это обязательная привычка каждого грамотного криптоинвестора. Комбинируя аппаратные средства защиты, локальный анализ подозрительных данных с помощью открытых моделей через Ollama и осознанный подход к подписке транзакций, вы сможете надежно защитить свои цифровые активы от любых сетевых угроз и дрейнеров.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+            
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="crypto-futures-trading.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="crypto-futures-trading.png" alt="Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Фьючерсы</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Введение во фьючерсную торговлю: Как минимизировать риски и не ликвидировать баланс</h4>
+            </div>
+        </a>
+        
+        <a href="binance-earn-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="binance-earn-guide.png" alt="Как получать пассивный доход с помощью Binance Earn: Полное руководство по стейкингу" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Пассивный доход</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как получать пассивный доход с помощью Binance Earn: Полное руководство по стейкингу</h4>
+            </div>
+        </a>
+        
+        <a href="hardware-vs-software-wallet.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="hardware-vs-software-wallet.png" alt="Аппаратный или программный криптокошелёк: что выбрать для защиты активов в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность и Хранение</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Аппаратный или программный криптокошелёк: что выбрать для защиты активов в 2026 году</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+             <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
+             <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+             Наш Telegram-канал
+         </a>
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.querySelector('button.menu-toggle');
+            const nav = document.querySelector('.nav-links');
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }
+            };
+
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeMenu();
+            });
+        });
+    </script>
+</body>
+</html>

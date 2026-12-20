@@ -176,6 +176,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://crypto-ai-hub.com/en/</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>1.0</priority>
@@ -347,6 +352,11 @@
   </url>
   <url>
     <loc>https://crypto-ai-hub.com/en/guides/p2p-trading-guide.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>

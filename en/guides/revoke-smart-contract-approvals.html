@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Revoke Smart Contract Approvals: Protect Your Crypto Wallet from Drainers — Crypto AI Hub</title>
+    <meta name="description" content="Step-by-step guide to checking and revoking risky token approvals (approve &amp; Permit) using Revoke.cash, Etherscan, and BscScan to protect your funds.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="How to Revoke Smart Contract Approvals: Protect Your Crypto Wallet from Drainers — Crypto AI Hub">
+    <meta property="og:description" content="Step-by-step guide to checking and revoking risky token approvals (approve &amp; Permit) using Revoke.cash, Etherscan, and BscScan to protect your funds.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.png">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How to Revoke Smart Contract Approvals: Protect Your Crypto Wallet from Drainers",
+      "description": "Step-by-step guide to checking and revoking risky token approvals (approve & Permit) using Revoke.cash, Etherscan, and BscScan to protect your funds.",
+      "image": "https://crypto-ai-hub.com/guides/revoke-smart-contract-approvals.png",
+      "author": {
+            "@type": "Organization",
+            "name": "Crypto AI Hub",
+            "url": "https://crypto-ai-hub.com/en/"
+      },
+      "publisher": {
+            "@type": "Organization",
+            "name": "Crypto AI Hub",
+            "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://crypto-ai-hub.com/images/favicon.png"
+            }
+      },
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://crypto-ai-hub.com/en/guides/revoke-smart-contract-approvals.html"
+      }
+}
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/en/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/guides/revoke-smart-contract-approvals.html" class="menu-toggle" style="text-decoration:none;">RU | <strong>EN</strong></a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Open menu">Menu</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Register on Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/en/" class="nav-link">Home</a>
+                <a href="/en/#guides-section" class="nav-link active">Guides</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Tools ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>AI Prompt Library</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Crypto Calculators</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">WOTD Answers</a>
+                <a href="../news.html" class="nav-link">News</a>
+                <a href="../partners.html" class="nav-link">Free Crypto</a>
+                <a href="../disclaimer.html" class="nav-link">Disclaimer</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden;">
+                <img src="../../guides/revoke-smart-contract-approvals.png" alt="How to Revoke Smart Contract Approvals: Protect Your Crypto Wallet from Drainers" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem;">🔥 Crypto AI Hub Reader Bonus</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem;">Sign up on Binance using our partner link (code <strong>SHARA10</strong>) to get a lifetime 10% discount on spot trading fees plus up to $100 in welcome rewards.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold;">Claim 10% Binance Fee Discount &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">How to Revoke Smart Contract Permissions (Revoke): Protecting Your Wallet from Drainers</h1>
+<h2>Key Takeaways</h2>
+<ul>
+<li>Regularly revoking permissions (Revoke) protects your crypto wallet from being drained by malicious smart contracts and drainers.</li>
+<li>The Approve button grants a third-party application the right to spend your tokens. Unlimited permissions pose a critical security threat when protocols are compromised.</li>
+<li>Trusted tools are used to check and revoke approvals, such as Revoke.cash and built-in blockchain explorer dashboards like Etherscan.</li>
+<li>Hardware wallets, such as <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, add a physical layer of security by requiring confirmation of every transaction via a button on the device.</li>
+<li>Local artificial intelligence via Ollama helps safely analyze suspicious code and signature texts without risking your funds.</li>
+</ul>
+<h2>Introduction: Why Your Wallet Could Be Emptied at Any Moment</h2>
+<p>The world of decentralized finance (DeFi) offers immense opportunities for earnings, trading, and investment. However, along with financial freedom, users face severe cybersecurity risks. Every day, beginners lose millions of dollars not due to blockchain hacks, but because of their own carelessness when interacting with smart contracts. You can store your coins with complete security, but lose them all in a single second if you previously gave a malicious website unlimited access to your assets.</p>
+<p>In this comprehensive guide, we will break down what smart contract permissions are, why the <strong>approve</strong> function is the primary tool for crypto scammers, and how to completely secure your savings using simple steps.</p>
+<h2>What is Token Approval and Why "Unlimited" Permissions Are Dangerous</h2>
+<p>When you want to swap tokens on a decentralized exchange, add liquidity to a pool, or buy an NFT, a blockchain application (DApp) requests permission to interact with your coins. This action is called a <strong>token approval</strong> (or simply <i>approve</i>).</p>
+<p>At its core, an approval is a digital power of attorney. You are telling the exchange's smart contract: "I allow you to take my USDT or ETH to execute trades." Technically, you can specify the exact amount of coins, for example, exactly 100 USDT. However, most popular interfaces default to asking the user to approve a maximum or infinite amount of tokens (e.g., millions of coins) so that you don't have to pay network gas fees for re-confirmation with every new trade.</p>
+<p>This is convenient for everyday use, but it carries a colossal hidden threat. If the project to which you granted unlimited permission is hacked by attackers, or if you accidentally connect your wallet to a phishing site and sign a malicious request, malicious actors can instantly take all your approved tokens from your account. The smart contract will simply invoke the debit function, and the blockchain will execute it since the scammers already possess your preliminary "power of attorney."</p>
+<p>Older DeFi protocols whose code becomes outdated over time or loses relevance for developers represent a particular danger, yet the permissions once granted to them continue to function for years.</p>
+<h2>The Difference Between Standard Approve and Permit/Permit2 Signatures</h2>
+<p>With the evolution of the Ethereum ecosystem and other networks, wallet interaction standards have improved. Understanding the difference between classical approval and modern signature methods helps avoid common traps.</p>
+<p>A standard <strong>Approve</strong> is a full-fledged blockchain transaction. To grant such permission, you must submit a transaction to the network and pay a gas fee in native network coins (e.g., ETH or BNB). Revoking such permission also requires sending a transaction and paying a fee.</p>
+<p>Modern standards, such as <strong>Permit</strong> (EIP-2612 standard) and <strong>Permit2</strong> (developed by the Uniswap team), allow signing permissions off-chain. The user simply signs a cryptographic message using their wallet (e.g., MetaMask). This signature does not require sending a transaction or paying gas at the moment of creation, but it grants the smart contract the right to withdraw tokens. Scammers frequently use fake Permit requests disguised as "receiving a free airdrop" or "account verification." By signing such a message, you instantly grant access to your funds without needing to approve a classical Approve.</p>
+<h2>Tools for Checking and Revoking Permissions: Revoke.cash and Block Explorers</h2>
+<p>To protect your assets, you must regularly audit your wallet and revoke unused or suspicious permissions. Special secure services exist for this purpose.</p>
+<p>The most popular and reliable tool for these tasks is <strong>Revoke.cash</strong>. It supports dozens of blockchain networks, including Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, and many others. The service allows you to view a list of all applications you have ever given access to your tokens and cancel those permissions in a couple of clicks.</p>
+<p>Additionally, similar built-in security audit features are offered by official block explorers, such as the <strong>BscScan Token Approval Checker</strong> for BNB Chain or the corresponding <strong>Token Approvals</strong> section on <strong>Etherscan</strong> for the Ethereum network. Using official explorers guarantees that you will not land on a phishing copy of a third-party website.</p>
+<h2>Step-by-Step Guide: How to Safely Check and Revoke Permissions</h2>
+<p>The process of cleaning your wallet of dangerous "powers of attorney" takes just a few minutes. Follow these steps:</p>
+<h3>Step 1: Preparing for the Audit</h3>
+<p>Go to the official <a href="https://revoke.cash" rel="noreferrer noopener" target="_blank">Revoke.cash</a> website or open the Token Approvals tab in your network's block explorer (e.g., Etherscan). Ensure that you are using the correct browser address bar and have not clicked an ad link from search engines.</p>
+<h3>Step 2: Connecting Your Wallet</h3>
+<p>Click the Connect Wallet button on the site. Select your wallet (e.g., MetaMask, Rabby, or WalletConnect). <strong>Important security rule:</strong> the permission revocation service should only read your address data. It will never ask you to enter your secret seed phrase or private key. If any site requires a seed phrase for "security verification," it is 100% a scam.</p>
+<h3>Step 3: Analyzing Granted Permissions</h3>
+<p>Once connected, the interface will display a list of all smart contracts your wallet has interacted with. Carefully review the list. Pay attention to the following parameters:</p>
+<ul>
+<li>Token name (USDT, USDC, DAI, ETH, etc.).</li>
+<li>Contract name or address (often shows popular exchanges, but may also display suspicious alphanumeric combinations).</li>
+<li>Permission limit (a specific number is listed, or it displays an "Unlimited" tag).</li>
+</ul>
+<h3>Step 4: Revoking Dangerous Access</h3>
+<p>Find unknown projects, abandoned startups, or contracts with infinite limits that you no longer need. Click the <strong>Revoke</strong> button next to each such item.</p>
+<h3>Step 5: Confirming the Transaction in Your Wallet</h3>
+<p>Your browser or wallet will open a revocation transaction confirmation window. Ensure you have a small amount of native network coins (e.g., a bit of ETH on Ethereum or BNB on BNB Chain) to pay the gas fee. Without this, the blockchain cannot execute the revocation transaction. Confirm the transaction and wait for it to successfully complete on the blockchain.</p>
+<h2>Hardware Wallets: Maximum Physical Security</h2>
+<p>Even the most attentive user can make a mistake by accidentally clicking a phishing link. To protect your main savings from theft in the event of a compromised software wallet scenario, crypto experts strongly recommend using hardware devices.</p>
+<p>A hardware wallet, such as <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, stores your private keys in an isolated secure chip that malware on your computer or smartphone cannot access. Even if scammers gain full control over your browser interface (e.g., via a MetaMask extension), they cannot steal funds without physical confirmation of the transaction via the button on the Ledger device itself.</p>
+<p>When working with DeFi and signing permissions, a hardware wallet displays all transaction information on its own small screen. This allows you in real-time to see precisely which contract you are granting permission to and for what amounts, minimizing the risk of accidental fund loss to a minimum.</p>
+<h2>Secure Signature Text Analysis Using Local AI (Ollama and Qwen)</h2>
+<p>Modern artificial intelligence technologies can become excellent assistants in cybersecurity. If you encounter an unusual message signing request, a smart contract with incomprehensible code, or a suspicious transaction text, you can analyze them before confirming.</p>
+<p>However, sending confidential data about your wallet or the source code of questionable smart contracts to cloud-based commercial neural networks carries risks of data leaks. The ideal solution for cold market analysis and text checking is the use of local language models.</p>
+<p>You can install the <strong>Ollama</strong> tool on your computer and run powerful open models of the <strong>Qwen</strong> family (e.g., Qwen2.5) locally, entirely without an internet connection. This approach guarantees absolute privacy: your data never leaves your device.</p>
+<p>To check suspicious data, you can use the following system prompt by copying it into a local chat with the model:</p>
+<pre><code>You are a Web3 and smart contract security expert. Your task is to analyze the provided signature text, function code, or transaction description for hidden threats, phishing, malicious approve or permit functions, or attempts to steal funds. Point out potential risks in simple terms and give a recommendation on whether this action should be approved. Do not request seed phrases, private keys, or personal data.</code></pre>
+<p>After sending this prompt to the local model via Ollama, you can copy the suspicious message text from the DApp and receive an independent expert security analysis directly on your computer without risking your cryptocurrency.</p>
+<h2>Common Beginner Mistakes When Revoking Permissions</h2>
+<p>Even when trying to protect their assets, beginner users often make typical mistakes that can cost them money:</p>
+<ul>
+<li><strong>Ignoring network fees:</strong> Beginners are often surprised why the Revoke button does not work. Revoking a permission on blockchains like Ethereum, Arbitrum, or Polygon requires paying network gas in native coins. If there are no coins at all in the balance for the fee, the transaction will hang or fail to send. Always keep a small reserve of native tokens to pay for future fees.</li>
+<li><strong>Using fake Revoke sites:</strong> Search engines frequently feature paid phishing ads masquerading as popular permission revocation services. Always check the site URL, bookmark official links in your browser, and never click sponsored links from search engines.</li>
+<li><strong>Panic and false expectations:</strong> Revoking a permission does not return already stolen funds. The Revoke function merely prevents the smart contract from spending your tokens in the future. If funds have already been drained from your wallet by attackers, it is technically impossible to return them.</li>
+<li><strong>Storing all funds in a single hot wallet:</strong> Using a single hot wallet for daily farming, connecting to new questionable projects, and storing long-term savings is a critical mistake. Separate your assets: keep your main savings on a cold device like <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, and set up a separate wallet with a minimal balance for risky DeFi experiments.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>Security in the Web3 world begins with basic digital hygiene. Regular checks and timely revocation of smart contract permissions via trusted services like Revoke.cash are mandatory habits for every savvy crypto investor. By combining hardware security measures, local analysis of suspicious data using open models via Ollama, and a mindful approach to signing transactions, you can reliably protect your digital assets from any network threats and drainers.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Ready to Put Knowledge into Action?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0;">Open your Binance account today, lock in reduced trading fees, and start building your AI-assisted crypto portfolio.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Register on Binance with 10% Off</a>
+            </div>
+
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Related Guides</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="ai-phishing-protection.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/ai-phishing-protection.png" alt="Protection Against AI Phishing and Deepfakes in Web3 in 2026" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Web3 Security</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Protection Against AI Phishing and Deepfakes in Web3 in 2026</h4>
+            </div>
+        </a>
+        
+        <a href="crypto-wallet-safety.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/crypto-wallet-safety.png" alt="Crypto Wallet Security: How to Protect Your Digital Assets" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Security</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Crypto Wallet Security: How to Protect Your Digital Assets</h4>
+            </div>
+        </a>
+        
+        <a href="crypto-dusting-attack.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="../../guides/crypto-dusting-attack.png" alt="Crypto Dusting Attacks Explained: What They Are &amp; How to Stay Safe" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Crypto Security</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Crypto Dusting Attacks Explained: What They Are &amp; How to Stay Safe</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+            <p>&copy; 2026 Crypto AI Hub. All rights reserved.</p>
+            <p class="footer-note">Content is for informational purposes only and does not constitute financial advice.</p>
+            <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+                <a href="/en/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">About Us</a> |
+                <a href="/en/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Privacy Policy</a> |
+                <a href="/en/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Disclaimer</a>
+            </p>
+            <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Join our Telegram Channel
+            </a>
+        </div>
+    </footer>
+    
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.querySelector('button.menu-toggle');
+            const nav = document.querySelector('.nav-links');
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }
+            };
+
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeMenu();
+            });
+        });
+    </script>
+</body>
+</html>

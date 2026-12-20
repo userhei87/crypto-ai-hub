@@ -175,6 +175,12 @@ GUIDES_DATA = {
         "crypto-dusting-attack.png",
         "Безопасность Web3",
         "Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы."
+    ),
+    "revoke-smart-contract-approvals.html": (
+        "Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров",
+        "revoke-smart-contract-approvals.png",
+        "Безопасность Web3",
+        "Пошаговая инструкция, как проверить и отозвать опасные разрешения (approve и Permit) смарт-контрактов через Revoke.cash, Etherscan и BscScan, чтобы защитить активы."
     )
  
 }
