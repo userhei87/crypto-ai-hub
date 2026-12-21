@@ -17,10 +17,12 @@ WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Multi
 WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Multi-Asset-Diversification"
 
 WOTD_WORDS = {
-    7: ["CAPITAL"],
-    6: ["WALLET", "EQUITY", "MARKET", "RETURN"],
-    5: ["ASSET", "INDEX", "YIELD", "STOCK", "SHARE", "HEDGE"],
-    4: ["FUND", "RISK", "GOLD", "CASH", "BOND"]
+    8: ["DIVIDEND", "EXPOSURE", "MULTIPLE", "PLATFORM", "EXCHANGE", "ALLOCATE"],
+    7: ["BALANCE", "CAPITAL", "FUTURES", "OPTIONS", "FINANCE", "TRADING", "DIVERSE", "ACCOUNT"],
+    6: ["CRYPTO", "MARKET", "EQUITY", "SILVER", "SPREAD", "WALLET", "GLOBAL", "INVEST", "BROKER", "ACROSS", "RETURN"],
+    5: ["ASSET", "STOCK", "INDEX", "SHARE", "HEDGE", "YIELD", "TRADE"],
+    4: ["GOLD", "BOND", "CASH", "RISK", "FUND", "COIN", "FIAT"],
+    3: ["ETF", "BTC", "BNB", "USD"]
 }
 # =========================================================================
 
