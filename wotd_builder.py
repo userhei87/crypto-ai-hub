@@ -9,20 +9,18 @@ BINANCE_REF_URL = "https://www.binance.com/register?ref=SHARA10"
 # =========================================================================
 # ЕЖЕНЕДЕЛЬНЫЕ ДАННЫЕ BINANCE WOTD (МЕНЯЙТЕ КАЖДЫЙ ПОНЕДЕЛЬНИК)
 # =========================================================================
-WOTD_THEME = "Quantum Security"
-WOTD_DATES_RU = "14 – 20 декабря 2026"
-WOTD_DATES_EN = "December 14 – 20, 2026"
+WOTD_THEME = "Multi-Asset Diversification"
+WOTD_DATES_RU = "21 – 27 декабря 2026"
+WOTD_DATES_EN = "December 21 – 27, 2026"
 WOTD_POOL = "14 BNB"
-WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Quantum-Security"
-WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Quantum-Security"
+WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Multi-Asset-Diversification"
+WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Multi-Asset-Diversification"
 
 WOTD_WORDS = {
-    8: ["PROTOCOL", "ELLIPTIC", "SECURITY"],
-    7: ["UPGRADE", "BITCOIN", "ENCRYPT", "QUANTUM", "PRIVACY", "PROTECT"],
-    6: ["VERIFY", "CIPHER", "CRYPTO", "WALLET", "SECURE", "SHIELD"],
-    5: ["AUDIT", "CURVE", "TRUST", "BLOCK", "PROOF"],
-    4: ["HASH", "NIST", "SAFE", "RISK", "SEED"],
-    3: ["BTC", "KEY"]
+    7: ["CAPITAL"],
+    6: ["WALLET", "EQUITY", "MARKET", "RETURN"],
+    5: ["ASSET", "INDEX", "YIELD", "STOCK", "SHARE", "HEDGE"],
+    4: ["FUND", "RISK", "GOLD", "CASH", "BOND"]
 }
 # =========================================================================
 
