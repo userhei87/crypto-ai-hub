@@ -23,7 +23,7 @@ WOTD_WORDS = {
     5: ["ASSET", "STOCK", "INDEX", "SHARE", "HEDGE", "YIELD", "TRADE"],
     4: ["GOLD", "BOND", "CASH", "RISK", "FUND", "COIN", "FIAT"],
     3: ["ETF", "BTC", "BNB", "USD"]
-}
+} 
 # =========================================================================
 
 TRACKING_HEAD = """    <!-- Google tag (gtag.js) -->
