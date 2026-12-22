@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Схема FaceStealer и фейковые видеозвонки в крипте</title>
+    <meta name="description" content="Как работают фейковые созвоны в Zoom/Teams/Telegram ($400 млн потерь в 2026 году), чем опасны «обновления драйверов» и как защитить seed-фразу.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/crypto-facestealer-zoom-scam.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Схема FaceStealer и фейковые видеозвонки в крипте: как воруют кошельки через Zoom и дипфейки — Crypto AI Hub">
+    <meta property="og:description" content="Как работают фейковые созвоны в Zoom/Teams/Telegram ($400 млн потерь в 2026 году), чем опасны «обновления драйверов» и как защитить seed-фразу.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Схема FaceStealer и фейковые видеозвонки в крипте: как воруют кошельки через Zoom и дипфейки",
+      "description": "Как работают фейковые созвоны в Zoom/Teams/Telegram ($400 млн потерь в 2026 году), чем опасны «обновления драйверов» и как защитить seed-фразу.",
+      "image": "https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "url": "https://crypto-ai-hub.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://crypto-ai-hub.com/images/favicon.png"
+        }
+      },
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://crypto-ai-hub.com/guides/crypto-facestealer-zoom-scam.html"
+      }
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2Q1HZY6FQ5');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zkt9547qee");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/crypto-facestealer-zoom-scam.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="crypto-facestealer-zoom-scam.png" alt="Схема FaceStealer и фейковые видеозвонки в крипте: как воруют кошельки через Zoom и дипфейки" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
+                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
+                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            </div>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Схема FaceStealer и фейковые видеозвонки в крипте: как воруют кошельки через Zoom, Teams и дипфейки</h1>
+<h2>Главное из гайда (Key Takeaways)</h2>
+<ul>
+<li>Схема FaceStealer в 2026 году стала одним из самых опасных векторов атак на криптоэнтузиастов, унеся в общей сложности около $400 млн за счет изощренных социальных инженерий.</li>
+<li>Злоумышленники используют дипфейки в режиме реального времени во время созвонов в Zoom, Microsoft Teams или Telegram, имитируя фаундеров проектов, венчурных инвесторов или рекрутеров.</li>
+<li>Под предлогом технического сбоя (неработающий микрофон или камера) жертве подбрасывают вредоносный файл, скрипт PowerShell или Terminal под видом «фикса» для аудио/видео.</li>
+<li>Для защиты критически важно хранить основные активы на холодном аппаратном кошельке вроде <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a> и никогда не использовать рабочий криптобраузер для созвонов.</li>
+<li>Подозрительные файлы, письма и скрипты можно безопасно проверять через локальные модели (например, семейство Qwen через Ollama) на изолированном ПК перед любым открытием.</li>
+<li>Крупнейшая мировая площадка <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a> никогда не требует установки сторонних утилит для устранения неполадок со звуком во время звонков поддержки.</li>
+</ul>
+<h2>Введение: Как дипфейки и созвоны стали главным кошмаром криптоинвесторов</h2>
+<p>Мир Web3 развивается с невероятной скоростью, но вместе с ним растут и аппетиты киберпреступников. Если раньше для кражи криптовалюты хакерам приходилось взламывать биржи или создавать примитивные фишинговые сайты, то сегодня методы стали пугающе технологичными. В 2026 году индустрия столкнулась с эпидемией атак под общим названием FaceStealer. Общий ущерб от этой схемы уже превысил отметку в $400 млн, а жертвами становятся не только новички, но и опытные трейдеры, разработчики и криптоблогеры.</p>
+<p>Суть угрозы заключается в сочетании психологии, искусственного интеллекта и продвинутого вредоносного ПО. Мошенники не просто отправляют вредоносные ссылки в мессенджерах — они выходят с вами на видеосвязь в привычных сервисах вроде Zoom, Microsoft Teams или Telegram. На экране вы видите живого человека, который идеально имитирует известного криптопредпринимателя, главу венчурного фонда или HR-менеджера крупной компании. Но за красивой картинкой дипфейка скрывается холодный расчет, цель которого — заставить вас запустить вредоносный код и полностью очистить ваши криптокошельки.</p>
+<h2>Анатомия атаки FaceStealer: Как устроен классический фейковый созвон</h2>
+<p>Чтобы успешно защитить свои сбережения, нужно четко понимать каждый этап многоходовки мошенников. Вредоносная кампания FaceStealer строится по классическому сценарию социальной инженерии, помноженному на возможности нейросетей.</p>
+<h3>Шаг 1: Установление контакта и подготовка ловушки</h3>
+<p>Все начинается с профессионального подхода. Вас могут найти в LinkedIn, Telegram или X (бывший Twitter). Предложение выглядит максимально заманчиво: инвестиции в ваш стартап, грант от известного блокчейн-фонда, крупная сделка по OTC-обмену или же предложение о высокооплачиваемой работе (например, ведущий разработчик или маркетолог в топовом криптопроекте). Мошенники тщательно изучают ваши социальные сети, чтобы поддерживать беседу на профессиональном сленге и называть реальные имена.</p>
+<h3>Шаг 2: Видеозвонок с использованием дипфейков</h3>
+<p>Когда вы соглашаетесь на онлайн-интервью или рабочую встречу, назначается созвон в Zoom, Teams или защищенном канале Telegram. Вы заходите в конференцию и видите собеседника. Качество видео может быть намеренно ухудшено или замаскировано под «плохое соединение», чтобы скрыть артефакты генеративной нейросети. Голос синтезирован с помощью клонирования голоса (voice cloning) по реальным выступлениям спикера, чью личность украли мошенники.</p>
+<h3>Шаг 3: Техническая ловушка с «неработающим звуком»</h3>
+<p>Это кульминационный момент атаки. В разгар беседы «собеседник» или «технический специалист проекта», внезапно подключившийся к звонку, заявляет: <strong>"Мы вас совсем не слышим"</strong> или <strong>"У вас проблема с аудиокодеками WebRTC в браузере, мы не можем записать интервью"</strong>. Под видом помощи вам предлагают быстро исправить проблему.</p>
+<h3>Шаг 4: Установка «фикса» и заражение системы</h3>
+<p>Вам сбрасывают ссылку на скачивание «специальной утилиты для настройки микрофона», «плагина для Zoom» или «обновленного драйвера». Либо просят открыть терминал (PowerShell в Windows или Terminal в macOS) и вставить туда якобы безопасную диагностическую команду. Как только вы выполняете это действие, в фоновом режиме активируется бэкдор FaceStealer. Он мгновенно выкачивает из вашей системы данные браузеров (куки, сессии, сохраненные пароли), файлы кошельков (keystore-файлы) и пытается перехватить активные сессии расширений MetaMask, Phantom и других хранилищ.</p>
+<h2>Практический пример: Как распознать и проверить угрозу без риска</h2>
+<p>Один из лучших способов обезопасить себя в Web3 — взять за правило никогда не запускать сторонние файлы, полученные во время созвонов. Но что делать, если вам крайне важно проверить подозрительный скрипт, присланный потенциальным «партнером», или проанализировать текст приглашения? На помощь приходят локальные технологии.</p>
+<p>Никогда не доверяйте онлайн-сканерам файлов, если документ содержит конфиденциальные данные или приватные ключи. Вместо этого используйте локальный искусственный интеллект. Установив на свой компьютер утилиту Ollama и запустив модель семейства Qwen (например, Qwen2.5-Coder), вы получаете мощный инструмент для холодного анализа рынка и кода прямо на вашем устройстве без отправки данных на чужие серверы.</p>
+<p>Предположим, вам прислали подозрительный скрипт настройки звука. Вы можете скопировать его текст (не запуская сам файл!) и передать на анализ локальному ИИ с помощью специального системного промпта.</p>
+<pre><code>Ты — опытный аудитор безопасности смарт-контрактов и системный аналитик. Проанализируй следующий фрагмент кода или текст команды на наличие скрытых вредоносных функций, сетевых запросов к сторонним серверам, попыток чтения файлов конфигурации криптокошельков или изменения системного реестра. Выдай четкий вердикт: безопасно или нет, и объясни почему.
+[ВСТАВЬТЕ ТЕКСТ ПОДОЗРИТЕЛЬНОГО СКРИПТА ИЛИ КОМАНДЫ СДЕСЬ]
+</code></pre>
+<p>Такой подход позволяет безопасно выявлять скрытые угрозы еще до того, как они попадут в рабочую среду вашей операционной системы.</p>
+<h2>Пошаговая инструкция по защите от FaceStealer и дипфейк-атак</h2>
+<p>Чтобы не стать очередной жертвой киберпреступников, внедрите следующие правила цифровой гигиены в свою повседневную практику:</p>
+<ul>
+<li><strong>Никогда не запускайте сторонние файлы во время звонков.</strong> Никакие «исправления для микрофона», «драйверы для камеры» или «тестовые сборки приложений» не должны скачиваться и запускаться по просьбе людей с экрана видеоконференции.</li>
+<li><strong>Изолируйте рабочее пространство.</strong> Заведите отдельный ноутбук или чистый виртуальный профиль в браузере исключительно для созвонов. На этом профиле или устройстве категорически не должны быть установлены расширения криптокошельков.</li>
+<li><strong>Используйте аппаратное хранение.</strong> Ключевые активы должны храниться исключительно на холодном кошельке, таком как <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>. Подписывать транзакции на таком устройстве физически безопаснее, так как даже зараженный браузер не сможет украсть средства без подтверждения на физической кнопке гаджета.</li>
+<li><strong>Проверяйте подлинность созвонов.</strong> Если вам звонит представитель известной биржи, например, ведущей мировой площадки <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, помните, что сотрудники саппорта никогда не попросят вас устанавливать сторонний софт для устранения неполадок со звуком. Перепроверяйте любые официальные встречи через официальные каналы связи проекта.</li>
+<li><strong>Регулярно проводите аудит разрешений.</strong> Используйте специализированные сервисы для проверки и отзыва разрешений смарт-контрактов (revoke), если вы случайно одобрили доступ к своим токенам на сомнительном ресурсе.</li>
+</ul>
+<h2>Частые ошибки новичков в Web3</h2>
+<p>Даже обладая базовыми знаниями о безопасности, начинающие пользователи часто совершают фатальные ошибки, которые приводят к потере всех средств:</p>
+<p>Первая ошибка — ложное чувство безопасности в привычных мессенджерах. Новички думают, что если сортовка идет через Zoom или защищенный Telegram-канал проверенного на вид человека, то угрозы нет. На практике злоумышленники часто взламывают реальные аккаунты лидеров мнений и от их лица рассылают приглашения на фейковые конференции.</p>
+<p>Вторая ошибка — копирование команд в терминал «на авось». Когда пользователю говорят, что нужно ввести одну строчку в PowerShell для починки звука, он делает это, не понимая, что строка может содержать сценарий автоматической выгрузки всех приватных ключей с диска в Telegram-бот злоумышленников.</p>
+<p>Третья ошибка — хранение всех средств на горячих браузерных кошельках. Использование MetaMask или аналогичных решений как основного хранилища для крупных сумм делает вас уязвимым перед любыми формами вредоносного ПО вроде FaceStealer, которое крадет сессии за считанные секунды.</p>
+<h2>Заключение</h2>
+<p>Схема FaceStealer и атаки через фейковые видеозвонки с дипфейками стали новой реальностью индустрии цифровых активов. Мошенники используют психологическое давление, социальную инженерию и передовые технологии генерации контента, чтобы обойти бдительность пользователей. Тем не менее, базовая цифровая гигиена, использование локальных инструментов анализа вроде моделей через Ollama, изоляция сред для созвонов и обязательное применение аппаратных решений вроде <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a> сводят эти риски к минимуму. Будьте бдительны, проверяйте каждый шаг и никогда не спешите выполнять технические указания незнакомцев из интернета.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+            
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="ai-phishing-protection.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-phishing-protection.png" alt="Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность Web3</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году</h4>
+            </div>
+        </a>
+        
+        <a href="futures-liquidation-ai-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="futures-liquidation-ai-guide.png" alt="Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Фьючерсы и Риск-менеджмент</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как рассчитать ликвидацию и безопасное плечо на фьючерсах Binance с помощью локального ИИ в 2026 году</h4>
+            </div>
+        </a>
+        
+        <a href="revoke-smart-contract-approvals.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="revoke-smart-contract-approvals.png" alt="Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность Web3</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как отзывать разрешения смарт-контрактов (Revoke): защита кошелька от дрейнеров</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+             <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
+             <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+             Наш Telegram-канал
+         </a>
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.querySelector('button.menu-toggle');
+            const nav = document.querySelector('.nav-links');
+            if (!toggle || !nav) return;
+
+            const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
+            const labelOpen = isEn ? '✕ Menu' : '✕ Меню';
+            const labelClosed = isEn ? 'Menu' : 'Меню';
+
+            const closeMenu = () => {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    toggle.textContent = labelClosed;
+                }
+            };
+
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nav.classList.toggle('open');
+                toggle.textContent = nav.classList.contains('open') ? labelOpen : labelClosed;
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeMenu();
+            });
+        });
+    </script>
+</body>
+</html>

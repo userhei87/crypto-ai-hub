@@ -181,6 +181,12 @@ GUIDES_DATA = {
         "revoke-smart-contract-approvals.png",
         "Безопасность Web3",
         "Пошаговая инструкция, как проверить и отозвать опасные разрешения (approve и Permit) смарт-контрактов через Revoke.cash, Etherscan и BscScan, чтобы защитить активы."
+    ),
+    "crypto-facestealer-zoom-scam.html": (
+        "Схема FaceStealer и фейковые видеозвонки в крипте: как воруют кошельки через Zoom и дипфейки",
+        "crypto-facestealer-zoom-scam.png",
+        "Безопасность Web3",
+        "Как работают фейковые созвоны в Zoom/Teams/Telegram ($400 млн потерь в 2026 году), чем опасны «обновления драйверов» и как защитить seed-фразу."
     )
  
 }
