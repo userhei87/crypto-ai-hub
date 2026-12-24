@@ -8,12 +8,12 @@ EN_DIR = os.path.join(PROJECT_DIR, "en")
 BINANCE_REF_URL = "https://www.binance.com/register?ref=SHARA10"
 
 
-def get_ru_header():
+def get_ru_header(ru_slug):
     return f"""    <header class="navbar">
         <div class="container">
             <div class="header-brand">
                 <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
-                <a href="/en/" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+                <a href="/en/{ru_slug}" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
             </div>
             <div class="header-actions">
                 <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
@@ -181,7 +181,7 @@ def build_pages():
     <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
 </head>
 <body>
-{get_ru_header()}
+{get_ru_header("about.html")}
     <main class="guides-section">
         <div class="container" style="max-width: 820px; margin: 0 auto; padding: 40px 20px;">
             <h1 style="color: #fff; margin-bottom: 20px;">О проекте Crypto AI Hub</h1>
@@ -275,7 +275,7 @@ def build_pages():
     <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
 </head>
 <body>
-{get_ru_header()}
+{get_ru_header("privacy.html")}
     <main class="guides-section">
         <div class="container" style="max-width: 820px; margin: 0 auto; padding: 40px 20px;">
             <h1 style="color: #fff; margin-bottom: 10px;">Политика конфиденциальности</h1>
