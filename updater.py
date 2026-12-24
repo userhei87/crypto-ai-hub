@@ -382,7 +382,7 @@ def build_article_html(file_name, topic, img_name, desc, article_content, date_p
                 </div>
                 <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
                 <a href="../news.html" class="nav-link">Новости</a>
-                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../partners.html" class="nav-link">Полезные сервисы</a>
                 <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
             </nav>
         </div>
@@ -395,10 +395,8 @@ def build_article_html(file_name, topic, img_name, desc, article_content, date_p
                 <img src="{safe_image}" alt="{safe_topic}" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
             </div>
 
-            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
-                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
-                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
-                <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            <div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
+                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: {date_published} • Обновлено: {date_modified}
             </div>
 
             <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
@@ -659,7 +657,7 @@ def sync_root_navbars():
                     </div>
                     <a href="wotd.html" class="nav-link{active_wotd}">Ответы WOTD</a>
                     <a href="news.html" class="nav-link{active_news}">Новости</a>
-                    <a href="partners.html" class="nav-link{active_partners}">Заработок без вложений</a>
+                    <a href="partners.html" class="nav-link{active_partners}">Полезные сервисы</a>
                     <a href="disclaimer.html" class="nav-link{active_disc}">Дисклеймер</a>
                 """
                 nav.append(BeautifulSoup(nav_html, "html.parser"))

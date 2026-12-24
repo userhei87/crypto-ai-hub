@@ -225,7 +225,7 @@ def build_ru_wotd():
                 </div>
                 <a href="wotd.html" class="nav-link active">Ответы WOTD</a>
                 <a href="news.html" class="nav-link">Новости</a>
-                <a href="partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="partners.html" class="nav-link">Полезные сервисы</a>
                 <a href="disclaimer.html" class="nav-link">Дисклеймер</a>
             </nav>
         </div>
@@ -335,7 +335,7 @@ def build_en_wotd():
                 </div>
                 <a href="wotd.html" class="nav-link active">WOTD Answers</a>
                 <a href="news.html" class="nav-link">News</a>
-                <a href="partners.html" class="nav-link">Free Crypto</a>
+                <a href="partners.html" class="nav-link">Services</a>
                 <a href="disclaimer.html" class="nav-link">Disclaimer</a>
             </nav>
         </div>

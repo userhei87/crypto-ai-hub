@@ -40,7 +40,7 @@
         }
       },
       "datePublished": "2026-12-16",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-24",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://crypto-ai-hub.com/guides/ai-crypto-trading.html"
@@ -89,7 +89,7 @@
                 </div>
                 <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
                 <a href="../news.html" class="nav-link">Новости</a>
-                <a href="../partners.html" class="nav-link">Заработок без вложений</a>
+                <a href="../partners.html" class="nav-link">Полезные сервисы</a>
                 <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
             </nav>
         </div>
@@ -102,10 +102,8 @@
                 <img src="ai-crypto-trading.png" alt="Использование ИИ для анализа криптовалютного рынка" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
             </div>
 
-            <div class="promo-banner-inline" style="background: linear-gradient(135deg, #1e2026, #2b3139); border-left: 4px solid #f3ba2f; padding: 25px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); text-align: center;">
-                <h4 style="color: #f3ba2f; margin: 0 0 12px 0; font-size: 1.2rem; font-weight: 600;">🔥 Бонус для читателей Crypto AI Hub</h4>
-                <p style="color: #eaeaea; margin: 0 0 20px 0; font-size: 0.95rem; line-height: 1.6;">Регистрируйтесь на Binance по нашей ссылке и получите постоянную скидку 10% на все спотовые комиссии, а также приветственный инвесторский бонус до $100.</p>
-                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #f3ba2f; color: #000; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 0.95rem; transition: background 0.2s; margin: 0 auto;">Получить скидку 10% на Binance &rarr;</a>
+            <div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
+                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-12-16 • Обновлено: 2026-12-24
             </div>
 
             <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
@@ -129,7 +127,7 @@
 <pre><code>ollama run qwen2.5:7b-instruct</code></pre>
 <p>После выполнения этой команды у вас появится интерактивный терминал, куда вы сможете вводить текстовые промпты для анализа рынка, загружать экспортированные данные с бирж и получать готовые торговые гипотезы абсолютно конфиденциально.</p>
 <h2>Шаг 2. Подготовка и выгрузка рыночных данных для ИИ</h2>
-<p>Искусственный интеллект не может анализировать рынок в вакууме. Чтобы нейросеть выдала качественный результат, ей нужно скормить качественные исходные данные. В 2026 году большинство крупных торговых площадок, включая <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, предоставляют удобные инструменты экспорта исторических данных, свечей и стаканов ордеров в формате CSV или JSON.</p>
+<p>Искусственный интеллект не может анализировать рынок в вакууме. Чтобы нейросеть выдала качественный результат, ей нужно скормить качественные исходные данные. В 2026 году большинство крупных торговых площадок, включая <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>, предоставляют удобные инструменты экспорта исторических данных, свечей и стаканов ордеров в формате CSV или JSON.</p>
 <p>Для поиска точек входа вам понадобятся следующие параметры:</p>
 <ul>
 <li>Исторические данные по ценам закрытия и открытия (Open, High, Low, Close) за выбранный таймфрейм (например, 4 часа или 1 день).</li>
@@ -173,7 +171,7 @@
 <p>Технический анализ графиков — это лишь половина дела. Криптовалютный рынок крайне чувствителен к новостям: выступлениям регуляторов, макроэкономической статистике США (инфляция, ставки ФРС) и взломам протоколов децентрализованных финансов (DeFi). ИИ незаменим в качестве новостного фильтра.</p>
 <p>В 2026 году вы можете настроить локальный конвейер, который собирает ключевые экономические новости из доверенных источников, переводит их и передает языковой модели для оценки сентимента (тональности рынка). Пример промпта для фильтрации новостей:</p>
 <pre><code>Проанализируй следующие пять новостных заголовков и кратких аннотаций, касающихся криптоиндустрии за последние 12 часов. Оцени общий индекс рыночного настроения по шкале от -10 (крайне медвежий) до +10 (крайне бычий). Укажи, какие именно проекты или сектора (например, Layer 2, ИИ-токены, мемкоины) находятся под угрозой, а какие имеют потенциал роста. Не давай финансовых советов, только аналитическую оценку сентимента.</code></pre>
-<p>Нейросеть мгновенно отсеивает информационный шум, желтую прессу и манипулятивные вбросы в социальных сетях, выдавая вам объективную выжимку. Если ИИ фиксирует высокий уровень негативного новостного фона при одновременном снижении объемов торгов на биржах вроде <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, это служит четким сигналом воздержаться от открытия рискованных длинных позиций.</p>
+<p>Нейросеть мгновенно отсеивает информационный шум, желтую прессу и манипулятивные вбросы в социальных сетях, выдавая вам объективную выжимку. Если ИИ фиксирует высокий уровень негативного новостного фона при одновременном снижении объемов торгов на биржах вроде <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>, это служит четким сигналом воздержаться от открытия рискованных длинных позиций.</p>
 <h2>Частые ошибки новичков при использовании ИИ в трейдинге</h2>
 <p>Даже самые современные технологии не спасут от системных ошибок, если использовать их бездумно. Вот главные ловушки, в которые попадают начинающие трейдеры:</p>
 <ul>
@@ -198,27 +196,27 @@
         <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
             
-        <a href="altcoin-fundamental-analysis.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-            <img src="altcoin-fundamental-analysis.png" alt="Как анализировать альткоины перед покупкой: Руководство по фундаментальному анализу" style="width: 100%; height: 130px; object-fit: cover;">
+        <a href="ai-crypto-dyor-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-crypto-dyor-guide.png" alt="Проверка криптопроектов перед покупкой (DYOR) через локальный ИИ: Ollama + Qwen в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
             <div style="padding: 15px;">
-                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Инвестиции</span>
-                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Как анализировать альткоины перед покупкой: Руководство по фундаментальному анализу</h4>
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">DYOR и Локальный ИИ</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Проверка криптопроектов перед покупкой (DYOR) через локальный ИИ: Ollama + Qwen в 2026 году</h4>
             </div>
         </a>
         
-        <a href="binance-whale-alerts-ai.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-            <img src="binance-whale-alerts-ai.png" alt="Уведомления об аномальных объёмах и действиях китов на Binance через Python и локальный ИИ в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+        <a href="crypto-tax-ai-accounting-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="crypto-tax-ai-accounting-guide.png" alt="Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться" style="width: 100%; height: 130px; object-fit: cover;">
             <div style="padding: 15px;">
-                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">AI и Ончейн-радар</span>
-                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Уведомления об аномальных объёмах и действиях китов на Binance через Python и локальный ИИ в 2026 году</h4>
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Налоги и Учёт</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Налоги и учёт криптотранзакций с помощью ИИ: как подготовить отчёт и не ошибиться</h4>
             </div>
         </a>
         
-        <a href="crypto-prompt-engineering-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-            <img src="crypto-prompt-engineering-guide.png" alt="Промпт-инжиниринг для криптотрейдеров: 15 готовых шаблонов для анализа графиков и новостей в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+        <a href="ai-crypto-agents-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-crypto-agents-guide.png" alt="ИИ-агенты в криптовалюте: Как настроить автономного помощника для анализа рынка в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
             <div style="padding: 15px;">
-                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Промпт-инжиниринг</span>
-                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Промпт-инжиниринг для криптотрейдеров: 15 готовых шаблонов для анализа графиков и новостей в 2026 году</h4>
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">ИИ-Агенты</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">ИИ-агенты в криптовалюте: Как настроить автономного помощника для анализа рынка в 2026 году</h4>
             </div>
         </a>
         
