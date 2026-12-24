@@ -186,19 +186,26 @@ def build_pages():
         <div class="container" style="max-width: 820px; margin: 0 auto; padding: 40px 20px;">
             <h1 style="color: #fff; margin-bottom: 20px;">О проекте Crypto AI Hub</h1>
             <div class="article-text" style="color: var(--text-main); font-size: 1.05rem; line-height: 1.8;">
-                <p><strong>Crypto AI Hub</strong> — независимый образовательный и технологический портал, посвящённый практическому применению искусственного интеллекта на криптовалютном рынке и безопасному освоению экосистемы Web3.</p>
+                <p><strong>Crypto AI Hub</strong> — независимый образовательный портал о практическом применении искусственного интеллекта на криптовалютном рынке, защите цифровых активов и работе с Web3-инструментами.</p>
+
+                <h2>Кто ведёт проект</h2>
+                <p>Проект основан и редактируется автором под ником <strong>PrometeiCoin</strong>. Все материалы, подборки инструментов, еженедельные ответы Binance WOTD и новостные сводки выходят под прямой редакционной проверкой автора и дублируются на наших площадках: Telegram-канале <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a> и профиле <a href="https://www.binance.com/ru-UA/square/profile/prometicoin" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">Binance Square (PrometeiCoin)</a>.</p>
+
                 <h2>Наша миссия</h2>
-                <p>Криптовалютная индустрия перегружена сложным жаргоном и эмоциональными прогнозами. Наша цель — давать читателям понятные пошаговые инструкции, бесплатные аналитические калькуляторы и проверенные промпты для локальных и облачных нейросетей, помогающие принимать взвешенные решения.</p>
+                <p>Криптоиндустрия перегружена шумом, сложным жаргоном и эмоциональными прогнозами. Наша задача — давать читателям понятные пошаговые гайды, бесплатные локальные калькуляторы, библиотеку проверенных AI-промптов и практические разборы схем безопасности.</p>
+
                 <h2>Редакционные стандарты и проверка фактов</h2>
                 <ul>
-                    <li><strong>Практическая проверка:</strong> Все пошаговые руководства по биржам, кошелькам, локальным моделям (Ollama, Qwen) и скриптам тестируются перед публикацией.</li>
-                    <li><strong>Использование ИИ:</strong> Мы применяем языковые модели для структурирования данных, перевода и первичного анализа новостей, но каждый материал проходит ручную вычитку и редакционную проверку.</li>
-                    <li><strong>Актуализация:</strong> Мы регулярно обновляем руководства и еженедельные разделы (включая ответы Binance WOTD) при изменении правил платформ.</li>
+                    <li><strong>Практический подход:</strong> Пошаговые инструкции по биржам, аппаратным кошелькам, локальным моделям и Python-инструментам ориентированы на реальные сценарии использования и проверяются перед публикацией.</li>
+                    <li><strong>Прозрачное использование ИИ:</strong> Мы используем языковые модели для помощи со структурированием текста, переводом на английский и первичной обработкой новостей, но каждый гайд, цифры, ссылки и выводы проходят ручную вычитку.</li>
+                    <li><strong>Первоисточники и обновления:</strong> В новостях и аналитических разборах мы опираемся на открытые рыночные данные, отчёты аналитических платформ и официальные публикации бирж и регуляторов. На каждой статье указаны даты публикации и последнего обновления.</li>
                 </ul>
+
                 <h2>Раскрытие информации о монетизации</h2>
-                <p>Все гайды и инструменты на Crypto AI Hub бесплатны для пользователей. Проект поддерживается за счёт партнёрских программ (включая реферальную программу Binance с бонусной скидкой на комиссии для читателей) и контекстной рекламы. Наличие партнёрских ссылок не влияет на объективность наших обзоров безопасности и предупреждений о рисках.</p>
-                <h2>Обратная связь</h2>
-                <p>По вопросам сотрудничества, предложений по новым инструментам и сообщениям об ошибках пишите в наш официальный Telegram-канал: <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a>.</p>
+                <p>Все руководства, калькуляторы и промпты на Crypto AI Hub бесплатны. Проект поддерживается за счёт рекламы и партнёрских программ (включая <strong>Binance</strong>, <strong>Bybit</strong>, <strong>Ledger</strong>, <strong>CoinTracking</strong> и сервисы из раздела <a href="/partners.html" style="color: #00f2fe;">«Полезные сервисы»</a>). Использование наших ссылок не увеличивает расходы читателей (на ряде платформ даёт скидку на комиссии) и не влияет на предупреждения о рисках.</p>
+
+                <h2>Обратная связь и исправления</h2>
+                <p>Если вы заметили неточность в гайде, устаревшую цифру или хотите предложить тему для разбора — напишите в наш официальный Telegram-канал: <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a>.</p>
             </div>
         </div>
     </main>
@@ -226,19 +233,26 @@ def build_pages():
         <div class="container" style="max-width: 820px; margin: 0 auto; padding: 40px 20px;">
             <h1 style="color: #fff; margin-bottom: 20px;">About Crypto AI Hub</h1>
             <div class="article-text" style="color: var(--text-main); font-size: 1.05rem; line-height: 1.8;">
-                <p><strong>Crypto AI Hub</strong> is an independent educational and technology portal focused on practical Artificial Intelligence applications in cryptocurrency markets and safe Web3 onboarding.</p>
+                <p><strong>Crypto AI Hub</strong> is an independent educational portal focused on practical Artificial Intelligence workflows in cryptocurrency markets, self-custody security, and Web3 tooling.</p>
+
+                <h2>Who Runs This Site</h2>
+                <p>Crypto AI Hub is founded and edited by <strong>PrometeiCoin</strong>. Every guide, client-side tool, weekly Binance WOTD update, and market briefing is reviewed before publication and shared alongside our active community channels on Telegram (<a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a>) and <a href="https://www.binance.com/en/square/profile/prometicoin" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">Binance Square (PrometeiCoin)</a>.</p>
+
                 <h2>Our Mission</h2>
-                <p>The crypto space is often clouded by complex jargon and hype-driven speculation. Our mission is to provide clear step-by-step tutorials, free client-side calculators, and tested prompts for local and cloud LLMs to help users build disciplined, data-driven workflows.</p>
+                <p>The crypto space is often clouded by hype, jargon, and emotional speculation. Our goal is to deliver clear step-by-step guides, free browser-based calculators, tested AI prompts, and practical security breakdowns that help readers make informed decisions.</p>
+
                 <h2>Editorial Standards &amp; Fact-Checking</h2>
                 <ul>
-                    <li><strong>Hands-On Verification:</strong> All tutorials covering exchanges, self-custody wallets, local AI setups (Ollama, Qwen), and Python workflows are tested before publication.</li>
-                    <li><strong>AI Transparency:</strong> We use AI tools to assist with translation, structuring, and news summarization, while every published guide undergoes human editorial review.</li>
-                    <li><strong>Regular Updates:</strong> Core guides and weekly resources (such as Binance WOTD answers) are updated regularly to reflect current platform rules.</li>
+                    <li><strong>Practical Verification:</strong> Tutorials covering exchanges, hardware wallets, local AI setups, and crypto workflows are grounded in hands-on usage and reviewed before publishing.</li>
+                    <li><strong>AI Transparency:</strong> We use language models to assist with outlining, RU-to-EN translation, and summarizing market news, while every published article, figure, link, and risk warning undergoes human editorial review.</li>
+                    <li><strong>Sources &amp; Updates:</strong> News and guides rely on public market data, analytics reports, and official exchange or regulatory announcements. Every article displays its original publication and last-updated dates.</li>
                 </ul>
+
                 <h2>Affiliate &amp; Advertising Disclosure</h2>
-                <p>All guides and tools on Crypto AI Hub are free to use. The portal is funded through display advertising and partner referral programs (such as Binance fee-discount links). Affiliate partnerships never compromise our security recommendations or risk warnings.</p>
-                <h2>Contact Us</h2>
-                <p>For partnerships, tool suggestions, or editorial corrections, reach out via our official Telegram community: <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a>.</p>
+                <p>All guides, calculators, and prompts on Crypto AI Hub are free to use. The site is funded through display advertising and partner referral programs (including <strong>Binance</strong>, <strong>Bybit</strong>, <strong>Ledger</strong>, <strong>CoinTracking</strong>, and platforms listed on our <a href="/en/partners.html" style="color: #00f2fe;">Services</a> page). Affiliate links never increase user costs (and often provide fee discounts) and never override our security advice or risk disclosures.</p>
+
+                <h2>Contact &amp; Corrections</h2>
+                <p>To report an error, suggest a correction, or discuss collaboration, reach out via our official Telegram channel: <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;">@crypto_ai_hub</a>.</p>
             </div>
         </div>
     </main>
