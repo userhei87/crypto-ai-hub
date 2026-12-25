@@ -193,6 +193,12 @@ GUIDES_DATA = {
         "crypto-tax-loss-harvesting-2026.png",
         "Налоги и Учёт",
         "Как работает фиксация убытков до 31 декабря 2026, что важно знать о себестоимости (Cost Basis), форме 1099-DA и международном обмене CARF 2027."
+    ),
+    "crypto-stop-loss-oco-orders.html": (
+        "Stop-Loss, OCO и Trailing Stop в криптовалюте: как защитить сделку и автоматизировать выход",
+        "crypto-stop-loss-oco-orders.png",
+        "Риск-менеджмент",
+        "Пошаговый разбор типов ордеров в крипте: Market, Limit, Stop-Limit, Stop-Market, OCO и Trailing Stop. Как настроить стоп-лосс и тейк-профит без проскальзывания."
     )
  
 }

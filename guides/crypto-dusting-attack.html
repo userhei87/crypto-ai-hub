@@ -1,114 +1,120 @@
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Пылевые атаки (Dusting Attacks) в крипте</title>
-<meta content="Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы." name="description"/>
-<link href="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html" rel="canonical"/>
-<link href="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html" hreflang="ru" rel="alternate"/>
-<link href="https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html" hreflang="en" rel="alternate"/>
-<meta content="article" property="og:type"/>
-<meta content="Crypto AI Hub" property="og:site_name"/>
-<meta content="Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк — Crypto AI Hub" property="og:title"/>
-<meta content="Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы." property="og:description"/>
-<meta content="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html" property="og:url"/>
-<meta content="https://crypto-ai-hub.com/guides/crypto-dusting-attack.png" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<link href="../css/style.css" rel="stylesheet"/>
-<link href="/images/favicon.png" rel="icon" sizes="144x144" type="image/png"/>
-<link href="/images/favicon.png" rel="apple-touch-icon"/>
-<meta content="#1e2026" name="theme-color"/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк",
-  "description": "Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы.",
-  "image": "https://crypto-ai-hub.com/guides/crypto-dusting-attack.png",
-  "author": {
-    "@type": "Organization",
-    "name": "Crypto AI Hub",
-    "url": "https://crypto-ai-hub.com/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Crypto AI Hub",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://crypto-ai-hub.com/images/favicon.png"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пылевые атаки (Dusting Attacks) в крипте</title>
+    <meta name="description" content="Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы.">
+    <link rel="canonical" href="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html">
+    <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html">
+    <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/guides/crypto-dusting-attack.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Crypto AI Hub">
+    <meta property="og:title" content="Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк — Crypto AI Hub">
+    <meta property="og:description" content="Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы.">
+    <meta property="og:url" content="https://crypto-ai-hub.com/guides/crypto-dusting-attack.html">
+    <meta property="og:image" content="https://crypto-ai-hub.com/guides/crypto-dusting-attack.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="144x144" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
+    <meta name="theme-color" content="#1e2026">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк",
+      "description": "Разбираем, что такое пылевая атака (dusting attack) в Bitcoin, Ethereum и TRON: как злоумышленники деанонимизируют кошельки, чем опасны спам-токены и как защитить активы.",
+      "image": "https://crypto-ai-hub.com/guides/crypto-dusting-attack.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "url": "https://crypto-ai-hub.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crypto AI Hub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://crypto-ai-hub.com/images/favicon.png"
+        }
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-24",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://crypto-ai-hub.com/guides/crypto-dusting-attack.html"
+      }
     }
-  },
-  "datePublished": "2026-12-19",
-  "dateModified": "2026-12-24",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://crypto-ai-hub.com/guides/crypto-dusting-attack.html"
-  }
-}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
-<script>
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com/gtag/js?id=G-2Q1HZY6FQ5"></script>
+    <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-2Q1HZY6FQ5');
     </script>
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       })(window, document, "clarity", "script", "zkt9547qee");
     </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2783527979763001"
+     crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="navbar">
-<div class="container">
-<div class="header-brand">
-<a class="logo" href="/">Crypto <span>AI</span> Hub</a>
-<a class="menu-toggle" href="/en/guides/crypto-dusting-attack.html" style="text-decoration:none;"><strong>RU</strong> | EN</a>
-</div>
-<div class="header-actions">
-<button aria-label="Открыть меню" class="menu-toggle">Меню</button>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Регистрация на Binance</a>
-</div>
-<nav class="nav-links">
-<a class="nav-link" href="/">Главная</a>
-<a class="nav-link active" href="/#guides-section">Гайды</a>
-<div class="dropdown">
-<a class="nav-link" href="#">Инструменты ▾</a>
-<div class="dropdown-content">
-<a href="../prompts.html"><svg class="cyber-icon cyan" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" width="16" x="4" y="4"></rect><path d="M9 9h6"></path><path d="M9 13l2 2-2 2"></path><path d="M13 17h3"></path><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"></path></svg>Библиотека промптов</a>
-<a href="../calculator.html"><svg class="cyber-icon gold" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="2" width="16" x="4" y="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="8" x2="8.01" y1="11" y2="11"></line><line x1="12" x2="12.01" y1="11" y2="11"></line><line x1="16" x2="16.01" y1="11" y2="11"></line><line x1="8" x2="8.01" y1="15" y2="15"></line><line x1="12" x2="12.01" y1="15" y2="15"></line><path d="M16 15v4"></path></svg>Крипто-калькуляторы</a>
-</div>
-</div>
-<a class="nav-link" href="../wotd.html">Ответы WOTD</a>
-<a class="nav-link" href="../news.html">Новости</a>
-<a class="nav-link" href="../partners.html">Полезные сервисы</a>
-<a class="nav-link" href="../disclaimer.html">Дисклеймер</a>
-</nav>
-</div>
-</header>
-<main class="guides-section">
-<div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
-<div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-<img alt="Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк" src="crypto-dusting-attack.png" style="width: 100%; max-height: 450px; object-fit: cover; display: block;"/>
-</div>
-<div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
+    <header class="navbar">
+        <div class="container">
+            <div class="header-brand">
+                <a href="/" class="logo">Crypto <span>AI</span> Hub</a>
+                <a href="/en/guides/crypto-dusting-attack.html" class="menu-toggle" style="text-decoration:none;"><strong>RU</strong> | EN</a>
+            </div>
+            <div class="header-actions">
+                <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref">Регистрация на Binance</a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/#guides-section" class="nav-link active">Гайды</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Инструменты ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../prompts.html"><svg class="cyber-icon cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6"/><path d="M9 13l2 2-2 2"/><path d="M13 17h3"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Библиотека промптов</a>
+                        <a href="../calculator.html"><svg class="cyber-icon gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><path d="M16 15v4"/></svg>Крипто-калькуляторы</a>
+                    </div>
+                </div>
+                <a href="../wotd.html" class="nav-link">Ответы WOTD</a>
+                <a href="../news.html" class="nav-link">Новости</a>
+                <a href="../partners.html" class="nav-link">Полезные сервисы</a>
+                <a href="../disclaimer.html" class="nav-link">Дисклеймер</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="guides-section">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+                        
+            <div class="article-cover" style="margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+                <img src="crypto-dusting-attack.png" alt="Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк" style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+            </div>
+
+            <div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
                 Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-12-19 • Обновлено: 2026-12-24
             </div>
-<div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
-<h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк</h1>
+
+            <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Пылевые атаки (Dusting Attacks) в крипте: что это, чем опасны и как защитить кошелёк</h1>
 <h2>Главное из гайда (Key Takeaways)</h2>
 <ul>
 <li><strong>Пылевая атака (Dusting Attack)</strong> — это массовая рассылка микроскопических сумм криптовалюты на публичные адреса с целью деанонимизации владельца кошелька или вовлечения его в мошеннические схемы.</li>
 <li><strong>Главная опасность в сетях Bitcoin</strong> — связывание ваших анонимных адресов в единый кластер при объединении неизрасходованных выходов (UTXO), что разрушает финансовую конфиденциальность.</li>
 <li><strong>В сетях смарт-контрактов (Ethereum, TRON, BNB Chain)</strong> пыль чаще всего выступает в виде скам-токенов или метода подделки адресов (Address Poisoning), вынуждающего пользователя совершить фатальную ошибку при копировании реквизитов.</li>
 <li><strong>Золотое правило безопасности</strong> — никогда не взаимодействовать с неизвестными монетами: не переводить их, не пытаться продать на децентрализованных биржах и ни в коем случае не переходить по ссылкам из названий токенов.</li>
-<li><strong>Для комплексной защиты</strong> необходимо использовать функцию Coin Control, перепроверять каждый символ адреса получателя, регулярно отзывать разрешения через Revoke.cash и хранить капитал на надежном аппаратном кошельке <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noopener noreferrer" target="_blank">Ledger</a>.</li>
+<li><strong>Для комплексной защиты</strong> необходимо использовать функцию Coin Control, перепроверять каждый символ адреса получателя, регулярно отзывать разрешения через Revoke.cash и хранить капитал на надежном аппаратном кошельке <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>.</li>
 </ul>
 <h2>Что такое пылевая атака (Dusting Attack) простыми словами</h2>
 <p>В мире криптовалют термин <strong>пыль (dust)</strong> обозначает ничтожно малое количество монет или токенов, стоимость которого часто меньше комиссии, необходимой для совершения транзакции. Например, в сети Биткоин пылью принято считать суммы в несколько сотен сатоши (сотые доли цента), а в сети Ethereum — доли гвея.</p>
@@ -119,7 +125,7 @@
 <h3>1. Модель UTXO: Биткоин (Bitcoin), Litecoin, Dogecoin</h3>
 <p>Биткоин работает по модели UTXO (Unspent Transaction Output — неизрасходованный выход транзакции). Баланс биткоин-кошелька формируется не из единого счета, а представляет собой совокупность отдельных цифровых купюр (выходов), оставшихся от предыдущих входящих переводов.</p>
 <p>Когда мошенник отправляет на ваш кошелек пыль (например, 0.00000546 BTC), эта микросумма ложится в ваш кошелек отдельным выходом. В дальнейшем, когда вы решите отправить биткоины кому-либо, ваш программный кошелек по умолчанию постарается собрать необходимую сумму из всех доступных выходов, включая ту самую пыль.</p>
-<p>В момент отправки транзакции мошенническая пыль объединяется с вашими основными средствами. Поскольку блокчейн открыт и прозрачен, злоумышленник с помощью специальных аналитических алгоритмов видит это объединение. В результате хакер связывает все ваши разрозненные адреса в единый кластер. Если хотя бы один из этих адресов когда-либо взаимодействовал с сервисом, требующим верификацию личности (KYC), например, биржей <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a>, злоумышленник сможет полностью раскрыть личность владельца кошелька и баланс всех его счетов.</p>
+<p>В момент отправки транзакции мошенническая пыль объединяется с вашими основными средствами. Поскольку блокчейн открыт и прозрачен, злоумышленник с помощью специальных аналитических алгоритмов видит это объединение. В результате хакер связывает все ваши разрозненные адреса в единый кластер. Если хотя бы один из этих адресов когда-либо взаимодействовал с сервисом, требующим верификацию личности (KYC), например, биржей <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a>, злоумышленник сможет полностью раскрыть личность владельца кошелька и баланс всех его счетов.</p>
 <h3>2. Аккаунтная модель: Ethereum, BNB Chain, Polygon, Arbitrum</h3>
 <p>В сетях с аккаунтной моделью баланс привязан непосредственно к адресу, аналогично банковскому счету. Здесь классическая деанонимизация через объединение входов не работает. Поэтому в сетях с поддержкой смарт-контрактов пылевые атаки эволюционировали в прямые фишинговые ловушки.</p>
 <p>Пользователь внезапно обнаруживает на кошельке новый токен с заманчивым названием, например, Claim-500-USDT.net или PancakeRewards. Баланс такого токена в интерфейсе кошелька может оцениваться в сотни или тысячи долларов. Попытка продать этот токен на децентрализованной бирже приводит к ошибке, а в описании транзакции или в названии монеты содержится ссылка на фишинговый сайт. Если пользователь переходит по ссылке и подтверждает транзакцию (approve), вредоносный контракт получает неограниченный доступ к реальным средствам на кошельке и мгновенно их опустошает.</p>
@@ -146,7 +152,7 @@
 <p>Это ключевая мера защиты от Address Poisoning, которая должна войти в безусловную привычку:</p>
 <ul>
 <li>Никогда не копируйте адреса назначения из списка активности или истории переводов в кошельке.</li>
-<li>Всегда копируйте адрес непосредственно из первоисточника: страницы депозита на бирже <a href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" target="_blank">Binance</a> или из мессенджера реального получателя.</li>
+<li>Всегда копируйте адрес непосредственно из первоисточника: страницы депозита на бирже <a href="https://www.binance.com/register?ref=SHARA10" rel="noreferrer noopener" target="_blank">Binance</a> или из мессенджера реального получателя.</li>
 <li>Используйте встроенную адресную книгу кошелька (Address Book / Whitelist), сохраняя доверенные адреса с уникальными именами.</li>
 <li>При отправке крупных сумм сверяйте адрес целиком, символ за символом, а не только первые и последние знаки.</li>
 </ul>
@@ -159,7 +165,7 @@
 </ul>
 <h3>Шаг 4. Изоляция активов и аппаратное хранение</h3>
 <p>Разделяйте ваши криптоактивы по уровням риска. Никогда не храните весь капитал на одном адресе, который вы используете для ежедневных транзакций, участия в аирдропах или минта NFT.</p>
-<p>Основной объем сбережений должен находиться в холодном хранилище. Использование надежного физического устройства, такого как аппаратный кошелек <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noopener noreferrer" target="_blank">Ledger</a>, гарантирует, что даже если ваш компьютер будет скомпрометирован вредоносным ПО или вы случайно посетите фишинговый сайт, ни одна транзакция не уйдет в блокчейн без физического подтверждения кнопками на самом устройстве.</p>
+<p>Основной объем сбережений должен находиться в холодном хранилище. Использование надежного физического устройства, такого как аппаратный кошелек <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>, гарантирует, что даже если ваш компьютер будет скомпрометирован вредоносным ПО или вы случайно посетите фишинговый сайт, ни одна транзакция не уйдет в блокчейн без физического подтверждения кнопками на самом устройстве.</p>
 <h2>Безопасный анализ подозрительных токенов через локальный ИИ</h2>
 <p>Новички часто совершают ошибку: видя странный токен, они копируют ссылку из его метаданных и открывают ее в браузере или загружают адрес контракта в непроверенные онлайн-сервисы, рискуя раскрыть свой IP-адрес и системные данные. Безопаснее проводить холодный аудит подозрительных данных локально на своем компьютере.</p>
 <p>Для этой задачи отлично подходит связка из фреймворка <strong>Ollama</strong> и открытых локальных моделей семейства <strong>Qwen</strong> (например, Qwen2.5-Coder или Qwen2.5-7B). Локальная нейросеть работает автономно, не отправляет запросы третьим лицам и позволяет глубоко разобрать сырой код контракта или структуру подозрительного вызова.</p>
@@ -186,57 +192,68 @@
 </ul>
 <h2>Заключение: чек-лист цифровой гигиены в Web3</h2>
 <p>Блокчейн прозрачен по своей природе, и скрыть факт наличия адреса невозможно. Пылевые атаки стали неотъемлемой частью экосистемы криптовалют, однако они не представляют угрозы для пользователей, соблюдающих базовые правила безопасности.</p>
-<p>Запомните главное: игнорируйте неизвестные входящие токены, скрывайте их отображение в настройках кошелька, используйте Coin Control для Биткоина, проверяйте адрес получателя посимвольно и доверяйте хранение фундаментального капитала надежным решениям вроде <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noopener noreferrer" target="_blank">Ledger</a>. Осознанность и отказ от спешки — лучшая защита от любых атак в Web3.</p>
-</div>
-<div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
-<h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
-<p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
-<a class="btn-ref" href="https://www.binance.com/register?ref=SHARA10" rel="noopener noreferrer" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;" target="_blank">Зарегистрироваться на Binance со скидкой 10%</a>
-</div>
-<section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
-<h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-<a class="related-card" href="p2p-trading-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли" src="p2p-trading-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">P2P-Торговля</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли</h4>
-</div>
-</a>
-<a class="related-card" href="ai-crypto-dyor-guide.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Проверка криптопроектов перед покупкой (DYOR) через локальный ИИ: Ollama + Qwen в 2026 году" src="ai-crypto-dyor-guide.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">DYOR и Локальный ИИ</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Проверка криптопроектов перед покупкой (DYOR) через локальный ИИ: Ollama + Qwen в 2026 году</h4>
-</div>
-</a>
-<a class="related-card" href="ai-phishing-protection.html" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
-<img alt="Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году" src="ai-phishing-protection.png" style="width: 100%; height: 130px; object-fit: cover;"/>
-<div style="padding: 15px;">
-<span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Безопасность Web3</span>
-<h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Защита от ИИ-фишинга и дипфейков в Web3: Как распознать обман и сохранить крипту в 2026 году</h4>
-</div>
-</a>
-</div>
-</section>
-</div>
-</main>
-<footer class="footer">
-<div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-<p>© 2026 Crypto AI Hub. Все права защищены.</p>
-<p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
-<p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
-<a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
+<p>Запомните главное: игнорируйте неизвестные входящие токены, скрывайте их отображение в настройках кошелька, используйте Coin Control для Биткоина, проверяйте адрес получателя посимвольно и доверяйте хранение фундаментального капитала надежным решениям вроде <a href="https://shop.ledger.com/?r=841ff5d56498" rel="noreferrer noopener" target="_blank">Ledger</a>. Осознанность и отказ от спешки — лучшая защита от любых атак в Web3.</p>
+            </div>
+
+            <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+                <h3 style="color: #fff; margin: 0 0 10px 0; font-size: 1.5rem;">Готовы применить знания на практике?</h3>
+                <p style="color: #b7bdc6; margin: 0 0 20px 0; font-size: 1rem;">Откройте аккаунт сегодня, зафиксируйте за собой сниженные комиссии и начните собирать свой первый криптопортфель с поддержкой искусственного интеллекта.</p>
+                <a href="https://www.binance.com/register?ref=SHARA10" target="_blank" rel="noopener noreferrer" class="btn-ref" style="display: inline-block; padding: 12px 30px; font-size: 1rem; text-decoration: none; background-color: #00f2fe; color: #0b0e11;">Зарегистрироваться на Binance со скидкой 10%</a>
+            </div>
+            
+            
+    <section class="related-guides" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #2b3139;">
+        <h3 style="color: #fff; margin: 0 0 20px 0; font-size: 1.4rem; border-left: 4px solid #f3ba2f; padding-left: 12px;">Читайте также по теме</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
+            
+        <a href="p2p-trading-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="p2p-trading-guide.png" alt="Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">P2P-Торговля</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Руководство по P2P-торговле: Как безопасно покупать и продавать криптовалюту за рубли</h4>
+            </div>
+        </a>
+        
+        <a href="ai-crypto-agents-guide.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-crypto-agents-guide.png" alt="ИИ-агенты в криптовалюте: Как настроить автономного помощника для анализа рынка в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">ИИ-Агенты</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">ИИ-агенты в криптовалюте: Как настроить автономного помощника для анализа рынка в 2026 году</h4>
+            </div>
+        </a>
+        
+        <a href="ai-dca-strategy.html" class="related-card" style="text-decoration: none; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+            <img src="ai-dca-strategy.png" alt="Стратегия DCA и локальный ИИ: Как безопасно покупать криптовалюту на падении рынка в 2026 году" style="width: 100%; height: 130px; object-fit: cover;">
+            <div style="padding: 15px;">
+                <span style="color: #f3ba2f; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Стратегии и ИИ</span>
+                <h4 style="color: #fff; margin: 8px 0 0 0; font-size: 0.95rem; line-height: 1.4;">Стратегия DCA и локальный ИИ: Как безопасно покупать криптовалюту на падении рынка в 2026 году</h4>
+            </div>
+        </a>
+        
+        </div>
+    </section>
+    
+
+        </div>
+    </main>
+
+    <footer class="footer">
+     <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+         <p>&copy; 2026 Crypto AI Hub. Все права защищены.</p>
+         <p class="footer-note">Контент на сайте носит информационный характер и не является финансовой рекомендацией.</p>
+         <p style="margin: 8px 0 14px 0; font-size: 0.9rem;">
+             <a href="/about.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">О проекте</a> |
              <a href="/privacy.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Политика конфиденциальности</a> |
              <a href="/disclaimer.html" style="color: #00f2fe; text-decoration: none; margin: 0 10px;">Дисклеймер</a>
-</p>
-<a class="footer-tg-btn" href="https://t.me/crypto_ai_hub" rel="noopener noreferrer" target="_blank">
-<svg fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+         </p>
+         <a href="https://t.me/crypto_ai_hub" target="_blank" rel="noopener noreferrer" class="footer-tg-btn">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
              Наш Telegram-канал
          </a>
-</div>
-</footer>
-<script id="mobile-menu-script">
+     </div>
+    </footer>
+    
+        <script id="mobile-menu-script">
         document.addEventListener('DOMContentLoaded', () => {
             const toggle = document.querySelector('button.menu-toggle');
             const nav = document.querySelector('.nav-links');
