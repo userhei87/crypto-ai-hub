@@ -40,7 +40,7 @@
     }
   },
   "datePublished": "2026-11-04",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://crypto-ai-hub.com/guides/crypto-wallet-safety.html"
@@ -98,7 +98,7 @@
 <img alt="Безопасность криптокошельков: Как защитить свои цифровые активы" src="crypto-wallet-safety.png" style="width: 100%; max-height: 450px; object-fit: cover; display: block;"/>
 </div>
 <div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
-                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-12-16 • Обновлено: 2026-12-24
+                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-11-04 • Обновлено: 2026-12-25
             </div>
 <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
 <h1 style="color: #fff; font-size: 1.9rem; line-height: 1.3; margin: 0 0 22px 0;">Безопасность криптокошельков: Как защитить свои цифровые активы</h1>
@@ -121,6 +121,40 @@
 <li><strong>Приватный ключ:</strong> Цифровая подпись, дающая право распоряжаться средствами на конкретном адресе.</li>
 <li><strong>Сид-фраза (Seed phrase):</strong> Набор из 12 или 24 случайных английских слов. Это мастер-ключ, из которого математически генерируются все ваши приватные ключи и адреса внутри кошелька. Тот, у кого есть сид-фраза, владеет всеми вашими деньгами.</li>
 </ul>
+
+<div style="overflow-x: auto; margin: 28px 0;">
+<table style="width: 100%; border-collapse: collapse; background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; font-size: 0.95rem;">
+<thead>
+<tr style="background: #16181d; color: #f3ba2f; text-align: left;">
+<th style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Тип хранения</th>
+<th style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Кто держит ключи</th>
+<th style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Главный риск</th>
+<th style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Для каких сумм</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139; font-weight: 600; color: #fff;">Криптобиржа (кастодиальный)</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Платформа</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Блокировка, фишинг аккаунта, взлом</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Активная торговля и оборот</td>
+</tr>
+<tr>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139; font-weight: 600; color: #fff;">Горячий кошелёк (MetaMask / Trust)</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Вы (на ПК или телефоне)</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Вирусы, вредоносные расширения, дрейнеры</td>
+<td style="padding: 12px 14px; border-bottom: 1px solid #2b3139;">Небольшие суммы под Web3 / DeFi</td>
+</tr>
+<tr>
+<td style="padding: 12px 14px; font-weight: 600; color: #fff;">Аппаратный кошелёк (Ledger / Trezor)</td>
+<td style="padding: 12px 14px;">Вы (офлайн-чип)</td>
+<td style="padding: 12px 14px;">Утеря сид-фразы или подпись фейк-контракта</td>
+<td style="padding: 12px 14px;">Основной капитал и долгосрок</td>
+</tr>
+</tbody>
+</table>
+</div>
+
 <h2>Шаг 1: Правильное хранение сид-фразы без цифрового следа</h2>
 <p>Самая распространенная ошибка новичков — беспечное отношение к сид-фразе при создании нового кошелька. Мошеннические программы ежедневно сканируют устройства пользователей на наличие характерных текстовых файлов и изображений.</p>
 <h3>Чего категорически нельзя делать:</h3>
@@ -187,6 +221,19 @@
 <li><strong>Контроль смарт-контрактов:</strong> Раз в месяц проводится ревизия активных разрешений на сервисе Revoke.cash, старые аппрувы удаляются.</li>
 <li><strong>Осознанность:</strong> Ни одна транзакция не подписывается в спешке; каждый адрес перепроверяется полностью перед отправкой средств.</li>
 </ul>
+
+<h2>Частые вопросы (FAQ)</h2>
+<div style="background: #1e2026; border: 1px solid #2b3139; border-radius: 8px; padding: 20px 24px; margin: 20px 0 28px 0;">
+<h3 style="color: #f3ba2f; margin: 0 0 8px 0; font-size: 1.05rem;">Можно ли хранить фото сид-фразы в облаке или в «Избранном» Telegram?</h3>
+<p style="margin: 0 0 18px 0;">Нет. Любой взлом почты, облачного диска или перехват сессии даёт злоумышленнику полный доступ к средствам. Сид-фраза должна храниться только на физическом носителе вне интернета.</p>
+<h3 style="color: #f3ba2f; margin: 0 0 8px 0; font-size: 1.05rem;">Что делать, если на кошелёк прилетела незнакомая «пылевая» транзакция?</h3>
+<p style="margin: 0 0 18px 0;">Не трогайте токен, не переходите по ссылкам из названия и не одобряйте транзакции. Подробнее о схеме читайте в разборе <a href="crypto-dusting-attack.html">пылевой атаки (Dusting Attack)</a>.</p>
+<h3 style="color: #f3ba2f; margin: 0 0 8px 0; font-size: 1.05rem;">Как часто нужно отзывать старые разрешения смарт-контрактов?</h3>
+<p style="margin: 0 0 18px 0;">Проверяйте активные апрувы раз в 1–2 месяца и сразу после работы с новыми DeFi-протоколами. Пошаговая инструкция — в гайде <a href="revoke-smart-contract-approvals.html">как отозвать разрешения смарт-контрактов</a>.</p>
+<h3 style="color: #f3ba2f; margin: 0 0 8px 0; font-size: 1.05rem;">С какой суммы стоит переходить на аппаратный кошелёк?</h3>
+<p style="margin: 0;">Когда стоимость портфеля существенно превышает цену самого устройства (обычно от $500–$1,000), покупка холодного кошелька экономически оправдана. Сравнение форматов — в статье <a href="hardware-vs-software-wallet.html">аппаратный vs программный кошелёк</a>.</p>
+</div>
+
 <h2>Заключение</h2>
 <p>Безопасность в Web3 — это не разовое действие, а постоянный набор привычек и дисциплина. Злоумышленники регулярно придумывают новые технические уловки, но они бессильны против пользователя, который понимает базовые принципы работы блокчейна, разделяет свои активы по уровням риска и никогда не раскрывает свои мастер-ключи. Внедрите описанные в данном гайде шаги уже сегодня, чтобы надежно защитить свой капитал и спокойно преумножать его в долгосрочной перспективе.</p>
 </div>
