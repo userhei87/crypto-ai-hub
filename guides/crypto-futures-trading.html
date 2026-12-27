@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Введение во фьючерсную торговлю</title>
+    <title>Введение во фьючерсную торговлю: Как минимизировать риски — Crypto AI Hub</title>
     <meta name="description" content="Что такое кредитное плечо, маржинальные требования, Stop-Loss и Take-Profit.">
     <link rel="canonical" href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html">
     <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/guides/crypto-futures-trading.html">
@@ -40,7 +40,7 @@
         }
       },
       "datePublished": "2026-11-04",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://crypto-ai-hub.com/guides/crypto-futures-trading.html"
@@ -103,7 +103,7 @@
             </div>
 
             <div style="color: #848e9c; font-size: 0.9rem; margin: -12px 0 22px 0;">
-                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-11-04 • Обновлено: 2026-12-24
+                Автор: <a href="/about.html" style="color: #00f2fe; text-decoration: none;">Crypto AI Hub (PrometeiCoin)</a> • Опубликовано: 2026-11-04 • Обновлено: 2026-12-27
             </div>
 
             <div class="article-text" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
@@ -202,6 +202,45 @@
 <p>Используйте формулу расчета объема позиции исходя из риска не более 1–2% от вашего баланса. Подгоните объем контракта в окне терминала так, чтобы возможный убыток был строго равен запланированной величине.</p>
 <h3>Шаг 5: Выставление тейк-профитов и сопровождение</h3>
 <p>Заранее определите цели фиксации прибыли (Take Profit). Соотношение потенциальной прибыли к риску должно составлять как минимум 2 к 1, а в идеале — 3 к 1. После того как цена проходит половину пути до первой цели, переводите уровень стоп-лосса в безубыток (на уровень входа), тем самым полностью ликвидируя торговый риск по текущей сделке.</p>
+<h2>Изолированная против кросс-маржи: сравнение</h2>
+<table style="width:100%; border-collapse:collapse; margin:20px 0; font-size:0.95rem;">
+<thead>
+<tr style="background:#2b3139; color:#f3ba2f;">
+<th style="padding:10px; border:1px solid #3a404a; text-align:left;">Параметр</th>
+<th style="padding:10px; border:1px solid #3a404a; text-align:left;">Isolated (Изолированная)</th>
+<th style="padding:10px; border:1px solid #3a404a; text-align:left;">Cross (Кросс-маржа)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px; border:1px solid #2b3139;"><strong>Максимальный убыток</strong></td>
+<td style="padding:10px; border:1px solid #2b3139;">Только маржа одной сделки</td>
+<td style="padding:10px; border:1px solid #2b3139;">Весь фьючерсный баланс</td>
+</tr>
+<tr>
+<td style="padding:10px; border:1px solid #2b3139;"><strong>Риск ликвидации</strong></td>
+<td style="padding:10px; border:1px solid #2b3139;">Ближе, но строго ограничен</td>
+<td style="padding:10px; border:1px solid #2b3139;">Дальше, но выше шанс потерять всё</td>
+</tr>
+<tr>
+<td style="padding:10px; border:1px solid #2b3139;"><strong>Для кого подходит</strong></td>
+<td style="padding:10px; border:1px solid #2b3139;">Новички и активный трейдинг</td>
+<td style="padding:10px; border:1px solid #2b3139;">Опытные хеджеры портфелей</td>
+</tr>
+</tbody>
+</table>
+<p>Перед открытием сделки просчитайте объём в нашем <a href="../calculator.html">крипто-калькуляторе</a> и изучите связанные гайды: <a href="crypto-risk-management.html">продвинутый риск-менеджмент</a>, <a href="crypto-stop-loss-oco-orders.html">ордера Stop-Loss, OCO и Trailing Stop</a> и <a href="futures-liquidation-ai-guide.html">расчёт цены ликвидации с ИИ</a>.</p>
+<h2>Частые вопросы (FAQ)</h2>
+<h3>С каким плечом начинать новичку на фьючерсах?</h3>
+<p>Оптимальный старт — 2x–3x в режиме изолированной маржи с риском не более 1% от депозита на одну сделку.</p>
+<h3>Что лучше для стопа: Stop-Market или Stop-Limit?</h3>
+<p>Для защиты депозита надёжнее Stop-Market — он гарантирует закрытие позиции при резком проливе, тогда как Stop-Limit может остаться неисполненным.</p>
+<h3>Почему стоп стоит привязывать к Mark Price?</h3>
+<p>Цена маркировки (Mark Price) рассчитывается по индексу нескольких бирж и защищает позицию от искусственных локальных фитилей на одной площадке.</p>
+<h3>Когда списывается ставка финансирования (Funding Rate)?</h3>
+<p>На большинстве бессрочных контрактов расчёт происходит каждые 8 часов (в отдельных парах — каждые 4 часа), только если позиция открыта в момент снимка.</p>
+<h2>Заключение</h2>
+<p>Фьючерсная торговля строится не на угадывании рынка и не на высоком плече, а на дисциплине: изолированная маржа, чёткий стоп по Mark Price и риск 1–2% на сделку. Соблюдение этих базовых правил позволяет спокойно пережить любую волатильность и развиваться в трейдинге на дистанции.</p>
             </div>
 
             <div class="promo-banner-footer" style="background: #1e2026; border: 1px solid #2b3139; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
