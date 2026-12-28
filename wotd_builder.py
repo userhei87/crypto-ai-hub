@@ -9,20 +9,20 @@ BINANCE_REF_URL = "https://www.binance.com/register?ref=SHARA10"
 # =========================================================================
 # ЕЖЕНЕДЕЛЬНЫЕ ДАННЫЕ BINANCE WOTD (МЕНЯЙТЕ КАЖДЫЙ ПОНЕДЕЛЬНИК)
 # =========================================================================
-WOTD_THEME = "Multi-Asset Diversification"
-WOTD_DATES_RU = "21 – 27 декабря 2026"
-WOTD_DATES_EN = "December 21 – 27, 2026"
+WOTD_THEME = "Binance Year in Review 2026"
+WOTD_DATES_RU = "28 декабря 2026 – 3 января 2027"
+WOTD_DATES_EN = "December 28, 2026 – January 3, 2027"
 WOTD_POOL = "14 BNB"
 WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Multi-Asset-Diversification"
 WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Multi-Asset-Diversification"
 
 WOTD_WORDS = {
-    8: ["DIVIDEND", "EXPOSURE", "MULTIPLE", "PLATFORM", "EXCHANGE", "ALLOCATE"],
-    7: ["BALANCE", "CAPITAL", "FUTURES", "OPTIONS", "FINANCE", "TRADING", "DIVERSE", "ACCOUNT"],
-    6: ["CRYPTO", "MARKET", "EQUITY", "SILVER", "SPREAD", "WALLET", "GLOBAL", "INVEST", "BROKER", "ACROSS", "RETURN"],
-    5: ["ASSET", "STOCK", "INDEX", "SHARE", "HEDGE", "YIELD", "TRADE"],
-    4: ["GOLD", "BOND", "CASH", "RISK", "FUND", "COIN", "FIAT"],
-    3: ["ETF", "BTC", "BNB", "USD"]
+    8: ["EXPLORER", "DISCOVER", "TREASURE"],
+    7: ["FREEDOM", "JOURNEY", "VENTURE", "HORIZON"],
+    6: ["FUTURE", "VOYAGE", "REVIEW"],
+    5: ["ALPHA", "SHARE", "MONEY"],
+    4: ["SAIL", "PEAK", "YEAR"],
+    3: ["ETH"]
 } 
 # =========================================================================
 
