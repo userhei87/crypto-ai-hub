@@ -13,8 +13,8 @@ WOTD_THEME = "Binance Year in Review 2026"
 WOTD_DATES_RU = "28 декабря 2026 – 3 января 2027"
 WOTD_DATES_EN = "December 28, 2026 – January 3, 2027"
 WOTD_POOL = "14 BNB"
-WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/Multi-Asset-Diversification"
-WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/Multi-Asset-Diversification"
+WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/entry"
+WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/entry"
 
 WOTD_WORDS = {
     8: ["EXPLORER", "DISCOVER", "TREASURE"],
