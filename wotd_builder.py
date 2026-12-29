@@ -194,7 +194,7 @@ def build_ru_wotd():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ответы Binance WOTD (Слово дня) сегодня — {WOTD_DATES_RU} | Crypto AI Hub</title>
-    <meta name="description" content="Актуальные правильные ответы на кроссворд Binance WOTD (Crypto WODL) на {WOTD_DATES_RU}. Тема: {WOTD_THEME}. Призовой фонд {WOTD_POOL}. Копируйте слова в один клик!">
+    <meta name="description" content="Правильные ответы Binance WOTD и WODL (Слово дня) на {WOTD_DATES_RU}: слова из 3–8 букв. Тема: {WOTD_THEME}. Фонд {WOTD_POOL}. Копирование в один клик!">
     <link rel="canonical" href="https://crypto-ai-hub.com/wotd.html">
     <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/wotd.html">
     <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/wotd.html">
@@ -238,7 +238,7 @@ def build_ru_wotd():
             </div>
             <h1 style="font-size: 2rem; margin-bottom: 16px; color: #fff;">Ответы Binance WOTD (Слово дня) сегодня — {WOTD_DATES_RU}</h1>
             <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px;">
-                Актуальная тема недели: <strong style="color: #f3ba2f;">«{WOTD_THEME}»</strong>. Общий призовой фонд раунда составляет <strong style="color: #fff;">{WOTD_POOL}</strong>. Нажмите на любое подходящее по количеству букв слово в таблице ниже, чтобы мгновенно скопировать его для игры на <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
+                Все проверенные ответы <strong>Binance WOTD / WODL (3–8 букв)</strong> на тему <strong style="color: #f3ba2f;">«{WOTD_THEME}»</strong>. Общий призовой фонд раунда — <strong style="color: #fff;">{WOTD_POOL}</strong>. Нажмите на нужное слово в таблице ниже (3, 4, 5, 6, 7 или 8 букв), чтобы мгновенно скопировать его для игры на <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
             </p>
 
             <div style="margin-bottom: 24px;">
@@ -277,7 +277,7 @@ def build_ru_wotd():
                 </ul>
 
                 <h2>Условия распределения призового фонда</h2>
-                <p>Чтобы претендовать на долю базового пула наград, достаточно дать минимум <strong>5 правильных ответов</strong> в течение игровой недели. Для доступа к повышенному призовому пулу биржа обычно предлагает выполнить дополнительное задание (например, совершить торговый оборот от $50 на споте или в разделе Конвертация).</p>
+                <p>Чтобы претендовать на долю пула наград, нужно дать минимум <strong>5 правильных ответов</strong> в течение игровой недели и выполнить торговое условие: либо наторговать объём от <strong>$50</strong> (в сделках с ненулевой комиссией: Spot, Convert, TradFi, bStocks или Futures), либо совершить оборот от <strong>$30 в токене NEWT</strong> (Spot или Futures).</p>
 
                 <h2>Часто задаваемые вопросы (FAQ)</h2>
                 <h3>Когда обновляются ответы на сайте?</h3>
@@ -304,7 +304,7 @@ def build_en_wotd():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Binance WOTD Answers Today ({WOTD_DATES_EN}) — {WOTD_THEME} | Crypto AI Hub</title>
-    <meta name="description" content="Verified Binance WOTD (Crypto WODL) answers for {WOTD_DATES_EN}. Theme: {WOTD_THEME}. Reward pool: {WOTD_POOL}. Click any word to copy in one click!">
+    <meta name="description" content="Verified Binance WOTD & WODL answers for {WOTD_DATES_EN}: 3–8 letter words. Theme: {WOTD_THEME}. Reward pool: {WOTD_POOL}. Click any word to copy!">
     <link rel="canonical" href="https://crypto-ai-hub.com/en/wotd.html">
     <link rel="alternate" hreflang="ru" href="https://crypto-ai-hub.com/wotd.html">
     <link rel="alternate" hreflang="en" href="https://crypto-ai-hub.com/en/wotd.html">
@@ -348,7 +348,7 @@ def build_en_wotd():
             </div>
             <h1 style="font-size: 2rem; margin-bottom: 16px; color: #fff;">Binance WOTD Answers Today — {WOTD_DATES_EN}</h1>
             <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px;">
-                This week's official theme is <strong style="color: #f3ba2f;">"{WOTD_THEME}"</strong> with a total reward pool of <strong style="color: #fff;">{WOTD_POOL}</strong>. Click any word matching your grid length below to copy it to your clipboard for <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
+                Verified <strong>Binance WOTD / WODL answers (3–8 letter words)</strong> for this week's theme <strong style="color: #f3ba2f;">"{WOTD_THEME}"</strong> with a reward pool of <strong style="color: #fff;">{WOTD_POOL}</strong>. Click any 3, 4, 5, 6, 7, or 8 letter word below to copy it for <a href="{BINANCE_REF_URL}" target="_blank" rel="noopener noreferrer" style="color: #f3ba2f;">Binance</a>.
             </p>
 
             <div style="margin-bottom: 24px;">
@@ -387,7 +387,7 @@ def build_en_wotd():
                 </ul>
 
                 <h2>Reward Eligibility Rules</h2>
-                <p>Score at least <strong>5 correct wins</strong> during the activity period to qualify for an equal share of the base reward pool. To unlock the bonus pool, complete the optional weekly trading milestone (typically $50 cumulative volume on Spot or Convert).</p>
+                <p>Score at least <strong>5 correct wins</strong> during the activity period and complete one of the weekly trading milestones to qualify for rewards: either <strong>$50 cumulative volume</strong> in non-zero fee trades (Spot, Convert, TradFi, bStocks, or Futures), or <strong>$30 volume in NEWT</strong> (Spot or Futures).</p>
 
                 <h2>Frequently Asked Questions (FAQ)</h2>
                 <h3>When are new answers posted?</h3>
