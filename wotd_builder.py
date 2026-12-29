@@ -51,7 +51,7 @@ def render_table_rows(lang="ru"):
         words = WOTD_WORDS[length]
         if not words:
             continue
-        label = f"{length} букв" if lang == "ru" else f"{length} Letters"
+        label = f"{length} {'буквы' if length in (2, 3, 4) else 'букв'}" if lang == "ru" else f"{length} Letters"
         chips = "".join(
             f'<button type="button" class="wotd-word-chip" onclick="copyWotdWord(this, \'{w}\')">{w}</button>'
             for w in words
