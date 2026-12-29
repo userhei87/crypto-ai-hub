@@ -17,11 +17,11 @@ WOTD_GAME_URL_RU = "https://www.binance.com/ru-UA/activity/word-of-the-day/entry
 WOTD_GAME_URL_EN = "https://www.binance.com/en/activity/word-of-the-day/entry"
 
 WOTD_WORDS = {
-    8: ["EXPLORER", "DISCOVER", "TREASURE"],
-    7: ["FREEDOM", "JOURNEY", "VENTURE", "HORIZON"],
-    6: ["FUTURE", "VOYAGE", "REVIEW"],
-    5: ["ALPHA", "SHARE", "MONEY"],
-    4: ["SAIL", "PEAK", "YEAR"],
+    8: ["DISCOVER", "EXPLORER", "TREASURE"],
+    7: ["FREEDOM", "HORIZON", "JOURNEY", "VENTURE"],
+    6: ["FUTURE", "REVIEW", "VOYAGE"],
+    5: ["ALPHA", "CLIMB", "MONEY", "RECAP", "TREND"],
+    4: ["PEAK", "SAIL", "YEAR"],
     3: ["ETH"]
 } 
 # =========================================================================
